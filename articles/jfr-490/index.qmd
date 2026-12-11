@@ -1,0 +1,54 @@
+---
+pagetitle: "Migration and intergenerational stability in female employment: The impact of differences between sending and receiving countries"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/490">
+      <meta name="citation_title" content="Migration and intergenerational stability in female employment: The impact of differences between sending and receiving countries">
+      <meta name="citation_author" content="Dorian Tsolak">
+      <meta name="citation_author" content="Marvin Bürmann">
+      <meta name="citation_author" content="Martin Kroh">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="33">
+      <meta name="citation_issue" content="2">
+      <meta name="citation_firstpage" content="351">
+      <meta name="citation_lastpage" content="404">
+      <meta name="citation_publication_date" content="2021/09/06">
+      <meta name="citation_doi" content="10.20377/jfr-490">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-490/files/schulz_5_tsolak_2021_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-33-no-2-2021.html">Vol. 33 No. 2 (2021): Employment and family behavior after migration</a><span class="sep">/</span>Articles</nav>
+<h1>Migration and intergenerational stability in female employment: The impact of differences between sending and receiving countries</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Dorian Tsolak</div><div class="aff">Bielefeld University</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-6695-6169">https://orcid.org/0000-0001-6695-6169</a></div></div><div class="jfr-author"><div class="name">Marvin Bürmann</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-4813-5890">https://orcid.org/0000-0002-4813-5890</a></div></div><div class="jfr-author"><div class="name">Martin Kroh</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-4889-8425">https://orcid.org/0000-0002-4889-8425</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-490">https://doi.org/10.20377/jfr-490</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> labor market, integration, assimilation, gender, multilevel models</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>This article studies the intergenerational stability of employment in families of immigrants cross-nationally by investigating to what extent contextual differences between sending and receiving countries affect the transmission of labour force participation from mothers to daughters.</p><p><strong>Background: </strong>It is often argued that a low level of labour force participation among female immigrants reflects gender norms inherited from the sending country, or, alternatively, that it is indicative of obstacles to social mobility in the receiving country. We seek to add to the existing research on this topic by providing evidence of differences between sending and receiving countries that systematically affect the labour market behaviour of female immigrants.</p><p><strong>Method: </strong>We use individual-level data from the European Social Survey (ESS) for 35 receiving countries for a 14-year period (2004-2018) in combination with contextual data for 172 sending countries from 1960 to 2018. First, we provide an overview of employment rates and intergenerational employment stability for different combinations of sending and receiving contexts with respect to the labour force participation rates of female immigrants. Second, we corroborate our descriptive findings with multilevel models.</p><p><strong>Results: </strong>Our paper shows that there are changes in the levels of intergenerational employment stability among immigrants depending on the differences in the female labour force participation rates between the sending and the receiving countries. We find that when women migrate from countries with low female labour force participation rates to countries with high female labour force participation rates, their probability of participating in the labour force increases. However, we also find that the levels of intergenerational employment stability in this group are high.</p><p><strong>Conclusion: </strong>Intergenerational employment stability seems to be responsive to contextual differences between sending and receiving countries. We observe the highest levels of intergenerational stability in employment between mothers and daughters in families who migrated from countries with low female labour force participation rates to countries with high female labour force participation rates.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_5_tsolak_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a><a class="jfr-galley" href="files/schulz_tsolak_etal_2021_figure_a1.pdf"><i class="bi bi-file-earmark-pdf"></i> Figure A1 (PDF)</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2021-09-06</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Tsolak, D., Bürmann, M., &amp; Kroh, M. (2021). Migration and intergenerational stability in female employment: The impact of differences between sending and receiving countries. <i>Journal of Family Research</i>, <i>33</i>(2), 351–404. https://doi.org/10.20377/jfr-490</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-33-no-2-2021.html">Vol. 33 No. 2 (2021): Employment and family behavior after migration</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

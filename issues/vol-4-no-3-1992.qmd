@@ -1,0 +1,33 @@
+---
+pagetitle: "Vol. 4 No. 3 (1992)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/86">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 4 No. 3 (1992)</nav>
+<h1>Vol. 4 No. 3 (1992)</h1>
+<div class="jfr-issue-meta">
+<p><strong>Published:</strong> 1992-12-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Verfall%20der%20christlich-b%C3%BCrgerlichen%20Ehemoral%20-%20Einstellungen%20zu%20Ehe%20und%20Scheidung%20im%20interkulturellen%20Vergleich%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Verfall der christlich-bürgerlichen Ehemoral - Einstellungen zu Ehe und Scheidung im interkulturellen Vergleich: Decline in Christian-bourgeois marriage morals - an intercultural comparison of attitudes towards marriage and divorce</a></p><div class="authors">Franz Höllinger <span class="pages">p. 197-220</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Verfall%20der%20christlich-b%C3%BCrgerlichen%20Ehemoral%20-%20Einstellungen%20zu%20Ehe%20und%20Scheidung%20im%20interkulturellen%20Vergleich%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Stabilit%C3%A4t%20der%20zweiten%20Ehe%3A%20besondere%20Risikopotentiale%2C%20Selektionseffekte%20und%20systematische%20Unterschiede%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die Stabilität der zweiten Ehe: besondere Risikopotentiale, Selektionseffekte und systematische Unterschiede: Stability of second marriages: particular potential risks, selection effects and systematic differences</a></p><div class="authors">Thomas Klein <span class="pages">p. 221-237</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Stabilit%C3%A4t%20der%20zweiten%20Ehe%3A%20besondere%20Risikopotentiale%2C%20Selektionseffekte%20und%20systematische%20Unterschiede%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Sozialmedizinische%20Aspekte%20der%20familienbegleitenden%20Betreuung%20von%20Kindern%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Sozialmedizinische Aspekte der familienbegleitenden Betreuung von Kindern: Social medicine aspects of family-accompanying care of children</a></p><div class="authors">Karin Reis <span class="pages">p. 238-247</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Sozialmedizinische%20Aspekte%20der%20familienbegleitenden%20Betreuung%20von%20Kindern%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Geburtenentwicklung%20und%20Familienpolitik%20in%20der%20%28fr%C3%BCheren%29%20DDR%3A%20Beispiel%20einer%20pronatalistischen%20Politik%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Geburtenentwicklung und Familienpolitik in der (früheren) DDR: Beispiel einer pronatalistischen Politik: Birth trends and family policy in the (former) GDR: example of a pronatalistic policy</a></p><div class="authors">Karl Schwarz <span class="pages">p. 248-262</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Geburtenentwicklung%20und%20Familienpolitik%20in%20der%20%28fr%C3%BCheren%29%20DDR%3A%20Beispiel%20einer%20pronatalistischen%20Politik%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Zur%20Situation%20von%20Scheidungsfamilien%20in%20der%20DDR%3A%20ausgew%C3%A4hlte%20Ergebnisse%20einer%20Pilotstudie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Zur Situation von Scheidungsfamilien in der DDR: ausgewählte Ergebnisse einer Pilotstudie: The situation of divorce families in the GDR: selected results of a pilot study</a></p><div class="authors">Dietmar Sturzbrecher <span class="pages">p. 263-272</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Zur%20Situation%20von%20Scheidungsfamilien%20in%20der%20DDR%3A%20ausgew%C3%A4hlte%20Ergebnisse%20einer%20Pilotstudie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

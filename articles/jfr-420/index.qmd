@@ -1,0 +1,54 @@
+---
+pagetitle: "Introduction to the Special Issue “Transnational care: Families confronting borders”"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/420">
+      <meta name="citation_title" content="Introduction to the Special Issue “Transnational care: Families confronting borders”">
+      <meta name="citation_author" content="Laura Merla">
+      <meta name="citation_author" content="Majella Kilkey">
+      <meta name="citation_author" content="Loretta Baldassar">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="32">
+      <meta name="citation_issue" content="3">
+      <meta name="citation_firstpage" content="393">
+      <meta name="citation_lastpage" content="414">
+      <meta name="citation_publication_date" content="2020/12/02">
+      <meta name="citation_doi" content="10.20377/jfr-420">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-420/files/schulz_1_merla_2020_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-32-no-3-2020.html">Vol. 32 No. 3 (2020): Transnational care: Families confronting borders</a><span class="sep">/</span>Articles</nav>
+<h1>Introduction to the Special Issue “Transnational care: Families confronting borders”</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Laura Merla</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-4823-9075">https://orcid.org/0000-0002-4823-9075</a></div></div><div class="jfr-author"><div class="name">Majella Kilkey</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-0842-7290">https://orcid.org/0000-0002-0842-7290</a></div></div><div class="jfr-author"><div class="name">Loretta Baldassar</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-6246-4773">https://orcid.org/0000-0001-6246-4773</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-420">https://doi.org/10.20377/jfr-420</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> care circulation, migration, regimes of mobility, refugees, covid-19 pandemic, transnational families</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p>In this article, we introduce the key themes of our Special Issue on "Transnational care: families confronting borders". Central to this collection is the question of how family relations and solidarities are impacted by the current scenario of closed borders and increasingly restrictive migration regimes. This question is examined more specifically through the lens of care dynamics within transnational families and their (re-)configurations across diverse contexts marked by "immobilizing regimes of migration". We begin by presenting a brief overview of key concepts in the transnational families and caregiving literature that provides a foundation for the diverse cases explored in the articles, including refugees and asylum seekers in Germany and Finland, Polish facing Brexit in the UK, Latin American migrants transiting through Mexico, and restrictionist drifts in migration policies in Australia, Belgium and the UK. Drawing on this rich work, we identify two policy tools; namely temporality and exclusion, which appear to be particularly salient features of immobilizing regimes of migration that significantly influence care-related mobilities. We conclude with a discussion of how immobilizing regimes are putting transnational family solidarities in crisis, including in the context of the Covid-19 pandemic, gripping the globe at the time of writing.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_1_merla_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2020-12-02</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Merla, L., Kilkey, M., &amp; Baldassar, L. (2020). Introduction to the Special Issue “Transnational care: Families confronting borders”. <i>Journal of Family Research</i>, <i>32</i>(3), 393–414. https://doi.org/10.20377/jfr-420</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-32-no-3-2020.html">Vol. 32 No. 3 (2020): Transnational care: Families confronting borders</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

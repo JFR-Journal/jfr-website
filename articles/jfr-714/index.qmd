@@ -1,0 +1,59 @@
+---
+pagetitle: "Workin' moms ain't doing so bad: Evidence on the gender gap in working hours at the outset of the COVID-19 pandemic"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/714">
+      <meta name="citation_title" content="Workin' moms ain't doing so bad: Evidence on the gender gap in working hours at the outset of the COVID-19 pandemic">
+      <meta name="citation_author" content="Veronika Knize">
+      <meta name="citation_author" content="Lina Tobler">
+      <meta name="citation_author" content="Bernhard Christoph">
+      <meta name="citation_author" content="Lukas Fervers">
+      <meta name="citation_author" content="Marita Jacob">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="34">
+      <meta name="citation_issue" content="1">
+      <meta name="citation_firstpage" content="161">
+      <meta name="citation_lastpage" content="192">
+      <meta name="citation_publication_date" content="2022/04/01">
+      <meta name="citation_doi" content="10.20377/jfr-714">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-714/files/edoff_07_knize_etal_2022_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a><span class="sep">/</span>Articles</nav>
+<h1>Workin' moms ain't doing so bad: Evidence on the gender gap in working hours at the outset of the COVID-19 pandemic</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Veronika Knize</div><div class="aff">Institute for Employment Research (IAB), Nuremberg</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-7250-912X">https://orcid.org/0000-0001-7250-912X</a></div></div><div class="jfr-author"><div class="name">Lina Tobler</div><div class="aff">University of Cologne, Institute of Sociology and Social Psychology, Albertus-Magnus-Platz, 50923 Cologne</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-0492-9728">https://orcid.org/0000-0002-0492-9728</a></div></div><div class="jfr-author"><div class="name">Bernhard Christoph</div><div class="aff">Institute for Employment Research (IAB), Nuremberg</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-5342-8156">https://orcid.org/0000-0001-5342-8156</a></div></div><div class="jfr-author"><div class="name">Lukas Fervers</div><div class="aff">University of Cologne &amp; DIE - Leibniz Centre for Lifelong Learning, Bonn</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-7850-700X">https://orcid.org/0000-0002-7850-700X</a></div></div><div class="jfr-author"><div class="name">Marita Jacob</div><div class="aff">University of Cologne</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-2674-568X">https://orcid.org/0000-0002-2674-568X</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-714">https://doi.org/10.20377/jfr-714</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> IAB-HOPP, corona, labour market participation, gender, motherhood penalty</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>In this project, we study changes in the working hours of men and women with and without children in the early phase of the COVID-19 crisis in Germany until August 2020.</p><p><strong>Background: </strong>The COVID-19 outbreak in Europe led to a sharp decrease in economic activity, along with temporary closures of childcare facilities and schools. Subsequent changes in working hours in the early phase of the pandemic and during summer 2020 may have contributed to inequalities between men and women or parents and non-parents respectively.</p><p><strong>Method: </strong>We use a unique panel dataset containing monthly survey data of the Institute for Employment Research (the IAB-HOPP) combined with administrative data of the German Federal Employment Agency. We run regression models with the change in working hours (before the crisis vs. working time at each panel wave) as the dependent variable and gender, parental status, and childcare arrangement as the main independent variables.</p><p><strong>Results: </strong>We observe a comparable reduction in working hours for both men and women during the spring lockdown. However, only the working hours of women recover and return to their pre-crisis level in summer 2020. Most surprisingly, having children has an accelerating effect on recovery for mothers but not for fathers. At the end of the observation period, fathers do not recover as fully as mothers do.</p><p><strong>Conclusion: </strong>These results challenge concerns about a temporary or possibly persistent 're-traditionalisation' of gender roles during the COVID-19 crisis.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/edoff_07_knize_etal_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block jfr-suppl"><p class="jfr-label">Additional Files</p>
+<a class="" href="files/schulz_jacob_etal_2021_replication_files.zip"><i class="bi bi-file-earmark-zip"></i> Replication code</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2022-04-01</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Knize, V., Tobler, L., Christoph, B., Fervers, L., &amp; Jacob, M. (2022). Workin’ moms ain’t doing so bad: Evidence on the gender gap in working hours at the outset of the COVID-19 pandemic. <i>Journal of Family Research</i>, <i>34</i>(1), 161–192. https://doi.org/10.20377/jfr-714</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

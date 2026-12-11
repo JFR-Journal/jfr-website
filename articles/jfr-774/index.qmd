@@ -1,0 +1,56 @@
+---
+pagetitle: "Children's strains, parents' pains? How adult children's union dissolution influences older parents' health"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/774">
+      <meta name="citation_title" content="Children's strains, parents' pains? How adult children's union dissolution influences older parents' health">
+      <meta name="citation_author" content="Damiano Uccheddu">
+      <meta name="citation_author" content="Ruben van Gaalen">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="34">
+      <meta name="citation_issue" content="2">
+      <meta name="citation_firstpage" content="757">
+      <meta name="citation_lastpage" content="781">
+      <meta name="citation_publication_date" content="2022/09/14">
+      <meta name="citation_doi" content="10.20377/jfr-774">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-774/files/edoff_7_Uccheddu_vanGaalen_jfr_2022_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-34-no-2-2022.html">Vol. 34 No. 2 (2022)</a><span class="sep">/</span>Articles</nav>
+<h1>Children's strains, parents' pains? How adult children's union dissolution influences older parents' health</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Damiano Uccheddu</div><div class="aff">University of Louvain (UCLouvain)</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-6215-203X">https://orcid.org/0000-0002-6215-203X</a></div></div><div class="jfr-author"><div class="name">Ruben van Gaalen</div><div class="aff">Statistics Netherlands (CBS), The Hague, the Netherlands.</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-9137-9196">https://orcid.org/0000-0002-9137-9196</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-774">https://doi.org/10.20377/jfr-774</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> Intergenerational Relationships, Divorce, Administrative Data, Demographic Events, Fixed-effects Models, Frailty, Gender, Health Inequalities, Life Course, Linked Lives, Marriage, Netherlands, Panel Data, Union Dissolution</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>This study aimed at investigating gender differences in the longitudinal associations between adult children’s union dissolution and older parents’ health.</p><p><strong>Background: </strong>The family life course perspective and theories of social stress suggest that adult children's union dissolution may affect a parent's health. However, the extent to which parental health changes before and after a child’s separation is still barely investigated.</p><p><strong>Method: </strong>Data from four waves of the Dutch component of the Survey of Health, Ageing and Retirement in Europe (SHARE) were linked to panel register data from the System of Social-statistical Datasets (SSD). We applied a fixed-effects approach to 4,985 parent-child dyads nested in 2,511 parents to assess the influence of children’s union dissolution on three different measures of parental health (depression, grip strength, and frailty).</p><p><strong>Results: </strong>Results indicated that parents' health conditions worsen as one of their children gets separated. In addition, we found anticipation effects of children's union dissolution on parental health. Among parents, no clear gender differences emerged. The separation of a son exerts a stronger burden on parental health than that of a daughter.</p><p><strong>Conclusion: </strong>This research contributes new findings, expanding the small existing body of literature to both physical and mental health outcomes. Furthermore, it highlights the importance of focusing on both the period before and after a child's separation. Gender-related differences help to understand the pathways to poor health at older ages.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/edoff_7_Uccheddu_vanGaalen_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block jfr-suppl"><p class="jfr-label">Additional Files</p>
+<a class="" href="files/schulz_Uccheddu_vanGaalen_jfr_2022_appendix.pdf"><i class="bi bi-file-earmark-pdf"></i> Appendix</a><a class="" href="files/schulz_jfr-774_uccheddu_vangaalen_replication_code.zip"><i class="bi bi-file-earmark-zip"></i> Replication files</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2022-09-14</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Uccheddu, D., &amp; van Gaalen, R. (2022). Children’s strains, parents’ pains? How adult children’s union dissolution influences older parents’ health. <i>Journal of Family Research</i>, <i>34</i>(2), 757–781. https://doi.org/10.20377/jfr-774</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-34-no-2-2022.html">Vol. 34 No. 2 (2022)</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

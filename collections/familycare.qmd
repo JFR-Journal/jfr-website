@@ -1,0 +1,25 @@
+---
+pagetitle: "New forms of family care in cultural and institutional contexts (2023/2024)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/catalog/category/familycare">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/special-collections.html">Special Collections</a><span class="sep">/</span>New forms of family care in cultural and institutional contexts (2023/2024)</nav>
+<h1>New forms of family care in cultural and institutional contexts (2023/2024)</h1>
+<p class="text-muted">0 Items</p>
+<h2 class="jfr-section-heading">All Items</h2>
+```
+

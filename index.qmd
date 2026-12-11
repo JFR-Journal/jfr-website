@@ -1,0 +1,84 @@
+---
+pagetitle: "Journal of Family Research"
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-notice"><p class="k">Temporary website · December 18, 2026 – January 6, 2027</p><h2>Statement from the Editor: Temporary Shutdown of the JFR Online System</h2><p>Because of the current IT security situation, University of Bamberg IT will take the JFR's online system (OJS) offline from December 18, 2026, to January 6, 2027 (Berlin time). This is a precautionary measure. No JFR data has been compromised. <strong>You are viewing a temporary website</strong> that keeps all our published articles accessible in the meantime.</p><p><strong>Authors:</strong> please hold new submissions and resubmissions until January 7, 2027. <strong>Reviewers:</strong> please send your reports to <a href="mailto:jfr@ifb.uni-bamberg.de">jfr@ifb.uni-bamberg.de</a>.</p><p><a href="/notice.html"><strong>Read the full statement →</strong></a></p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; margin: 0 0 28px;">
+<div style="flex: 3 1 320px;">
+<p style="margin: 0 0 14px; font-size: 26px; font-weight: bold; line-height: 1.25; color: #00457d;">Research on families and intimate relationships across the life course</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #1f2933;">The <strong>Journal of Family Research</strong> publishes original research on theoretical, empirical, and methodological aspects of family life and intimate relationships across the life course, as well as on the interrelations between family and society.</p>
+<p style="margin: 14px 0 0; font-size: 15px; font-weight: bold;"><a style="color: #00457d; text-decoration: none;" href="/about.html">More about the journal →</a></p>
+</div>
+<div style="flex: 2 1 220px; padding: 14px 18px; background: #f4f7fa; border-radius: 6px;">
+<p style="margin: 0 0 8px; font-size: 13px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #00457d;">At a glance</p>
+<div style="margin: 0 0 10px;">
+<p style="margin: 0; font-size: 30px; font-weight: bold; line-height: 1.1; color: #00457d;">2.1</p>
+<p style="margin: 2px 0 0; font-size: 13px; line-height: 1.3; color: #3d4752;">5-Year Impact Factor<br>Journal Citation Reports (Clarivate, 2026)</p>
+</div>
+<div style="padding: 7px 0; border-top: 1px solid #dde3ea;">
+<p style="margin: 0; font-size: 12px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; color: #5b6673;">Disciplines</p>
+<p style="margin: 1px 0 0; font-size: 13px; line-height: 1.3; color: #1f2933;">Sociology, demography, population studies</p>
+</div>
+<div style="padding: 7px 0; border-top: 1px solid #dde3ea;">
+<p style="margin: 0; font-size: 12px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; color: #5b6673;">Contributions</p>
+<p style="margin: 1px 0 0; font-size: 13px; line-height: 1.3; color: #1f2933;">Empirical analyses, methodological innovations, state-of-the-art reviews</p>
+</div>
+<div style="padding: 7px 0; border-top: 1px solid #dde3ea;">
+<p style="margin: 0; font-size: 12px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; color: #5b6673;">Focus</p>
+<p style="margin: 1px 0 0; font-size: 13px; line-height: 1.3; color: #1f2933;">European and other Western societies; internationally comparative work</p>
+</div>
+</div>
+</div>
+<div style="background: #00457d; color: #ffffff; border-radius: 8px; padding: 32px; margin: 0 0 28px;">
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #b9d0e8;">Diamond open access</p>
+<p style="margin: 0 0 14px; font-size: 30px; font-weight: bold; line-height: 1.2; color: #ffffff;">Open access that is actually open.</p>
+<p style="margin: 0 0 24px; font-size: 16px; line-height: 1.6; color: #e3ecf6;">No article processing charges, no paywall, no hidden fees. While publishing in the social sciences increasingly means paying thousands of euros per article, the <strong style="color: #ffffff;">Journal of Family Research</strong> is publicly funded, non-profit and free for everyone.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 24px;">
+<div style="flex: 1 1 150px; padding: 14px 18px; background: rgba(255,255,255,0.10); border-left: 4px solid #f2b872; border-radius: 4px;">
+<p style="margin: 0; font-size: 34px; font-weight: bold; line-height: 1.1; color: #ffffff;">€0</p>
+<p style="margin: 4px 0 0; font-size: 14px; color: #e3ecf6;">to publish</p>
+</div>
+<div style="flex: 1 1 150px; padding: 14px 18px; background: rgba(255,255,255,0.10); border-left: 4px solid #f2b872; border-radius: 4px;">
+<p style="margin: 0; font-size: 34px; font-weight: bold; line-height: 1.1; color: #ffffff;">€0</p>
+<p style="margin: 4px 0 0; font-size: 14px; color: #e3ecf6;">to read</p>
+</div>
+<div style="flex: 1 1 150px; padding: 14px 18px; background: rgba(255,255,255,0.10); border-left: 4px solid #f2b872; border-radius: 4px;">
+<p style="margin: 0; font-size: 34px; font-weight: bold; line-height: 1.1; color: #ffffff;">100%</p>
+<p style="margin: 4px 0 0; font-size: 14px; color: #e3ecf6;">open, under CC BY 4.0</p>
+</div>
+</div>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.6; color: #ffffff;">Whether you publish with us or review for us: <strong>you are supporting research that belongs to the scholarly community, not to a publisher's balance sheet.</strong></p>
+<p style="margin: 0; font-size: 13px; line-height: 2.2; color: #ffffff;"><span style="display: inline-block; padding: 2px 12px; margin: 0 6px 6px 0; border: 1px solid rgba(255,255,255,0.45); border-radius: 999px;">Listed in DOAJ </span><span style="display: inline-block; padding: 2px 12px; margin: 0 6px 6px 0; border: 1px solid rgba(255,255,255,0.45); border-radius: 999px;">Indexed in SSCI</span><span style="display: inline-block; padding: 2px 12px; margin: 0 6px 6px 0; border: 1px solid rgba(255,255,255,0.45); border-radius: 999px;">Indexed in Scopus</span><span style="display: inline-block; padding: 2px 12px; margin: 0 6px 6px 0; border: 1px solid rgba(255,255,255,0.45); border-radius: 999px;">Open code</span><span style="display: inline-block; padding: 2px 12px; margin: 0 6px 6px 0; border: 1px solid rgba(255,255,255,0.45); border-radius: 999px;">Published since 1989</span></p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin: 0 0 24px;">
+<div style="flex: 1 1 190px; padding: 20px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0 0 8px; font-size: 17px; font-weight: bold; color: #00457d;"><span class="fa fa-paper-plane" aria-hidden="true"> </span> Submit your research</p>
+<p style="margin: 0 0 12px; font-size: 15px; line-height: 1.5;">Empirical analyses, methodological innovations, and state-of-the-art reviews in family research. Submissions reopen on January 7, 2027.</p>
+<p style="margin: 0; font-size: 15px; font-weight: bold;"><a style="color: #00457d; text-decoration: none;" href="/submit.html">How to submit →</a></p>
+</div>
+<div style="flex: 1 1 190px; padding: 20px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0 0 8px; font-size: 17px; font-weight: bold; color: #00457d;"><span class="fa fa-users" aria-hidden="true"> </span> Review for JFR</p>
+<p style="margin: 0 0 12px; font-size: 15px; line-height: 1.5;">Your expertise keeps quality high and knowledge free. Reviewing for JFR means investing your time in research that stays open to everyone.</p>
+<p style="margin: 0; font-size: 15px; font-weight: bold;"><a style="color: #00457d; text-decoration: none;" href="/contact.html">Become a reviewer →</a></p>
+</div>
+<div style="flex: 1 1 190px; padding: 20px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0 0 8px; font-size: 17px; font-weight: bold; color: #00457d;"><span class="fa fa-archive" aria-hidden="true"> </span> The complete archive</p>
+<p style="margin: 0 0 12px; font-size: 15px; line-height: 1.5;">Every article since 1989 is freely available. Articles from 2020 on are hosted here; earlier volumes are available via SSOAR.</p>
+<p style="margin: 0; font-size: 15px; font-weight: bold;"><a style="color: #00457d; text-decoration: none;" href="/archive.html">Explore the archive →</a></p>
+</div>
+</div>
+<p style="margin: 0 0 8px; font-size: 14px; color: #4a5563;"><span class="fa fa-bullhorn" aria-hidden="true"> </span> News about the journal: follow us on <a href="https://bsky.app/profile/familyresearch.bsky.social" target="_blank" rel="noopener">Bluesky</a>.</p>
+```
+

@@ -1,0 +1,92 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "**/*.qmd"
+  resources:
+    - "articles/*/files/*"
+    - "assets/fonts/*"
+    - "assets/fontawesome/*"
+    - ".nojekyll"
+    - "robots.txt"
+
+website:
+  title: "Journal of Family Research"
+  site-url: "https://jfr-journal.github.io/jfr-website"  # later: https://journal-of-family-research.eu
+  favicon: assets/img/favicon.svg
+  page-navigation: false
+  bread-crumbs: false
+  search:
+    location: navbar
+    type: overlay
+  announcement:
+    icon: info-circle
+    dismissable: false
+    content: "**Temporary website.** Our regular journal system is offline until January 6, 2027 for IT security reasons. All articles remain available here. New submissions are possible again from January 7, 2027. [Read the statement from the editor →](/notice.html)"
+    type: warning
+    position: below-navbar
+  navbar:
+    background: "#00457d"
+    foreground: "#ffffff"
+    logo: assets/img/jfr-logo-white.svg
+    logo-alt: "Journal of Family Research"
+    title: false
+    collapse-below: lg
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Current
+        href: current.qmd
+      - text: Special Collections
+        href: special-collections.qmd
+      - text: Archive
+        href: archive.qmd
+      - text: About
+        menu:
+          - text: Profile & Focus
+            href: about.qmd
+          - text: Editorial Team
+            href: editorial-team.qmd
+          - text: Publication policy
+            href: publication-policy.qmd
+          - text: Ethics Statement
+            href: ethics-statement.qmd
+          - text: Data Privacy Policy
+            href: privacy.qmd
+      - text: Contribute
+        menu:
+          - text: Submit
+            href: submit.qmd
+          - text: Author Guidelines
+            href: author-guidelines.qmd
+      - text: Contact
+        href: contact.qmd
+  page-footer:
+    left: |
+      <div class="jfr-footer">
+      <a href="https://www.uni-bamberg.de/ubp/" title="University of Bamberg Press"><img src="/assets/img/UBP_Logo_blau.png" alt="University of Bamberg Press" class="jfr-footer-logo"></a>
+      <div>
+      <p><strong>ISSN 2699-2337</strong> · Published by University of Bamberg Press</p>
+      <p><a href="https://www.uni-bamberg.de/en/legal/">Impressum</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Data Privacy Policy</a></p>
+      <p class="jfr-footer-note">Temporary mirror of the Journal of Family Research, online during the shutdown of the journal system (December 18, 2026 – January 6, 2027).</p>
+      </div>
+      </div>
+
+format:
+  html:
+    theme:
+      - cosmo
+      - assets/jfr.scss
+    css:
+      - assets/fonts.css
+      - assets/fontawesome/fontawesome.css
+    toc: false
+    page-layout: article
+    anchor-sections: false
+    html-table-processing: none
+    smooth-scroll: true
+    link-external-newwindow: false
+    include-in-header:
+      - text: |
+          <meta name="robots" content="noindex, nofollow">

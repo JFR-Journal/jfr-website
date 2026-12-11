@@ -1,0 +1,52 @@
+---
+pagetitle: "Family lives on hold: Bureaucratic bordering in male refugees’ struggle for transnational care"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/353">
+      <meta name="citation_title" content="Family lives on hold: Bureaucratic bordering in male refugees’ struggle for transnational care">
+      <meta name="citation_author" content="Lena Näre">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="32">
+      <meta name="citation_issue" content="3">
+      <meta name="citation_firstpage" content="435">
+      <meta name="citation_lastpage" content="454">
+      <meta name="citation_publication_date" content="2020/12/02">
+      <meta name="citation_doi" content="10.20377/jfr-353">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-353/files/schulz_3_naere_2020_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-32-no-3-2020.html">Vol. 32 No. 3 (2020): Transnational care: Families confronting borders</a><span class="sep">/</span>Articles</nav>
+<h1>Family lives on hold: Bureaucratic bordering in male refugees’ struggle for transnational care</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Lena Näre</div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-353">https://doi.org/10.20377/jfr-353</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> transnational families, transnational care, refugees, asylum seekers, men, border regime, bureaucratic bordering</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p>This article analyses practices of transnational care and the lives of male asylum seekers and refugee families in the context of increasingly restrictive border and migration regimes. Research on transnationalism, transnational families, and care among forced migrants has emphasised the importance of the institutional context in transnational care and family relations across borders. This article contributes to the extant literature by examining how bureaucratic bordering – within nation states and beyond – restricts the possibilities of refugees in providing care to their family members and reuniting. The article also examines the struggles experienced by male refugees at bureaucratic borders. These struggles reveal a central dimension to transnational care that relates to the bureaucracy of visas and residence permits. The article highlights the importance of temporality and examines how the lives of refugee families are affected by extended and bureaucratically induced waiting. The article is based on ethnographic research conducted on Iraqi and Afghan asylum seekers in Finland in 2017–2019 and focuses on three asylum seekers in particular – namely, Amal, Sajed, and Yasin.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_3_naere_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2020-12-02</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Näre, L. (2020). Family lives on hold: Bureaucratic bordering in male refugees’ struggle for transnational care. <i>Journal of Family Research</i>, <i>32</i>(3), 435–454. https://doi.org/10.20377/jfr-353</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-32-no-3-2020.html">Vol. 32 No. 3 (2020): Transnational care: Families confronting borders</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

@@ -1,0 +1,54 @@
+---
+pagetitle: "Managing uncertainty: Lone parents' time horizons and agency in the context of the COVID-19 pandemic"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/696">
+      <meta name="citation_title" content="Managing uncertainty: Lone parents' time horizons and agency in the context of the COVID-19 pandemic">
+      <meta name="citation_author" content="Núria Sánchez-Mira">
+      <meta name="citation_author" content="Benjamin Moles-Kalt">
+      <meta name="citation_author" content="Laura Bernardi">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="34">
+      <meta name="citation_issue" content="1">
+      <meta name="citation_firstpage" content="458">
+      <meta name="citation_lastpage" content="487">
+      <meta name="citation_publication_date" content="2022/04/01">
+      <meta name="citation_doi" content="10.20377/jfr-696">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-696/files/edoff_17_sanchez_etal_2022_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a><span class="sep">/</span>Articles</nav>
+<h1>Managing uncertainty: Lone parents' time horizons and agency in the context of the COVID-19 pandemic</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Núria Sánchez-Mira</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-6105-0149">https://orcid.org/0000-0001-6105-0149</a></div></div><div class="jfr-author"><div class="name">Benjamin Moles-Kalt</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-9148-4682">https://orcid.org/0000-0002-9148-4682</a></div></div><div class="jfr-author"><div class="name">Laura Bernardi</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-6885-4764">https://orcid.org/0000-0001-6885-4764</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-696">https://doi.org/10.20377/jfr-696</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> lone parenthood, lockdown, social distancing, resilience, life course, Switzerland</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>This article shows the analytical value of an approach that integrates theoretical elaborations about the temporal orientations of different types of agency (pragmatic, identity, and life course) and uncertainty management, to analyse how families dealt with the challenges emerged during the COVID-19 pandemic.</p><p><strong>Background: </strong>The pandemic has been a major shock that has seriously challenged families' ability to adapt to sudden changes affecting multiple domains of life. Switzerland established a low-intensity lockdown in the spring of 2020, with social-distancing measures based on official recommendations. Changes in employment situations and school closures resulted in significant alterations to family life. This study examines how individuals with a trajectory of lone parenthood dealt with the increased uncertainties generated by this novel context.</p><p><strong>Method: </strong>Empirical data stems from the fourth wave of fieldwork of the longitudinal project "The multiple paths of lone parenthood", ongoing in French-speaking Switzerland since 2012–2013. Semi-structured interviews were conducted with 26 participants between April and June 2020.</p><p><strong>Results: </strong>The emergence of novel situations, the ambiguity of social-distancing measures, and the breakdown of routines accentuated pragmatic agency for most families. With the chronification of uncertainty, parents sought to regain identity agency by restabilising everyday routines. Uncertainty about future developments diminished life course agency, especially for parents in more insecure situations.</p><p><strong>Conclusion: </strong>The study offers an original perspective on the challenges of living through increased uncertainty and changing environments triggered by the pandemic, by highlighting the relevance of temporalities for understanding agency within life course processes.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/edoff_17_sanchez_etal_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2022-04-01</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Sánchez-Mira, N., Moles-Kalt, B., &amp; Bernardi, L. (2022). Managing uncertainty: Lone parents’ time horizons and agency in the context of the COVID-19 pandemic. <i>Journal of Family Research</i>, <i>34</i>(1), 458–487. https://doi.org/10.20377/jfr-696</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

@@ -1,0 +1,33 @@
+---
+pagetitle: "Vol. 12 No. 3 (2000)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/65">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 12 No. 3 (2000)</nav>
+<h1>Vol. 12 No. 3 (2000)</h1>
+<div class="jfr-issue-meta">
+<p><strong>Published:</strong> 2000-12-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Familienpolitische%20Reformen%20in%20Frankreich%20zwischen%20den%20Jahren%201981%20und%201997%3A%20Kontinuit%C3%A4t%20oder%20Pfadwechsel%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Familienpolitische Reformen in Frankreich zwischen den Jahren 1981 und 1997: Kontinuität oder Pfadwechsel?</a></p><div class="authors">Claude Martin <span class="pages">p. 5-20</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Familienpolitische%20Reformen%20in%20Frankreich%20zwischen%20den%20Jahren%201981%20und%201997%3A%20Kontinuit%C3%A4t%20oder%20Pfadwechsel%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Intelligente%20Haussysteme%20f%C3%BCr%20Alte%20und%20Behinderte%20-%20eine%20neue%20Technologie%20wird%20in%20ihrer%20gesellschaftlichen%20Bedeutung%20%22konstruiert%22%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Intelligente Haussysteme für Alte und Behinderte - eine neue Technologie wird in ihrer gesellschaftlichen Bedeutung &quot;konstruiert&quot;</a></p><div class="authors">Sylke Schemenau <span class="pages">p. 21-38</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Intelligente%20Haussysteme%20f%C3%BCr%20Alte%20und%20Behinderte%20-%20eine%20neue%20Technologie%20wird%20in%20ihrer%20gesellschaftlichen%20Bedeutung%20%22konstruiert%22%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Telearbeit%2C%20Freizeit%20und%20Familie%3A%20Analyse%20des%20Zeitbudgets%20und%20der%20erlebten%20Beanspruchung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Telearbeit, Freizeit und Familie: Analyse des Zeitbudgets und der erlebten Beanspruchung: Telework, leisure time and family: analysis of the time budget and the experienced stress</a></p><div class="authors">Renate Schmook, Udo Konradt <span class="pages">p. 39-57</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Telearbeit%2C%20Freizeit%20und%20Familie%3A%20Analyse%20des%20Zeitbudgets%20und%20der%20erlebten%20Beanspruchung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Familie%20-%20biologische%20Grundlagen%2C%20fr%C3%BChe%20kulturelle%20Entwicklungen%3A%20Pl%C3%A4doyer%20f%C3%BCr%20eine%20integrierte%20evolutionstheoretische%20Betrachtungsweise%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die Familie - biologische Grundlagen, frühe kulturelle Entwicklungen: Plädoyer für eine integrierte evolutionstheoretische Betrachtungsweise</a></p><div class="authors">Wolfgang Lipp <span class="pages">p. 61-87</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Familie%20-%20biologische%20Grundlagen%2C%20fr%C3%BChe%20kulturelle%20Entwicklungen%3A%20Pl%C3%A4doyer%20f%C3%BCr%20eine%20integrierte%20evolutionstheoretische%20Betrachtungsweise%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Filiale%20Erwartungen%20und%20die%20Suche%20nach%20Unterst%C3%BCtzung%20durch%20die%20erwachsenen%20Kinder%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Filiale Erwartungen und die Suche nach Unterstützung durch die erwachsenen Kinder</a></p><div class="authors">Martin Pinquart <span class="pages">p. 88-100</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Filiale%20Erwartungen%20und%20die%20Suche%20nach%20Unterst%C3%BCtzung%20durch%20die%20erwachsenen%20Kinder%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

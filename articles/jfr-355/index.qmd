@@ -1,0 +1,53 @@
+---
+pagetitle: "The consequences of work-family conflict in families on the behavior of the child"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/355">
+      <meta name="citation_title" content="The consequences of work-family conflict in families on the behavior of the child">
+      <meta name="citation_author" content="Annelies Van den Eynde">
+      <meta name="citation_author" content="Elke Claessens">
+      <meta name="citation_author" content="Dimitri Mortelmans">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="32">
+      <meta name="citation_issue" content="1">
+      <meta name="citation_firstpage" content="123">
+      <meta name="citation_lastpage" content="144">
+      <meta name="citation_publication_date" content="2020/04/01">
+      <meta name="citation_doi" content="10.20377/jfr-355">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-355/files/schulz_vandeneynde_2020_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-32-no-1-2020.html">Vol. 32 No. 1 (2020)</a><span class="sep">/</span>Articles</nav>
+<h1>The consequences of work-family conflict in families on the behavior of the child</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Annelies Van den Eynde</div></div><div class="jfr-author"><div class="name">Elke Claessens</div></div><div class="jfr-author"><div class="name">Dimitri Mortelmans</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0003-3285-8223">https://orcid.org/0000-0003-3285-8223</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-355">https://doi.org/10.20377/jfr-355</a></div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p>The balancing act between work and family life can be a challenge that affects both the parents and other members of a family. This study investigates the effect of a parent’s experience of work-family conflict on the behavior of the child. Parental well-being and parenting act as mediators, as previous studies have suggested that this relationship does not run directly. Data from 969 children in the Pairfam database were analyzed using structural equation modelling. The results reveal that both directions of work-family conflict (WIF and FIW) have a negative impact on parental well-being, and only the specific negative spillover from family to work (FIW) influencing parenting performance. In addition, although good levels of well-being and adequate parenting have a positive influence on the behavior of children, the specific spillover effects from work responsibilities to the family (WIF) are apparently unrelated to parenting.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_vandeneynde_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2020-04-01</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Van den Eynde, A., Claessens, E., &amp; Mortelmans, D. (2020). The consequences of work-family conflict in families on the behavior of the child. <i>Journal of Family Research</i>, <i>32</i>(1), 123–144. https://doi.org/10.20377/jfr-355</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-32-no-1-2020.html">Vol. 32 No. 1 (2020)</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

@@ -1,0 +1,53 @@
+---
+pagetitle: "The double penalty: How female migrants manage family responsibilities in the Spanish dual labour market"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/497">
+      <meta name="citation_title" content="The double penalty: How female migrants manage family responsibilities in the Spanish dual labour market">
+      <meta name="citation_author" content="María Sánchez-Domínguez">
+      <meta name="citation_author" content="Luis Guirola Abenza">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="33">
+      <meta name="citation_issue" content="2">
+      <meta name="citation_firstpage" content="509">
+      <meta name="citation_lastpage" content="540">
+      <meta name="citation_publication_date" content="2021/09/06">
+      <meta name="citation_doi" content="10.20377/jfr-497">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-497/files/schulz_8_sanchez_2021_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-33-no-2-2021.html">Vol. 33 No. 2 (2021): Employment and family behavior after migration</a><span class="sep">/</span>Articles</nav>
+<h1>The double penalty: How female migrants manage family responsibilities in the Spanish dual labour market</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">María Sánchez-Domínguez</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-9942-4975">https://orcid.org/0000-0002-9942-4975</a></div></div><div class="jfr-author"><div class="name">Luis Guirola Abenza</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-9533-9493">https://orcid.org/0000-0001-9533-9493</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-497">https://doi.org/10.20377/jfr-497</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> gender, migrant workers, dual labor market, work-life-balance, Spain</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>This study examines the convergence of employment behaviour and work-life balance of foreign-born women with those of native-born Spanish women between 2014 and 2018.</p><p><strong>Background: </strong>The changing role of women in the labour market is a central development of the past century. However, the study of female labour market participation has focused on native women, typically with a college education.</p><p><strong>Method: </strong>We use the Spanish Labour Force Survey and its 2018 ad hoc module on the reconciliation of work and family life to compare the working behaviours of native and migrant women. We use a matching algorithm to construct a sample of native workers with comparable human capital and living arrangement characteristics.</p><p><strong>Results: </strong>The segmentation of the Spanish labour market leads to the concentration of female immigrants in specific occupational niches with precarious employment conditions, regardless of the length of their stay in the country. The country’s employment and care regime forces female migrants to deal with their care responsibilities differently than their native counterparts: i.e., migrants are more likely than natives to interrupt their employment to fulfil household duties, and are less likely to engage in part-time work and to outsource care provision to family and professional caregivers.</p><p><strong>Conclusion: </strong>Female immigrants are doubly penalised as both immigrants and mothers.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_8_sanchez_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2021-09-06</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Sánchez-Domínguez, M., &amp; Guirola Abenza, L. (2021). The double penalty: How female migrants manage family responsibilities in the Spanish dual labour market. <i>Journal of Family Research</i>, <i>33</i>(2), 509–540. https://doi.org/10.20377/jfr-497</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-33-no-2-2021.html">Vol. 33 No. 2 (2021): Employment and family behavior after migration</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

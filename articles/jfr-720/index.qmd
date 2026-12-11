@@ -1,0 +1,52 @@
+---
+pagetitle: "Impact of the COVID-19 pandemic on young adults experiencing dual family life after high-conflict divorce"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/720">
+      <meta name="citation_title" content="Impact of the COVID-19 pandemic on young adults experiencing dual family life after high-conflict divorce">
+      <meta name="citation_author" content="Inge Pasteels">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="34">
+      <meta name="citation_issue" content="1">
+      <meta name="citation_firstpage" content="488">
+      <meta name="citation_lastpage" content="511">
+      <meta name="citation_publication_date" content="2022/04/01">
+      <meta name="citation_doi" content="10.20377/jfr-720">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-720/files/edoff_18_Pasteels_2022_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a><span class="sep">/</span>Articles</nav>
+<h1>Impact of the COVID-19 pandemic on young adults experiencing dual family life after high-conflict divorce</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Inge Pasteels</div><div class="aff">PXL University of Applied Sciences and Arts</div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-720">https://doi.org/10.20377/jfr-720</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> high-conflict divorce, divorce transition impasse, family policy, family policydual family life, COVID-19</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>This paper describes the impact of the COVID-19 pandemic on the family lives of young adults whose parents had been through a high-conflict divorce and the extent to which these 18-to-30-year-olds believed the COVID-19 measures accommodated for their family situation.</p><p><strong>Background: </strong>Impact of the COVID-19 pandemic on family lives has been described in recent literature but no attention has been paid to young adults experiencing parental conflict due to a divorce transition impasse.</p><p><strong>Method: </strong>Data from 24 in-depth interviews were collected in the Belgian province of Limburg using a semi-structured interview guide with open questions and analysed via Nvivo.</p><p><strong>Results: </strong>Frequency of contact with parents decreased, contact with parents living abroad became nearly impossible. Different interpretations of and approaches to the rules led to frustration and quarrelling in families. The quality of the relationship with parents changed, often in a negative way. Respondents indicated that to their opinion due consideration had not been given to the situation of young adults with divorced parents.</p><p><strong>Conclusion: </strong>In order to adequately develop COVID-19 rules that are tailored to a wide range of families, with attention to the most vulnerable ones, we recommend that policy makers define a family by using a “feeling family paradigm” rather than defining a family in terms of a household and that they include a multi-actor and multi-disciplinary perspective in the decision-making processes.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/edoff_18_Pasteels_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2022-04-01</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Pasteels, I. (2022). Impact of the COVID-19 pandemic on young adults experiencing dual family life after high-conflict divorce. <i>Journal of Family Research</i>, <i>34</i>(1), 488–511. https://doi.org/10.20377/jfr-720</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

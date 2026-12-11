@@ -1,0 +1,32 @@
+---
+pagetitle: "Vol. 9 No. 2 (1997)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/73">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 9 No. 2 (1997)</nav>
+<h1>Vol. 9 No. 2 (1997)</h1>
+<div class="jfr-issue-meta">
+<p><strong>Published:</strong> 1997-09-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Dyadisches%20Coping%3A%20theoretischer%20und%20empirischer%20Stand%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Dyadisches Coping: theoretischer und empirischer Stand: Dyadic coping: current theoretical and empirical situation</a></p><div class="authors">Guy Bodenmann <span class="pages">p. 7-25</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Dyadisches%20Coping%3A%20theoretischer%20und%20empirischer%20Stand%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Jung%2C%20ledig%20sucht%3A%20die%20Welt%20der%20Singles%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Jung, ledig sucht: die Welt der Singles: Young single person is looking for someone: the world of single persons</a></p><div class="authors">Andreas Hejj <span class="pages">p. 26-47</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Jung%2C%20ledig%20sucht%3A%20die%20Welt%20der%20Singles%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Eltern-%20und%20Kinderfreundschaften%20in%20Ost-%20und%20Westberlin%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Eltern- und Kinderfreundschaften in Ost- und Westberlin: Friendships between parents and children in East and West Berlin</a></p><div class="authors">Harald Uhlendorff <span class="pages">p. 48-68</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Eltern-%20und%20Kinderfreundschaften%20in%20Ost-%20und%20Westberlin%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Beziehung%20zwischen%20Stiefkindern%20und%20Stiefeltern%20als%20Folgebeziehung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die Beziehung zwischen Stiefkindern und Stiefeltern als Folgebeziehung: The relationship between stepchildren and stepparents as a subsequent relationship</a></p><div class="authors">Richard M. L. Müller-Schlotmann <span class="pages">p. 69-83</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Beziehung%20zwischen%20Stiefkindern%20und%20Stiefeltern%20als%20Folgebeziehung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

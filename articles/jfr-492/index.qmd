@@ -1,0 +1,55 @@
+---
+pagetitle: "From \"guest workers\" to EU migrants: A gendered view on the labour market integration of different arrival cohorts in Germany"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/492">
+      <meta name="citation_title" content="From &quot;guest workers&quot; to EU migrants: A gendered view on the labour market integration of different arrival cohorts in Germany">
+      <meta name="citation_author" content="Maximilian Sprengholz">
+      <meta name="citation_author" content="Claudia Diehl">
+      <meta name="citation_author" content="Johannes Giesecke">
+      <meta name="citation_author" content="Michaela Kreyenfeld">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="33">
+      <meta name="citation_issue" content="2">
+      <meta name="citation_firstpage" content="252">
+      <meta name="citation_lastpage" content="283">
+      <meta name="citation_publication_date" content="2021/09/06">
+      <meta name="citation_doi" content="10.20377/jfr-492">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-492/files/schulz_2_sprengholz_2021_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-33-no-2-2021.html">Vol. 33 No. 2 (2021): Employment and family behavior after migration</a><span class="sep">/</span>Articles</nav>
+<h1>From &quot;guest workers&quot; to EU migrants: A gendered view on the labour market integration of different arrival cohorts in Germany</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Maximilian Sprengholz</div><div class="aff">Humboldt-Universität zu Berlin</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0003-3829-3665">https://orcid.org/0000-0003-3829-3665</a></div></div><div class="jfr-author"><div class="name">Claudia Diehl</div><div class="aff">University of Konstanz</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-5309-2960">https://orcid.org/0000-0002-5309-2960</a></div></div><div class="jfr-author"><div class="name">Johannes Giesecke</div><div class="aff">Humboldt-Universität zu Berlin</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-6678-5811">https://orcid.org/0000-0002-6678-5811</a></div></div><div class="jfr-author"><div class="name">Michaela Kreyenfeld</div><div class="aff">Hertie School</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-9420-3818">https://orcid.org/0000-0001-9420-3818</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-492">https://doi.org/10.20377/jfr-492</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> immigration, integration, labor market, women, arrival cohorts, Germany</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective:</strong> This paper draws on data from the Microcensus to provide a long-term overview of the labour market performance of different arrival cohorts of non-German women and men who immigrated to (western) Germany.</p><p><strong>Background:</strong> While there is a large body of research on the labour market outcomes of migrants to Germany, a long-term and gender-specific overview is missing.</p><p><strong>Method:</strong> We provide descriptive analyses of the employment rates, working hours, and occupational status levels of different arrival cohorts by gender, calendar year, and duration of stay. The data cover the time period 1976-2015.</p><p><strong>Results:</strong> With the exception of the earliest cohort, migrant women and men were consistently less likely to be employed than their German counterparts. While the average working hours of migrant women of earlier cohorts were longer than those of German women, this pattern reversed due to a considerable decline in the average working hours of migrant women across subsequent cohorts. The occupational status levels of female and male migrants increased across the arrival cohorts, corresponding to higher levels of education. Analyses by duration of stay indicate that the occupational status of the arrival cohorts tended to decline during their initial years of residence, and to stagnate thereafter. This pattern seems to be due in part to selective outmigration.</p><p><strong>Conclusion:</strong> Our results clearly show that the labour market performance of immigrants varied greatly by arrival cohort, reflecting the conditions and policy contexts during which they entered Germany. This conclusion applied especially to migrant women.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_2_sprengholz_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2021-09-06</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Sprengholz, M., Diehl, C., Giesecke, J., &amp; Kreyenfeld, M. (2021). From "guest workers" to EU migrants: A gendered view on the labour market integration of different arrival cohorts in Germany. <i>Journal of Family Research</i>, <i>33</i>(2), 252–283. https://doi.org/10.20377/jfr-492</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-33-no-2-2021.html">Vol. 33 No. 2 (2021): Employment and family behavior after migration</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

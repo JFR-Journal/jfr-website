@@ -1,0 +1,362 @@
+---
+pagetitle: "Archive"
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span>Archive</nav>
+<h1 class="jfr-page-title">Archive</h1>
+<div class="jfr-ssoar-note"><strong>Note:</strong> On this temporary website, articles from 2020 on are available in full, including appendices and replication files. Issues from 1989 to 2019 list their articles with links to the full texts at the Social Science Open Access Repository (SSOAR). <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Browse all issues of the Zeitschrift für Familienforschung at SSOAR →</a></div>
+<div style="padding: 8px 0 24px; margin: 0 0 28px; border-bottom: 1px solid #dde3ea;">
+<p style="margin: 0 0 22px; font-size: 17px; line-height: 1.6;"><strong>38 volumes of family research:</strong> from the first issue in 1989 to today's continuous publication, browse every volume of the <strong>Journal of Family Research</strong>.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0;">
+<div style="flex: 1 1 150px; padding: 0 16px 0 0; border-left: 3px solid #f2b872; padding-left: 14px; margin: 0 0 12px;">
+<p style="margin: 0; font-size: 20px; font-weight: bold; color: #00457d;">1989</p>
+<p style="margin: 2px 0 0; font-size: 14px; color: #3d4752;">First issue</p>
+</div>
+<div style="flex: 1 1 150px; padding: 0 16px 0 14px; border-left: 3px solid #f2b872; margin: 0 0 12px;">
+<p style="margin: 0; font-size: 20px; font-weight: bold; color: #00457d;">2019</p>
+<p style="margin: 2px 0 0; font-size: 14px; color: #3d4752;">English-only publication</p>
+</div>
+<div style="flex: 1 1 150px; padding: 0 16px 0 14px; border-left: 3px solid #f2b872; margin: 0 0 12px;">
+<p style="margin: 0; font-size: 20px; font-weight: bold; color: #00457d;">2020</p>
+<p style="margin: 2px 0 0; font-size: 14px; color: #3d4752;">Open access with University of Bamberg Press</p>
+</div>
+<div style="flex: 1 1 150px; padding: 0 16px 0 14px; border-left: 3px solid #f2b872; margin: 0 0 12px;">
+<p style="margin: 0; font-size: 20px; font-weight: bold; color: #00457d;">2023</p>
+<p style="margin: 2px 0 0; font-size: 14px; color: #3d4752;">Continuous publication in annual volumes</p>
+</div>
+</div>
+</div>
+<p style="margin: 0 0 14px; font-size: 20px; font-weight: bold; color: #00457d;">Recent volumes</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin: 0 0 32px;">
+<a style="flex: 1 1 140px; display: block; padding: 18px; background: #00457d; border-radius: 6px; text-decoration: none; border-top: 3px solid #00457d;" href="/issues/vol-38-2026.html"><span style="display: block; font-size: 30px; font-weight: bold; line-height: 1.1; color: #ffffff;">2026</span><span style="display: block; margin-top: 4px; font-size: 14px; color: #d5e3f1;">Volume 38 →</span><span style="display: table; margin: 10px 0 0; padding: 2px 10px; background: #f2b872; color: #1f2933; border-radius: 999px; font-size: 12px; font-weight: bold; line-height: 1.5;">Current volume</span></a> <a style="flex: 1 1 140px; display: block; padding: 18px; background: #f4f7fa; border-radius: 6px; text-decoration: none; border-top: 3px solid #00457d;" href="/issues/vol-37-2025.html"><span style="display: block; font-size: 30px; font-weight: bold; line-height: 1.1; color: #00457d;">2025</span><span style="display: block; margin-top: 4px; font-size: 14px; color: #3d4752;">Volume 37 →</span></a> <a style="flex: 1 1 140px; display: block; padding: 18px; background: #f4f7fa; border-radius: 6px; text-decoration: none; border-top: 3px solid #00457d;" href="/issues/vol-36-2024.html"><span style="display: block; font-size: 30px; font-weight: bold; line-height: 1.1; color: #00457d;">2024</span><span style="display: block; margin-top: 4px; font-size: 14px; color: #3d4752;">Volume 36 →</span></a> <a style="flex: 1 1 140px; display: block; padding: 18px; background: #f4f7fa; border-radius: 6px; text-decoration: none; border-top: 3px solid #00457d;" href="/issues/vol-35-2023.html"><span style="display: block; font-size: 30px; font-weight: bold; line-height: 1.1; color: #00457d;">2023</span><span style="display: block; margin-top: 4px; font-size: 14px; color: #3d4752;">Volume 35 →</span></a>
+</div>
+<p style="margin: 0 0 14px; font-size: 20px; font-weight: bold; color: #00457d;">All issues</p>
+<details style="margin: 0 0 12px; border: 1px solid #dde3ea; border-radius: 6px;" open=""><summary style="cursor: pointer; padding: 14px 18px; background: #f4f7fa; border-radius: 6px; font-size: 17px; font-weight: bold; color: #00457d;">2020–2022 <span style="font-size: 14px; font-weight: normal; color: #5b6673;">· Vol. 32–34 · 10 issues</span></summary><div style="padding: 4px 18px 8px;">
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2022</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 34</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-34-no-1-2022.html"><strong>No. 1</strong> · Family lives during the COVID-19 pandemic in European societies</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-34-no-2-2022.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-34-no-3-2022.html"><strong>No. 3</strong> · Labour market, families and public policies shaping gender and parenting</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-34-no-4-2022.html"><strong>No. 4</strong> · Work-family conflict from the perspective of the family</a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2021</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 33</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-33-no-1-2021.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-33-no-2-2021.html"><strong>No. 2</strong> · Employment and family behavior after migration</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-33-no-3-2021.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2020</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 32</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-32-no-1-2020.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-32-no-2-2020.html"><strong>No. 2</strong> · Parental work and family/child well-being</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-32-no-3-2020.html"><strong>No. 3</strong> · Transnational care: Families confronting borders</a>
+</div>
+</div>
+</div>
+</details><details style="margin: 0 0 12px; border: 1px solid #dde3ea; border-radius: 6px;"><summary style="cursor: pointer; padding: 14px 18px; background: #f4f7fa; border-radius: 6px; font-size: 17px; font-weight: bold; color: #00457d;">2010–2019 <span style="font-size: 14px; font-weight: normal; color: #5b6673;">· Vol. 22–31 · 30 issues</span></summary><div style="padding: 4px 18px 8px;">
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2019</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 31</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-31-no-1-2019.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-31-no-2-2019.html"><strong>No. 2</strong> · Families, health, and well-being</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-31-no-3-2019.html"><strong>No. 3</strong> · Family migration processes in a comparative perspective</a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2018</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 30</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-30-no-1-2018.html"><strong>No. 1</strong> · Zeitverwendung in der Familie</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-30-no-2-2018.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-30-no-3-2018.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2017</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 29</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-29-no-1-2017.html"><strong>No. 1</strong> · Väter und Berufstätigkeit</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-29-no-2-2017.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-29-no-3-2017.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2016</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 28</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-28-no-1-2016.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-28-no-2-2016.html"><strong>No. 2</strong> · Das Recht und der Wandel der Familie: ein Spannungsverhältnis?</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-28-no-3-2016.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2015</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 27</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-27-no-1-2015.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-27-no-2-2015.html"><strong>No. 2</strong> · Eltern, Kind, Schule – ein kompliziertes Verhältnis?</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-27-no-3-2015.html"><strong>No. 3</strong> · Kinderlosigkeit und Kinderreichtum - Gründe und Daten für eine paritätsspezifische Fertilitätsforschung</a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2014</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 26</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-26-no-1-2014.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-26-no-2-2014.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-26-no-3-2014.html"><strong>No. 3</strong> · Timing and spacing of births: Effects for parents and children</a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2013</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 25</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-25-no-1-2013.html"><strong>No. 1</strong> · Türkische Familien in Deutschland</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-25-no-2-2013.html"><strong>No. 2</strong> · Elterngeld und Elternzeit in Deutschland: Ziele, Diskurse und Wirkungen</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-25-no-3-2013.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2012</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 24</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-24-no-1-2012.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-24-no-2-2012.html"><strong>No. 2</strong> · Frühe Förderung in der Familie</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-24-no-3-2012.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2011</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 23</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-23-no-1-2011.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-23-no-2-2011.html"><strong>No. 2</strong> · The dynamics of stepfamilies in cross-national perspective</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-23-no-3-2011.html"><strong>No. 3</strong> · Online dating: Social innovation and a tool for research on partnership formation</a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2010</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 22</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-22-no-1-2010.html"><strong>No. 1</strong> · Minority ethnic groups' marriage patterns in Europe</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-22-no-2-2010.html"><strong>No. 2</strong> · Mobility and family</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-22-no-3-2010.html"><strong>No. 3</strong> · Gender relations in Central and Eastern Europe – Change or continuity?</a>
+</div>
+</div>
+</div>
+</details><details style="margin: 0 0 12px; border: 1px solid #dde3ea; border-radius: 6px;"><summary style="cursor: pointer; padding: 14px 18px; background: #f4f7fa; border-radius: 6px; font-size: 17px; font-weight: bold; color: #00457d;">2000–2009 <span style="font-size: 14px; font-weight: normal; color: #5b6673;">· Vol. 12–21 · 30 issues</span></summary><div style="padding: 4px 18px 8px;">
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2009</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 21</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-21-no-1-2009.html"><strong>No. 1</strong> · Forschungsbeiträge aus den Disziplinen</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-21-no-2-2009.html"><strong>No. 2</strong> · Child poverty in Europe</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-21-no-3-2009.html"><strong>No. 3</strong> · Fertilität und Frauenerwerbstätigkeit</a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2008</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 20</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-20-no-1-2008.html"><strong>No. 1</strong> · Ein Rückblick</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-20-no-2-2008.html"><strong>No. 2</strong> · Forschungsbeiträge aus den Disziplinen</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-20-no-3-2008.html"><strong>No. 3</strong> · Forschungsbeiträge aus den Disziplinen</a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2007</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 19</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-19-no-1-2007.html"><strong>No. 1</strong> · Family change among immigrants. Examples from Germany and Sweden</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-19-no-2-2007.html"><strong>No. 2</strong> · Forschungsbeiträge aus den Disziplinen</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-19-no-3-2007.html"><strong>No. 3</strong> · Dual-career couples</a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2006</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 18</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-18-no-1-2006.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-18-no-2-2006.html"><strong>No. 2</strong> · Wo steht die Familienforschung?</a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-18-no-3-2006.html"><strong>No. 3</strong> · Generationentransfers</a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2005</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 17</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-17-no-1-2005.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-17-no-2-2005.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-17-no-3-2005.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2004</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 16</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-16-no-1-2004.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-16-no-2-2004.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-16-no-3-2004.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2003</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 15</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-15-no-1-2003.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-15-no-2-2003.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-15-no-3-2003.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2002</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 14</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-14-no-1-2002.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-14-no-2-2002.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-14-no-3-2002.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2001</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 13</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-13-no-1-2001.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-13-no-2-2001.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-13-no-3-2001.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">2000</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 12</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-12-no-1-2000.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-12-no-2-2000.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-12-no-3-2000.html"><strong>No. 3</strong></a>
+</div>
+</div>
+</div>
+</details><details style="margin: 0 0 12px; border: 1px solid #dde3ea; border-radius: 6px;"><summary style="cursor: pointer; padding: 14px 18px; background: #f4f7fa; border-radius: 6px; font-size: 17px; font-weight: bold; color: #00457d;">1989–1999 <span style="font-size: 14px; font-weight: normal; color: #5b6673;">· Vol. 1–11 · 29 issues</span></summary><div style="padding: 4px 18px 8px;">
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">1999</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 11</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-11-no-1-1999.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-11-no-2-1999.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-11-no-3-1999.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">1998</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 10</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-10-no-1-1998.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-10-no-2-1998.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-10-no-3-1998.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">1997</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 9</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-9-no-1-1997.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-9-no-2-1997.html"><strong>No. 2</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">1996</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 8</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-8-no-1-1996.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-8-no-2-1996.html"><strong>No. 2</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">1995</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 7</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-7-no-1-1995.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-7-no-2-1995.html"><strong>No. 2</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">1994</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 6</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-6-no-1-2-1994.html"><strong>No. 1/2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-6-no-3-1994.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">1993</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 5</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-5-no-1-1993.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-5-no-2-1993.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-5-no-3-1993.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">1992</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 4</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-4-no-1-1992.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-4-no-2-1992.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-4-no-3-1992.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">1991</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 3</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-3-no-1-1991.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-3-no-2-1991.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-3-no-3-1991.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">1990</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 2</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-2-no-1-1990.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-2-no-2-1990.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-2-no-3-1990.html"><strong>No. 3</strong></a>
+</div>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6ebf0;">
+<div style="flex: 0 0 64px;">
+<p style="margin: 0; font-size: 18px; font-weight: bold; color: #00457d;">1989</p>
+<p style="margin: 0; font-size: 12px; color: #5b6673;">Vol. 1</p>
+</div>
+<div style="flex: 1 1 auto; padding-top: 2px;">
+<a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-1-no-1-1989.html"><strong>No. 1</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-1-no-2-1989.html"><strong>No. 2</strong></a><a style="display: table; margin: 0 0 8px; padding: 5px 12px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; color: #00457d; font-size: 14px; text-decoration: none;" href="/issues/vol-1-no-3-1989.html"><strong>No. 3</strong></a>
+</div>
+</div>
+</div>
+</details>
+```
+

@@ -1,0 +1,35 @@
+---
+pagetitle: "Vol. 30 No. 2 (2018)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/14">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 30 No. 2 (2018)</nav>
+<h1>Vol. 30 No. 2 (2018)</h1>
+<div class="jfr-issue-meta">
+<p><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-2018-30-2">https://doi.org/10.20377/jfr-2018-30-2</a></p>
+<p><strong>Published:</strong> 2018-09-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Editorial</a></p><div class="authors">Henriette Engelhardt-Wölfler, Kurt P. Bierschock <span class="pages">p. 122</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v30i2.01%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die Bedeutung öffentlicher Kinderbetreuung für die Erwerbsentscheidung und den Erwerbsumfang von Müttern beim beruflichen Wiedereinstieg: The relevance of public childcare for the decision on and working hours of mothers’ re-entry into the labor market</a></p><div class="authors">Katharina Diener, Anne Berngruber <span class="pages">p. 123-150</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v30i2.01%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v30i2.02%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Sandkastengespräche im Netz? Leitbilder „guter Erziehung“ in einem digitalen Elternforum: Playground chatter on the internet? Models of “good parenting” in a parent online forum</a></p><div class="authors">Fabian Gülzau <span class="pages">p. 151-175</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v30i2.02%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v30i2.03%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die animierte Familie. Darstellungen von Familien in Zeichentrickserien: The animated family. Family life and the roles of mothers and fathers in cartoon series</a></p><div class="authors">Wiebke Schulz, Ulrike Zartler <span class="pages">p. 176-193</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v30i2.03%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v30i2.04%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Reproduktionsmedizin und Familiengründung – Potentiale sozialwissenschaftlicher Datensätze in Deutschland: Reproductive medicine and family formation ‒ Potentials of social science data sets in Germany</a></p><div class="authors">Anne-Kristin Kuhnt, Eva Depenbrock, Sabrina Unkelbach <span class="pages">p. 194-215</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v30i2.04%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v30i2.05%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Erwachsene Kinder psychisch erkrankter Eltern: Ergebnisse einer explorativen Fragebogenstudie: Adult children of parents with mental illnesses: Results from an exploratory survey</a></p><div class="authors">Johannes Jungbauer, Katharina Heitmann, Andrea Westphal, Miriam Vock <span class="pages">p. 216-229</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v30i2.05%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

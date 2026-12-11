@@ -1,0 +1,96 @@
+---
+pagetitle: "Editorial Team"
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span>Editorial Team</nav>
+<h1 class="jfr-page-title">Editorial Team</h1>
+<h2 style="margin: 8px 0 16px; padding: 0 0 8px; border-bottom: 1px solid #dde3ea; font-size: 24px; color: #00457d;">Editor-in-chief</h2>
+<div style="margin: 0 0 8px; padding: 22px 24px; background: #00457d; border-radius: 6px;">
+<p style="margin: 0; font-size: 20px; font-weight: bold; color: #ffffff;">Henriette Engelhardt-Wölfler</p>
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: #e3ecf6;">University of Bamberg &amp; ifb Bamberg, Germany</p>
+<p style="margin: 12px 0 0;"><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.4); border-radius: 999px; font-size: 14px; color: #ffffff; text-decoration: none;" href="https://www.uni-bamberg.de/demografie/professur/henriette-engelhardt-woelfler/" target="_blank" rel="noopener">Website ↗</a><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.4); border-radius: 999px; font-size: 14px; color: #ffffff; text-decoration: none;" href="https://orcid.org/0000-0002-4402-5256" target="_blank" rel="noopener"><img style="width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px;" src="https://ubp.uni-bamberg.de/jfr/public/site/images/mraab/orcid-id.png" alt="">ORCID ↗</a></p>
+</div>
+<h2 style="margin: 40px 0 16px; padding: 0 0 8px; border-bottom: 1px solid #dde3ea; font-size: 24px; color: #00457d;">Editors</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin: 0 0 8px;">
+<div style="flex: 1 1 260px; padding: 16px 18px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;">Caroline Berghammer</p>
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: #3d4752;">Vienna Institute of Demography, Austria</p>
+<p style="margin: 12px 0 0;"><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://www.oeaw.ac.at/vid/institute/vid-team/caroline-berghammer" target="_blank" rel="noopener">Website ↗</a><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://orcid.org/0000-0003-4955-8729" target="_blank" rel="noopener"><img style="width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px;" src="https://ubp.uni-bamberg.de/jfr/public/site/images/mraab/orcid-id.png" alt="">ORCID ↗</a></p>
+</div>
+<div style="flex: 1 1 260px; padding: 16px 18px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;">Charlotte Faircloth</p>
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: #3d4752;">University College London, Great Britain</p>
+<p style="margin: 12px 0 0;"><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://profiles.ucl.ac.uk/62431-charlotte-faircloth" target="_blank" rel="noopener">Website ↗</a><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://orcid.org/0000-0002-2919-2814" target="_blank" rel="noopener"><img style="width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px;" src="https://ubp.uni-bamberg.de/jfr/public/site/images/mraab/orcid-id.png" alt="">ORCID ↗</a></p>
+</div>
+<div style="flex: 1 1 260px; padding: 16px 18px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;">Thomas Leopold</p>
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: #3d4752;">University of Cologne, Germany</p>
+<p style="margin: 12px 0 0;"><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://wiso.uni-koeln.de/de/forschung/professorinnen/professorinnen-a-bis-z/prof-dr-thomas-leopold" target="_blank" rel="noopener">Website ↗</a><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://orcid.org/0000-0001-5554-3254" target="_blank" rel="noopener"><img style="width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px;" src="https://ubp.uni-bamberg.de/jfr/public/site/images/mraab/orcid-id.png" alt="">ORCID ↗</a></p>
+</div>
+<div style="flex: 1 1 260px; padding: 16px 18px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;">Marcel Raab</p>
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: #3d4752;">ifb Bamberg, Germany</p>
+<p style="margin: 12px 0 0;"><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://www.ifb.bayern.de/ueber/mitarbeiterinnen/raab.php" target="_blank" rel="noopener">Website ↗</a><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://orcid.org/0000-0002-3097-1591" target="_blank" rel="noopener"><img style="width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px;" src="https://ubp.uni-bamberg.de/jfr/public/site/images/mraab/orcid-id.png" alt="">ORCID ↗</a></p>
+</div>
+<div style="flex: 1 1 260px; padding: 16px 18px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;">Eva-Maria Schmidt</p>
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: #3d4752;">Austrian Institute for Family Studies, Vienna, Austria</p>
+<p style="margin: 12px 0 0;"><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://ucrisportal.univie.ac.at/en/persons/eva-maria-schmidt/" target="_blank" rel="noopener">Website ↗</a><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://orcid.org/0000-0003-2309-249X" target="_blank" rel="noopener"><img style="width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px;" src="https://ubp.uni-bamberg.de/jfr/public/site/images/mraab/orcid-id.png" alt="">ORCID ↗</a></p>
+</div>
+<div style="flex: 1 1 260px; padding: 16px 18px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;">Florian Schulz</p>
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: #3d4752;">ifb Bamberg &amp; University of Bamberg, Germany</p>
+<p style="margin: 12px 0 0;"><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://ifb.bayern.de/ueber/mitarbeiterinnen/schulz.php" target="_blank" rel="noopener">Website ↗</a><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://orcid.org/0000-0002-3865-6668" target="_blank" rel="noopener"><img style="width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px;" src="https://ubp.uni-bamberg.de/jfr/public/site/images/mraab/orcid-id.png" alt="">ORCID ↗</a></p>
+</div>
+<div style="flex: 1 1 260px; padding: 16px 18px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;">Emanuela Struffolino</p>
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: #3d4752;">University of Milan, Italy</p>
+<p style="margin: 12px 0 0;"><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://www.unimi.it/it/ugov/person/emanuela-struffolino" target="_blank" rel="noopener">Website ↗</a><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://orcid.org/0000-0002-6635-8748" target="_blank" rel="noopener"><img style="width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px;" src="https://ubp.uni-bamberg.de/jfr/public/site/images/mraab/orcid-id.png" alt="">ORCID ↗</a></p>
+</div>
+<div style="flex: 1 1 260px; padding: 16px 18px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;">Zachary Van Winkle</p>
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: #3d4752;">Sciences Po, Paris, France</p>
+<p style="margin: 12px 0 0;"><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://www.sciencespo.fr/osc/fr/content/zachary-van-winkle.html" target="_blank" rel="noopener">Website ↗</a><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://orcid.org/0000-0001-7756-6799" target="_blank" rel="noopener"><img style="width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px;" src="https://ubp.uni-bamberg.de/jfr/public/site/images/mraab/orcid-id.png" alt="">ORCID ↗</a></p>
+</div>
+<div style="flex: 1 1 260px; padding: 16px 18px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;">Hannah Zagel</p>
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: #3d4752;">Dortmund University, Germany</p>
+<p style="margin: 12px 0 0;"><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://ls.sowi.tu-dortmund.de/en/professorship/team/prof-dr-hannah-zagel/" target="_blank" rel="noopener">Website ↗</a><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://orcid.org/0000-0002-5307-3380" target="_blank" rel="noopener"><img style="width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px;" src="https://ubp.uni-bamberg.de/jfr/public/site/images/mraab/orcid-id.png" alt="">ORCID ↗</a></p>
+</div>
+<div style="flex: 1 1 260px; padding: 16px 18px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;">Ulrike Zartler</p>
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: #3d4752;">University of Vienna, Austria</p>
+<p style="margin: 12px 0 0;"><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://www.soz.univie.ac.at/ueber-uns/personen/personalverzeichnis/detailansicht-personalverzeichnis/user/zartleu6/inum/1125/backpid/83313/" target="_blank" rel="noopener">Website ↗</a><a style="display: inline-block; margin: 0 6px 0 0; padding: 3px 11px; background: #eaf1f8; border: 1px solid #c9d8e8; border-radius: 999px; font-size: 14px; color: #00457d; text-decoration: none;" href="https://orcid.org/0000-0002-8833-8713" target="_blank" rel="noopener"><img style="width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px;" src="https://ubp.uni-bamberg.de/jfr/public/site/images/mraab/orcid-id.png" alt="">ORCID ↗</a></p>
+</div>
+</div>
+<h2 style="margin: 40px 0 16px; padding: 0 0 8px; border-bottom: 1px solid #dde3ea; font-size: 24px; color: #00457d;">Editorial Office</h2>
+<p style="margin: 0 0 16px; font-size: 15px; line-height: 1.6;">The Editorial Office of the Journal of Family Research is located at the State Institute for Family Research at the University of Bamberg, Germany.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin: 0 0 16px;">
+<div style="flex: 1 1 170px; padding: 14px 16px; background: #ffffff; border: 1px solid #dde3ea; border-radius: 6px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;">Florian Schulz</p>
+<p style="margin: 2px 0 0; font-size: 15px; line-height: 1.4; color: #3d4752;">Managing Director of the journal</p>
+</div>
+<div style="flex: 1 1 170px; padding: 14px 16px; background: #ffffff; border: 1px solid #dde3ea; border-radius: 6px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;">Marcel Raab</p>
+<p style="margin: 2px 0 0; font-size: 15px; line-height: 1.4; color: #3d4752;">Deputy Managing Director</p>
+</div>
+<div style="flex: 1 1 170px; padding: 14px 16px; background: #ffffff; border: 1px solid #dde3ea; border-radius: 6px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;">Judith Mallandain</p>
+<p style="margin: 2px 0 0; font-size: 15px; line-height: 1.4; color: #3d4752;">Editorial Assistant</p>
+</div>
+</div>
+<p style="margin: 0; font-size: 15px;"><a style="display: inline-block; padding: 9px 16px; background: #00457d; color: #ffffff; border-radius: 4px; font-weight: bold; text-decoration: none;" href="mailto:jfr@ifb.uni-bamberg.de"><span class="fa fa-envelope" aria-hidden="true"> </span> jfr@ifb.uni-bamberg.de</a></p>
+```
+

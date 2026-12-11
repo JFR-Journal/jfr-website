@@ -1,0 +1,26 @@
+---
+pagetitle: "Data Privacy Policy"
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span>Data Privacy Policy</nav>
+<h1 class="jfr-page-title">Data Privacy Policy</h1>
+<div class="jfr-notice"><p class="k">This temporary website</p><p>From December 18, 2026 to January 6, 2027, the Journal of Family Research is served from this temporary website, hosted via GitHub Pages (GitHub Inc., USA). When you visit it, GitHub processes technical data such as your IP address in server logs to deliver the pages securely. This website sets no cookies and uses no tracking or analytics. There is no user registration or login on this site; the statement below refers to the regular journal system.</p></div>
+<p>The data collected from registered and non-registered users of this journal falls within the scope of the standard functioning of peer-reviewed journals. It includes information that makes communication possible for the editorial process; it is used to inform readers about the authorship and editing of content; it enables collecting aggregated data on readership behaviors, as well as tracking geopolitical and social elements of scholarly communication.</p>
+<p>This journal’s editorial team uses this data to guide its work in publishing and improving this journal. Data that will assist in developing this publishing platform may be shared with its developer Public Knowledge Project (PKP) in an anonymized and aggregated form, with appropriate exceptions such as article metrics. The data will not be sold by this journal or PKP nor will it be used for purposes other than those stated here. The authors are responsible for the human subject data of all figures that are reported in the article published in this journal.</p>
+<p>In case of acceptance, manuscripts, including the personal data they contain (such as author names and affiliations), may be processed with AI-assisted tools provided by third parties for typesetting, language correction and drafting alt text for figures. This takes place only after acceptance and never during peer review (see our <a href="/publication-policy.html#ai-production">policy on AI use in production</a>).</p>
+<p>Those involved in editing this journal seek to be compliant with industry standards for data privacy, including the European Union’s General Data Protection Regulation (GDPR) provision for "data subject rights" that include (a) breach notification; (b) right of access; (c) the right to be forgotten; (d) data portability; and (e) privacy by design. The GDPR also allows for the recognition of “the public interest in the availability of the data,” which has a particular salience for those involved in maintaining, with the greatest integrity possible, the public record of scholarly publishing.</p>
+<p><a href="https://www.uni-bamberg.de/rz/verfahrensweisen/datenschutz/datenschutzerklaerungen/allgemeine-datenschutzerklaerung/" target="_blank" rel="noopener">Data Privacy Statement</a>, University of Bamberg</p>
+```
+

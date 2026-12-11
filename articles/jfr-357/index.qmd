@@ -1,0 +1,53 @@
+---
+pagetitle: "Temporary employment and work‐life balance in Australia"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/357">
+      <meta name="citation_title" content="Temporary employment and work‐life balance in Australia">
+      <meta name="citation_author" content="Inga Laß">
+      <meta name="citation_author" content="Mark Wooden">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="32">
+      <meta name="citation_issue" content="2">
+      <meta name="citation_firstpage" content="214">
+      <meta name="citation_lastpage" content="248">
+      <meta name="citation_publication_date" content="2020/09/09">
+      <meta name="citation_doi" content="10.20377/jfr-357">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-357/files/schulz_214_lass_2020_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-32-no-2-2020.html">Vol. 32 No. 2 (2020): Parental work and family/child well-being</a><span class="sep">/</span>Articles</nav>
+<h1>Temporary employment and work‐life balance in Australia</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Inga Laß</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0003-4912-0356">https://orcid.org/0000-0003-4912-0356</a></div></div><div class="jfr-author"><div class="name">Mark Wooden</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0003-2236-4166">https://orcid.org/0000-0003-2236-4166</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-357">https://doi.org/10.20377/jfr-357</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> temporary employment, casual work, HILDA Survey, work-life balance, work-family conflict, Australia, longitudinal methods</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p>While it is often believed that temporary forms of employment, such as fixed-term contracts, casual work and temporary agency work, provide workers with more flexibility to balance work and private commitments, convincing empirical evidence on this issue is still scarce. This paper investigates the association between temporary employment and work-life balance in Australia, using longitudinal data from the Household, Income and Labour Dynamics in Australia Survey for the period 2001 to 2017. In contrast to previous studies, we compare results from pooled cross-sectional and fixed-effects regressions to investigate the role of time-constant unobserved worker characteristics in linking temporary employment and work-life outcomes. The results show that, after accounting for job characteristics and person-specific fixed-effects, among women only casual employment is unequivocally associated with better work-life outcomes than permanent employment. For men, we mostly find negative associations between all forms of temporary employment and work-life outcomes, but the magnitudes of these associations are much smaller and mostly insignificant in fixed-effects models. This result suggests that male temporary employees have stable unobserved traits that are connected to poorer work-life balance.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_214_lass_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2020-09-09</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Laß, I., &amp; Wooden, M. (2020). Temporary employment and work‐life balance in Australia. <i>Journal of Family Research</i>, <i>32</i>(2), 214–248. https://doi.org/10.20377/jfr-357</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-32-no-2-2020.html">Vol. 32 No. 2 (2020): Parental work and family/child well-being</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

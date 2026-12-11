@@ -1,0 +1,31 @@
+---
+pagetitle: "Vol. 2 No. 2 (1990)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/91">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 2 No. 2 (1990)</nav>
+<h1>Vol. 2 No. 2 (1990)</h1>
+<div class="jfr-issue-meta">
+<p><strong>Published:</strong> 1990-09-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Innerfamiliale%20Arbeitsteilung%3A%20mikro-soziologische%20Erkl%C3%A4rungsans%C3%A4tze%20und%20empirische%20Beobachtungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Innerfamiliale Arbeitsteilung: mikro-soziologische Erklärungsansätze und empirische Beobachtungen: Intra-family division of labor: micro-sociological explanation approaches and empirical observations</a></p><div class="authors">Francois Höpflinger, Maria Charles <span class="pages">p. 87-113</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Innerfamiliale%20Arbeitsteilung%3A%20mikro-soziologische%20Erkl%C3%A4rungsans%C3%A4tze%20und%20empirische%20Beobachtungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Ehe%20und%20Familie%3A%20ein%20empirischer%20Beitrag%20zum%20Einflu%C3%9F%20des%20Familienstandes%20auf%20den%20Kinderwunsch%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Ehe und Familie: ein empirischer Beitrag zum Einfluß des Familienstandes auf den Kinderwunsch: Marriage and family: an empirical article regarding the influence of marital status on the desire for children</a></p><div class="authors">Thomas Klein <span class="pages">p. 114-127</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Ehe%20und%20Familie%3A%20ein%20empirischer%20Beitrag%20zum%20Einflu%C3%9F%20des%20Familienstandes%20auf%20den%20Kinderwunsch%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Familie%20und%20Wohnen%3A%20Wohnbed%C3%BCrfnisse%20im%20Wandel%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Familie und Wohnen: Wohnbedürfnisse im Wandel: Families and homes: changing needs in housing</a></p><div class="authors">Wolfgang Lipp <span class="pages">p. 128-142</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Familie%20und%20Wohnen%3A%20Wohnbed%C3%BCrfnisse%20im%20Wandel%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

@@ -1,0 +1,56 @@
+---
+pagetitle: "Parental repartnering and child well-being: What role does coresidence play?"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/767">
+      <meta name="citation_title" content="Parental repartnering and child well-being: What role does coresidence play?">
+      <meta name="citation_author" content="Jana Kuhlemann">
+      <meta name="citation_author" content="Sandra Krapf">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="34">
+      <meta name="citation_issue" content="2">
+      <meta name="citation_firstpage" content="823">
+      <meta name="citation_lastpage" content="846">
+      <meta name="citation_publication_date" content="2022/09/14">
+      <meta name="citation_doi" content="10.20377/jfr-767">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-767/files/edoff_10_Kuhlemann_Krapf_jfr_2022_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-34-no-2-2022.html">Vol. 34 No. 2 (2022)</a><span class="sep">/</span>Articles</nav>
+<h1>Parental repartnering and child well-being: What role does coresidence play?</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Jana Kuhlemann</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-6238-3436">https://orcid.org/0000-0002-6238-3436</a></div></div><div class="jfr-author"><div class="name">Sandra Krapf</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-4139-6369">https://orcid.org/0000-0002-4139-6369</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-767">https://doi.org/10.20377/jfr-767</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> fixed effects analysis, stepfamilies, family structure</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>The paper examines the effects of parental repartnering (including residential and nonresidential partnerships) on children’s well-being.</p><p><strong>Background: </strong>An increasing number of children experience the repartnering of their parents. While previous research has focused on coresidential repartnering, this paper also considers the transition to a steady nonresidential (living apart together – LAT) partnership of formerly single parents. Specifically, the paper examines whether these transitions differ in their effect on children.</p><p><strong>Method: </strong>This study uses data from the German Family Panel (pairfam) to analyze the effects of parental repartnering on children’s emotional and behavioral well-being. The children in the sample were seven to 16 years old. Individual fixed effects regressions were estimated for two types of parental partnership transitions: the formation of a LAT partnership and the formation of a coresidential partnership.</p><p><strong>Results: </strong>The results show that children's emotional symptoms increased in response to both parental LAT repartnering and coresidential repartnering, whereas children’s conduct problems increased only in response to parental coresidential repartnering.</p><p><strong>Conclusion: </strong>These findings suggest that the formation of a nonresidential partnership by a parent can affect children's emotional well-being, and thus should be considered when analyzing post-separation family development.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/edoff_10_Kuhlemann_Krapf_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block jfr-suppl"><p class="jfr-label">Additional Files</p>
+<a class="" href="files/schulz_Kuhlemann_Krapf_jfr_2022_appendix.pdf"><i class="bi bi-file-earmark-pdf"></i> Appendix</a><a class="" href="files/schulz_jfr-767_2022_kuhlemann_krapf_replication_code.zip"><i class="bi bi-file-earmark-zip"></i> Replication files</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2022-09-14</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Kuhlemann, J., &amp; Krapf, S. (2022). Parental repartnering and child well-being: What role does coresidence play?. <i>Journal of Family Research</i>, <i>34</i>(2), 823–846. https://doi.org/10.20377/jfr-767</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-34-no-2-2022.html">Vol. 34 No. 2 (2022)</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

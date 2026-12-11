@@ -1,0 +1,56 @@
+---
+pagetitle: "Income, ethnic diversity and family life in East London during the first wave of the pandemic: An assets approach"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/725">
+      <meta name="citation_title" content="Income, ethnic diversity and family life in East London during the first wave of the pandemic: An assets approach">
+      <meta name="citation_author" content="Claire Cameron">
+      <meta name="citation_author" content="Margaret O'Brien">
+      <meta name="citation_author" content="Lydia Whitaker">
+      <meta name="citation_author" content="Katie Hollingworth">
+      <meta name="citation_author" content="Hanan Hauari">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="34">
+      <meta name="citation_issue" content="1">
+      <meta name="citation_firstpage" content="221">
+      <meta name="citation_lastpage" content="248">
+      <meta name="citation_publication_date" content="2022/04/01">
+      <meta name="citation_doi" content="10.20377/jfr-725">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-725/files/edoff_09_Cameron_et_al_2022_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a><span class="sep">/</span>Articles</nav>
+<h1>Income, ethnic diversity and family life in East London during the first wave of the pandemic: An assets approach</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Claire Cameron</div><div class="aff">University Colelge London</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-5477-0500">https://orcid.org/0000-0001-5477-0500</a></div></div><div class="jfr-author"><div class="name">Margaret O'Brien</div><div class="aff">University College London</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-9306-6871">https://orcid.org/0000-0002-9306-6871</a></div></div><div class="jfr-author"><div class="name">Lydia Whitaker</div><div class="aff">University College London</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-6772-3487">https://orcid.org/0000-0002-6772-3487</a></div></div><div class="jfr-author"><div class="name">Katie Hollingworth</div><div class="aff">University College London</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-1058-9205">https://orcid.org/0000-0002-1058-9205</a></div></div><div class="jfr-author"><div class="name">Hanan Hauari</div><div class="aff">University College London</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-9422-7585">https://orcid.org/0000-0002-9422-7585</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-725">https://doi.org/10.20377/jfr-725</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> assets based approach, families, young children</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>This paper reports first results from a survey of 992 parents and parents to be living in an ethnically diverse and socio-economically unequal borough of East London during the coronavirus pandemic that reduced mobility, closed services and threatened public health.</p><p><strong>Background: </strong>Little is known about the place based impacts of the pandemic on families with young children. We describe the living circumstances of families with children under five or expecting a baby living in Tower Hamlets during the Coronavirus pandemic in 2020, and then examine the relative importance of household characteristics such as ethnicity and household income for adverse impacts on survey respondents, as seen in mental health outcomes.</p><p><strong>Method: </strong>a community survey sample recruited with support from the local council comprised 75% mothers/pregnant women, 25% fathers/partners of pregnant women. Reflecting the borough population, 35 percent were White British or Irish and 36 percent were Bangladeshi, and the remainder were from a wide range of ethnic backgrounds. Adopting an assets based approach, we describe material, familial and community assets using three household income bands and seven ethnic groups. We then use regressions to identify which assets were most important in mitigating adversity.</p><p><strong>Results: </strong>We find that material assets (income, employment, food insecurity, housing quality) were often insecure and in decline but familial assets (home caring practices, couple relationships) were largely sustained. Community assets (informal support, service provision) were less available or means of access had changed. Our analyses find that while descriptively ethnicity structured adverse impacts of the pandemic related changes to family life, income and couple relationships were the most important assets for mitigating adversity as seen in mental health status.</p><p><strong>Conclusion: </strong>Supporting family assets will require close attention to generating local and decent work as well as enhancing access to community assets.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/edoff_09_Cameron_et_al_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2022-04-01</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Cameron, C., O'Brien, M., Whitaker, L., Hollingworth, K., &amp; Hauari, H. (2022). Income, ethnic diversity and family life in East London during the first wave of the pandemic: An assets approach. <i>Journal of Family Research</i>, <i>34</i>(1), 221–248. https://doi.org/10.20377/jfr-725</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

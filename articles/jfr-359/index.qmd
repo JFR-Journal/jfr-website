@@ -1,0 +1,54 @@
+---
+pagetitle: "Like ships passing in the night? Nonstandard work schedules and spousal satisfaction in Finland, the Netherlands and the United Kingdom"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/359">
+      <meta name="citation_title" content="Like ships passing in the night? Nonstandard work schedules and spousal satisfaction in Finland, the Netherlands and the United Kingdom">
+      <meta name="citation_author" content="Kaisa Malinen">
+      <meta name="citation_author" content="Anna Rönkä">
+      <meta name="citation_author" content="Eija Sevón">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="32">
+      <meta name="citation_issue" content="2">
+      <meta name="citation_firstpage" content="192">
+      <meta name="citation_lastpage" content="213">
+      <meta name="citation_publication_date" content="2020/09/09">
+      <meta name="citation_doi" content="10.20377/jfr-359">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-359/files/schulz_192_malinen_2020_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-32-no-2-2020.html">Vol. 32 No. 2 (2020): Parental work and family/child well-being</a><span class="sep">/</span>Articles</nav>
+<h1>Like ships passing in the night? Nonstandard work schedules and spousal satisfaction in Finland, the Netherlands and the United Kingdom</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Kaisa Malinen</div></div><div class="jfr-author"><div class="name">Anna Rönkä</div></div><div class="jfr-author"><div class="name">Eija Sevón</div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-359">https://doi.org/10.20377/jfr-359</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> content analysis, cross-cultural, nonstandard working times, spousal satisfaction, structural equation modeling, work schedules</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p>This study examined the associations of work schedules and spousal satisfaction among Finnish (n = 347), Dutch (n = 304) and British (n = 337) parents. In addition to comparing parents with nonstandard schedule with parents in regular day work, the study examined separately the roles played in spousal satisfaction of morning, evening, night and weekend work and other working time-related variables (working hours, changes in and influence over one’s work schedules and spouse’s work schedule). The three-country data were analyzed using structural equation modeling with a multigroup procedure in Mplus. Little evidence for negative associations of work schedules and related factors with spousal satisfaction was found among the present European employees. No between-country differences were found in the examined associations. The quantitative analyses were supplemented with content analysis of parents’ descriptions of the experienced effects of their working times on their spousal relationship. Parents described their working times mostly as having a negative influence on their possibilities of being together, organization of daily life, psychological and physiological reactions and spousal communication. Some, however, also mentioned benefits and finding solutions to problems related to their working times.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_192_malinen_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2020-09-09</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Malinen, K., Rönkä, A., &amp; Sevón, E. (2020). Like ships passing in the night? Nonstandard work schedules and spousal satisfaction in Finland, the Netherlands and the United Kingdom. <i>Journal of Family Research</i>, <i>32</i>(2), 192–213. https://doi.org/10.20377/jfr-359</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-32-no-2-2020.html">Vol. 32 No. 2 (2020): Parental work and family/child well-being</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

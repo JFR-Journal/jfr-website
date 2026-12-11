@@ -1,0 +1,38 @@
+---
+pagetitle: "Vol. 34 No. 2 (2022)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/100">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 34 No. 2 (2022)</nav>
+<h1>Vol. 34 No. 2 (2022)</h1>
+<div class="jfr-issue-meta">
+<p><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-2022-34-2">https://doi.org/10.20377/jfr-2022-34-2</a></p>
+<p><strong>Published:</strong> 2022-09-14</p>
+</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-644/">For better or worse: How more flexibility in working time arrangements and parental leave experiences affect fathers' working and childcare hours in Germany</a></p><div class="authors">Susanne Wanger, Ines Zapf <span class="pages">582-614</span></div><div><a class="jfr-galley" href="/articles/jfr-644/files/edoff_1_wanger_zapf_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a><a class="jfr-galley" href="/articles/jfr-644/files/schulz_wagner_zapf_jfr_2021_online_appendix.pdf"><i class="bi bi-file-earmark-pdf"></i>Online Appendix</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-668/">Flexible working for all? How collective constructions by Austrian employers and employees perpetuate gendered inequalities</a></p><div class="authors">Eva-Maria Schmidt <span class="pages">615-642</span></div><div><a class="jfr-galley" href="/articles/jfr-668/files/edoff_2_schmidt_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a><a class="jfr-galley" href="/articles/jfr-668/files/schulz_Schmidt_jfr_2021_online_appendix.pdf"><i class="bi bi-file-earmark-pdf"></i>Online Appendix</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-603/">Gendered occupational aspirations among German youth: Role of parental occupations, gender division of labour, and family structure</a></p><div class="authors">Helen Law, Pia Schober <span class="pages">643-668</span></div><div><a class="jfr-galley" href="/articles/jfr-603/files/edoff_3_law_schober_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a><a class="jfr-galley" href="/articles/jfr-603/files/schulz_law_schober_jfr_2021_online_appendix.pdf"><i class="bi bi-file-earmark-pdf"></i>Online Appendix</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-743/">The mental load in separated families</a></p><div class="authors">Renee Luthra, Tina Haux <span class="pages">669-696</span></div><div><a class="jfr-galley" href="/articles/jfr-743/files/edoff_4_luthra_haux__2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-670/">Family rituals in postdivorce families: The role of family structure and relationship quality for parents' and stepparents' attendance at children's birthdays</a></p><div class="authors">Christian Fang, Anne-Rigt Poortman, Tanja van der Lippe <span class="pages">697-723</span></div><div><a class="jfr-galley" href="/articles/jfr-670/files/edoff_5_fang_et_al__jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a><a class="jfr-galley" href="/articles/jfr-670/files/schulz_Fang_et_al_jfr_2022_supplement.pdf"><i class="bi bi-file-earmark-pdf"></i>Online Appendix</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-729/">Youth living arrangements and household employment deprivation: Evidence from Spain</a></p><div class="authors">Olga Cantó, Inmaculada Cebrián, Gloria Moreno <span class="pages">724-756</span></div><div><a class="jfr-galley" href="/articles/jfr-729/files/edoff_6_canto_et_al_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-774/">Children's strains, parents' pains? How adult children's union dissolution influences older parents' health</a></p><div class="authors">Damiano Uccheddu, Ruben van Gaalen <span class="pages">757-781</span></div><div><a class="jfr-galley" href="/articles/jfr-774/files/edoff_7_Uccheddu_vanGaalen_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-776/">Parents' nonstandard work schedules and parents' perception of adolescent social and emotional wellbeing</a></p><div class="authors">Jianghong Li, Hannah Kenyon Lair, Jakob Schӓfer, Garth Kendall <span class="pages">782-801</span></div><div><a class="jfr-galley" href="/articles/jfr-776/files/edoff_8_Li_et_al_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-783/">Kinship, inter- and intraethnic social networks and refugees' division of housework</a></p><div class="authors">Yuliya Kosyakova, Nevena Kulic <span class="pages">802-822</span></div><div><a class="jfr-galley" href="/articles/jfr-783/files/edoff_9_Kosyakova_Kulic_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-767/">Parental repartnering and child well-being: What role does coresidence play?</a></p><div class="authors">Jana Kuhlemann, Sandra Krapf <span class="pages">823-846</span></div><div><a class="jfr-galley" href="/articles/jfr-767/files/edoff_10_Kuhlemann_Krapf_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+```
+

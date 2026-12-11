@@ -1,0 +1,55 @@
+---
+pagetitle: "Childcare and housework during the first lockdown in Austria: Traditional division or new roles?"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/701">
+      <meta name="citation_title" content="Childcare and housework during the first lockdown in Austria: Traditional division or new roles?">
+      <meta name="citation_author" content="Caroline Berghammer">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="34">
+      <meta name="citation_issue" content="1">
+      <meta name="citation_firstpage" content="99">
+      <meta name="citation_lastpage" content="133">
+      <meta name="citation_publication_date" content="2022/04/01">
+      <meta name="citation_doi" content="10.20377/jfr-701">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-701/files/edoff_05_berghammer_2022_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a><span class="sep">/</span>Articles</nav>
+<h1>Childcare and housework during the first lockdown in Austria: Traditional division or new roles?</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Caroline Berghammer</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0003-4955-8729">https://orcid.org/0000-0003-4955-8729</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-701">https://doi.org/10.20377/jfr-701</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> Austria, childcare, housework, lockdown, time use</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>This study analyses how much time mothers and fathers spent on childcare and housework during and after the first COVID-19 lockdown in Austria (starting in mid-March 2020) and how they distributed that time between themselves.</p><p><strong>Background: </strong>Parents needed to reallocate care work between themselves as, on the one hand, kindergartens and schools closed for two months and, on the other hand, employment-related changes arose, e.g., working from home. The results are discussed in light of major theories that address the division of care work: the time availability approach and gender role theory.</p><p><strong>Method: </strong>This study employs data from the Austrian Corona Panel Project 2020/21, a web-based survey using quota sampling, which started in the second week of the first lockdown (n=372 for respondents in couples with children below age 15). Altogether, seven waves contain information about time spent on childcare and housework; three were conducted during or right after the first lockdown (April and May 2020) and four between June 2020 and February 2021. Linear and logistic regression models were used.</p><p><strong>Results: </strong>Within the whole study period, parents’ total workload (care work and employment) was highest during the first lockdown. The workload was greatest—an average of 15 hours on weekdays—among mothers with children below age six. While mothers shouldered more care work in most families, partners shared tasks equally in around one third of them. Care time depended on employment hours, especially for fathers. Yet, it was higher for mothers with the same level of employment as fathers.</p><p><strong>Conclusion: </strong>The COVID-19-related employment changes led to a rise in arrangements that rarely existed before in Austria, e.g., fathers working part-time. Consequently, some fathers took on new roles, especially when they worked from home (mostly among the higher educated), were non-employed (mostly among the lower educated) or worked part-time. The paper concludes by discussing whether those experiences may permanently result in more egalitarian gender roles.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/edoff_05_berghammer_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block jfr-suppl"><p class="jfr-label">Additional Files</p>
+<a class="" href="files/schulz_jfr_701_berghammer_2021_replication_file.do"><i class="bi bi-file-earmark-zip"></i> Replication code</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2022-04-01</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Berghammer, C. (2022). Childcare and housework during the first lockdown in Austria: Traditional division or new roles?. <i>Journal of Family Research</i>, <i>34</i>(1), 99–133. https://doi.org/10.20377/jfr-701</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

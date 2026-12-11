@@ -1,0 +1,39 @@
+---
+pagetitle: "Vol. 34 No. 4 (2022): Work-family conflict from the perspective of the family"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/102">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 34 No. 4 (2022): Work-family conflict from the perspective of the family</nav>
+<h1>Vol. 34 No. 4 (2022): Work-family conflict from the perspective of the family</h1>
+<div class="jfr-issue-meta">
+<p><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-2022-34-4">https://doi.org/10.20377/jfr-2022-34-4</a></p>
+<p><strong>Published:</strong> 2022-12-05</p>
+</div>
+<div class="jfr-issue-description">
+<p>Guest edited by Florian Schulz &amp; Mareike Reimann</p>
+</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-886/">Work-family conflict from the perspective of the family: Introduction to the Special Issue</a></p><div class="authors">Florian Schulz, Mareike Reimann <span class="pages">1002-1009</span></div><div><a class="jfr-galley" href="/articles/jfr-886/files/1_Schulz_Reimann_jfr_intro_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-859/">The family side of work-family conflict: A literature review of antecedents and consequences</a></p><div class="authors">Mareike Reimann, Florian Schulz, Charlotte K. Marx, Laura Lükemann <span class="pages">1010-1032</span></div><div><a class="jfr-galley" href="/articles/jfr-859/files/2_Reimann_et_al_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-730/">Transitions to parenthood, flexible working and time-based work-to-family conflicts: A gendered life course and organisational change perspective</a></p><div class="authors">Anja-Kristin Abendroth <span class="pages">1033-1055</span></div><div><a class="jfr-galley" href="/articles/jfr-730/files/3_Abendroth_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-780/">Parents' experiences of work-family conflict: Does it matter if coworkers have children?</a></p><div class="authors">Florian Schulz, Mareike Reimann <span class="pages">1056-1071</span></div><div><a class="jfr-galley" href="/articles/jfr-780/files/4_schulz_reimann_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-709/">Work-to-family conflict and parenting practices: Examining the role of working from home among lone and partnered working mothers</a></p><div class="authors">Janine Bernhardt, Claudia Recksiedler <span class="pages">1072-1100</span></div><div><a class="jfr-galley" href="/articles/jfr-709/files/5_Bernhardt_Recksiedler_jfr_2022_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-712/">Employed parents' reactions to work-family conflicts: Adaptive strategies of scaling back in Germany</a></p><div class="authors">Ayhan Adams, Katrin Golsch <span class="pages">1101-1125</span></div><div><a class="jfr-galley" href="/articles/jfr-712/files/6_Adams_Golsch_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-726/">Good mental health despite work-family conflict? The within-domain and cross-domain buffering potentials of family and work resources</a></p><div class="authors">Mareike Reimann, Martin Diewald <span class="pages">1126-1150</span></div><div><a class="jfr-galley" href="/articles/jfr-726/files/7_Reimann_Diewald_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a><a class="jfr-galley" href="/articles/jfr-726/files/schulz_Reimann_Diewald_jfr_2022_appendix.pdf"><i class="bi bi-file-earmark-pdf"></i>Online Appendix</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-689/">Work-family conflict and partners' agreement on fertility preferences among dual-earner couples: Does women's employment status matter?</a></p><div class="authors">Beth A. Latshaw, Deniz Yucel <span class="pages">1151-1174</span></div><div><a class="jfr-galley" href="/articles/jfr-689/files/8_Latshaw_Yucel_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a><a class="jfr-galley" href="/articles/jfr-689/files/schulz_Latshaw_Yucel_jfr_2022_online_appendix.pdf"><i class="bi bi-file-earmark-pdf"></i>Online Appendix</a></div></div>
+```
+

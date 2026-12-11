@@ -1,0 +1,64 @@
+---
+pagetitle: "Special Collections"
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span>Special Collections</nav>
+<h1 class="jfr-page-title">Special Collections</h1>
+<div style="padding: 8px 0 24px; margin: 0 0 28px; border-bottom: 1px solid #dde3ea;">
+<p style="margin: 0 0 18px; font-size: 14px; line-height: 1.5;">Research in focus: Special Collections bring together articles on a shared topic, curated by guest editors. Since JFR publishes continuously, each article appears as soon as it is ready – and joins its collection.</p>
+<div style="display: flex; flex-wrap: wrap;">
+<div style="flex: 1 1 170px; padding: 0 16px 0 14px; border-left: 3px solid #f2b872; margin: 0 0 12px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;"><span class="fa fa-check-circle" aria-hidden="true"> </span> Fully peer reviewed</p>
+<p style="margin: 2px 0 0; font-size: 14px; color: #3d4752;">The same review process as every JFR article</p>
+</div>
+<div style="flex: 1 1 170px; padding: 0 16px 0 14px; border-left: 3px solid #f2b872; margin: 0 0 12px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;"><span class="fa fa-clock-o" aria-hidden="true"> </span> Published without delay</p>
+<p style="margin: 2px 0 0; font-size: 14px; color: #3d4752;">No waiting for an issue to be complete</p>
+</div>
+<div style="flex: 1 1 170px; padding: 0 16px 0 14px; border-left: 3px solid #f2b872; margin: 0 0 12px;">
+<p style="margin: 0; font-size: 16px; font-weight: bold; color: #00457d;"><span class="fa fa-th-large" aria-hidden="true"> </span> Brought together by topic</p>
+<p style="margin: 2px 0 0; font-size: 14px; color: #3d4752;">All articles of a collection in one place</p>
+</div>
+</div>
+</div>
+<div style="margin: 0 0 16px; padding: 24px; background: #00457d; border-radius: 6px;">
+<p style="margin: 0 0 10px; font-size: 13px; color: #e3ecf6;"><span style="display: inline-block; padding: 2px 10px; margin: 0 8px 0 0; background: #f2b872; color: #1f2933; border-radius: 999px; font-size: 12px; font-weight: bold;">Ongoing</span><strong>Since 2026</strong></p>
+<p style="margin: 0 0 8px; font-size: 24px; font-weight: bold; line-height: 1.3; color: #ffffff;">New perspectives on care circulation</p>
+<p style="margin: 0 0 6px; font-size: 15px; line-height: 1.5; color: #e3ecf6;">Guest editors: Laura Merla, Loretta Baldassar</p>
+<p style="margin: 0 0 18px; font-size: 15px; line-height: 1.5; color: #e3ecf6;">New articles are added to this collection as soon as they are published.</p>
+<p style="margin: 0; font-size: 15px; font-weight: bold;"><a style="display: inline-block; padding: 8px 16px; background: #ffffff; color: #00457d; border-radius: 4px; text-decoration: none;" href="/collections/carecirculation.html">Explore the collection →</a></p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin: 0 0 20px;">
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; padding: 22px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0 0 10px; font-size: 13px; color: #3d4752;"><span style="display: inline-block; padding: 2px 10px; margin: 0 8px 0 0; background: #ffffff; border: 1px solid #c9d8e8; color: #00457d; border-radius: 999px; font-size: 12px; font-weight: bold;">Complete</span><strong>2023/2024</strong></p>
+<p style="margin: 0 0 8px; font-size: 19px; font-weight: bold; line-height: 1.3; color: #00457d;">New forms of family care in cultural and institutional contexts</p>
+<p style="margin: 0 0 18px; font-size: 14px; line-height: 1.5; color: #3d4752; flex-grow: 1;">Guest editors: Thurid Eggers, Christopher Grages, Birgit Pfau-Effinger</p>
+<p style="margin: 0 0 10px; font-size: 15px; font-weight: bold;"><a style="display: inline-block; padding: 8px 16px; background: #00457d; color: #ffffff; border-radius: 4px; text-decoration: none;" href="/collections/familycare.html">Explore the collection →</a></p>
+<p style="margin: 0; font-size: 14px;"><a style="color: #00457d;" href="/articles/jfr-1018/">Read the introduction</a></p>
+</div>
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; padding: 22px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0 0 10px; font-size: 13px; color: #3d4752;"><span style="display: inline-block; padding: 2px 10px; margin: 0 8px 0 0; background: #ffffff; border: 1px solid #c9d8e8; color: #00457d; border-radius: 999px; font-size: 12px; font-weight: bold;">Complete</span><strong>2023</strong></p>
+<p style="margin: 0 0 8px; font-size: 19px; font-weight: bold; line-height: 1.3; color: #00457d;">Fathers in Europe: Policies, constructions and practices</p>
+<p style="margin: 0 0 18px; font-size: 14px; line-height: 1.5; color: #3d4752; flex-grow: 1;">Guest editors: Marina Adler, Karl Lenz, Kathrin Peltz, Tino Schlinzig, Barbara Thiessen, Claudia Zerle-Elsässer</p>
+<p style="margin: 0 0 10px; font-size: 15px; font-weight: bold;"><a style="display: inline-block; padding: 8px 16px; background: #00457d; color: #ffffff; border-radius: 4px; text-decoration: none;" href="/collections/fathersineurope.html">Explore the collection →</a></p>
+<p style="margin: 0; font-size: 14px;"><a style="color: #00457d;" href="/articles/jfr-950/">Read the introduction</a></p>
+</div>
+</div>
+<div style="margin: 28px 0 8px; padding: 18px 20px; border: 1px dashed #c9d8e8; border-radius: 6px;">
+<p style="margin: 0 0 4px; font-size: 16px; font-weight: bold; color: #00457d;"><span class="fa fa-archive" aria-hidden="true"> </span> Looking for earlier special issues?</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.5;">Before 2023, thematic research appeared in special issues – from <em>Online dating</em> to <em>Child poverty in Europe</em>. You find them with their titles in the <a href="/archive.html">archive</a>.</p>
+</div>
+```
+

@@ -1,0 +1,35 @@
+---
+pagetitle: "Vol. 29 No. 3 (2017)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/12">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 29 No. 3 (2017)</nav>
+<h1>Vol. 29 No. 3 (2017)</h1>
+<div class="jfr-issue-meta">
+<p><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-2017-29-3">https://doi.org/10.20377/jfr-2017-29-3</a></p>
+<p><strong>Published:</strong> 2017-12-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Editorial</a></p><div class="authors">Henriette Engelhardt-Wölfler, Kurt P. Bierschock <span class="pages">p. 252</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v29i3.01%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Three worlds of marriage effects? Gendered marriage earning differences in the United States, Germany, and Sweden: Gibt es drei verschiedene Welten der Ehe-Effekte? Geschlechterspezifische Einkommensunterschiede von Verheirateten in den Vereinigten Staaten, Deutschland und Schweden</a></p><div class="authors">Claudia Geist <span class="pages">p. 253-276</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v29i3.01%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v29i3.02%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">The development, educational stratification and decomposition of mothers’ and fathers’ childcare time in Germany. An update for 2001-2013: Die Entwicklung, die Bildungsstratifizierung und die Dekomposition der Zeitverwendung für Kinderbetreuung von Müttern und Vätern in Deutschland. Eine Aktualisierung für die Jahre 2001-2013</a></p><div class="authors">Florian Schulz, Henriette Engelhardt <span class="pages">p. 277-297</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v29i3.02%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v29i3.03%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Religiosität und Fertilität: Eine empirische Untersuchung des Einflusses von Religiosität auf Elternschaft und Kinderzahl: Religiousness and fertility: An empirical investigation of the effect of religiousness on parenthood and number of children</a></p><div class="authors">Tim Sandmann, Klaus Preisner <span class="pages">p. 298-318</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v29i3.03%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v29i3.04%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Motive für das zweite Kind. Eine qualitative Sekundäranalyse problemzentrierter Interviews: Motives for having a second child: A qualitative secondary analysis of problem-centered interviews</a></p><div class="authors">Stefan Holubek <span class="pages">p. 319-339</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v29i3.04%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v29i3.05%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Ist Rechtsextremismus „erblich“? Zur Ähnlichkeit rechtsextremer Verhaltenstendenzen von Studierenden und ihren Eltern: Is right-wing extremism ‘inheritable’? Are there similarities of right-wing extremist behavioral tendencies among university students and their parents?</a></p><div class="authors">Klaus Boehnke <span class="pages">p. 340-354</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v29i3.05%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

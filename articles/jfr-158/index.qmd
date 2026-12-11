@@ -1,0 +1,53 @@
+---
+pagetitle: "Grandparent-grandchild relationships and grandchildren's well-being after parental divorce in Flanders, Belgium. Does lineage matter?"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/158">
+      <meta name="citation_title" content="Grandparent-grandchild relationships and grandchildren's well-being after parental divorce in Flanders, Belgium. Does lineage matter?">
+      <meta name="citation_author" content="Maaike Jappens">
+      <meta name="citation_author" content="Jan van Bavel">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="32">
+      <meta name="citation_issue" content="1">
+      <meta name="citation_firstpage" content="1">
+      <meta name="citation_lastpage" content="24">
+      <meta name="citation_publication_date" content="2020/04/01">
+      <meta name="citation_doi" content="10.20377/jfr-158">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-158/files/schulz_jappens_2020_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-32-no-1-2020.html">Vol. 32 No. 1 (2020)</a><span class="sep">/</span>Articles</nav>
+<h1>Grandparent-grandchild relationships and grandchildren's well-being after parental divorce in Flanders, Belgium. Does lineage matter?</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Maaike Jappens</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0003-0632-4447">https://orcid.org/0000-0003-0632-4447</a></div></div><div class="jfr-author"><div class="name">Jan van Bavel</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-7250-6949">https://orcid.org/0000-0001-7250-6949</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-158">https://doi.org/10.20377/jfr-158</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> divorce, separation, intergenerational relations, child well-being, grandparent, grandchild</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p>Grandparents can play a supportive role when parents are divorced, but we know little about how important they actually are for the well-being of grandchildren. Existing studies do not distinguish between grandparental lineages. But a parental divorce usually has different consequences for relationships with grandparents on each side of the family, especially contacts with paternal grandparents getting hampered. And evolutionary perspectives suggest that maternal grandparents are more beneficial to grandchildren’s well-being than paternal grandparents. Using a sample of grandchildren with divorced parents from the study ‘Divorce in Flanders’, we study whether the quality of relationships with maternal and paternal grandparents associate with grandchildren’s subjective well-being. Our results indicate that, although relationships with maternal grandparents tend to be closer than those with paternal grandparents, the strength of relationships with maternal as well as paternal grandparents is positively associated with the well-being of grandchildren with divorced parents. This suggests that not only maternal grandparents, but also grandparents on the father’s side of the family may play a beneficial role for their grandchildren in the often difficult times after a parental divorce.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_jappens_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2020-04-01</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Jappens, M., &amp; van Bavel, J. (2020). Grandparent-grandchild relationships and grandchildren’s well-being after parental divorce in Flanders, Belgium. Does lineage matter?. <i>Journal of Family Research</i>, <i>32</i>(1), 1–24. https://doi.org/10.20377/jfr-158</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-32-no-1-2020.html">Vol. 32 No. 1 (2020)</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

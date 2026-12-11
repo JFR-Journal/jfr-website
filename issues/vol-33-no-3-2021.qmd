@@ -1,0 +1,35 @@
+---
+pagetitle: "Vol. 33 No. 3 (2021)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/98">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 33 No. 3 (2021)</nav>
+<h1>Vol. 33 No. 3 (2021)</h1>
+<div class="jfr-issue-meta">
+<p><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-2021-33-3">https://doi.org/10.20377/jfr-2021-33-3</a></p>
+<p><strong>Published:</strong> 2021-12-01</p>
+</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-540/">Partner preference and age: User's mating behavior in online dating</a></p><div class="authors">Markéta Šetinová, Renáta Topinková <span class="pages">566-591</span></div><div><a class="jfr-galley" href="/articles/jfr-540/files/schulz_1_setinova_topinkiva_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-600/">End-of-life communication, comfort, and engagement among middle-aged and older individuals with families in the United States</a></p><div class="authors">Sachiyo Shearman, Erika Johnson, Brittany Thompson, Imai Satomi <span class="pages">592-612</span></div><div><a class="jfr-galley" href="/articles/jfr-600/files/schulz_2_shearman_etal_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-621/">The relation between joint physical custody, interparental conflict, and children's mental health</a></p><div class="authors">Lara Augustijn <span class="pages">613-636</span></div><div><a class="jfr-galley" href="/articles/jfr-621/files/edoff_3_augustijn_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-496/">When parents wish to reduce their work hours: Does sorting into occupations and work organizations explain gender differences in working-time adjustments?</a></p><div class="authors">Laura Lükemann <span class="pages">637-673</span></div><div><a class="jfr-galley" href="/articles/jfr-496/files/edoff_4_luekemann_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-666/">Perceived consequences of the COVID-19 pandemic and childbearing intentions in Poland</a></p><div class="authors">Izabela Malicka, Monika Mynarska, Joanna Świderska <span class="pages">674-702</span></div><div><a class="jfr-galley" href="/articles/jfr-666/files/edoff_5_malicka_etal_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-379/">Parental relationship quality and children's behavioural problems: Childcare quality as a protective factor?</a></p><div class="authors">Isabelle Fischer, Pia S. Schober, Benjamin Nagengast <span class="pages">703-733</span></div><div><a class="jfr-galley" href="/articles/jfr-379/files/edoff_6_fischer_etal_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-636/">Work-to-family conflict, family-to-work conflict and their relation to perceived parenting and the parent-child relationship before and during the first Covid-19 lockdown</a></p><div class="authors">Renske Verweij, Katrien Helmerhorst, Renske Keizer <span class="pages">734-771</span></div><div><a class="jfr-galley" href="/articles/jfr-636/files/edoff_7_verweij_et_al_jfr_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+```
+

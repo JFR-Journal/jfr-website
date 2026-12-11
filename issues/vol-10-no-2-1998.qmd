@@ -1,0 +1,33 @@
+---
+pagetitle: "Vol. 10 No. 2 (1998)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/70">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 10 No. 2 (1998)</nav>
+<h1>Vol. 10 No. 2 (1998)</h1>
+<div class="jfr-issue-meta">
+<p><strong>Published:</strong> 1998-09-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Individualisierung%20und%20Pluralisierung%20der%20Lebensverh%C3%A4ltnisse%3A%20Familie%20und%20Alter%20im%20Kontext%20der%20Modernisierung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Individualisierung und Pluralisierung der Lebensverhältnisse: Familie und Alter im Kontext der Modernisierung: Individualization and pluralization of living conditions: the family and old age in the context of modernization</a></p><div class="authors">Gertrud M. Backes <span class="pages">p. 5-29</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Individualisierung%20und%20Pluralisierung%20der%20Lebensverh%C3%A4ltnisse%3A%20Familie%20und%20Alter%20im%20Kontext%20der%20Modernisierung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Trennung%20als%20%C3%9Cbergangsritual%20und%20als%20ritualisierte%20Praxis%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die Trennung als Übergangsritual und als ritualisierte Praxis: Separation as a temporary ritual and as ritualized practice</a></p><div class="authors">Günter Burkart, Cornelia Koppetsch <span class="pages">p. 31-52</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Trennung%20als%20%C3%9Cbergangsritual%20und%20als%20ritualisierte%20Praxis%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Formen%20und%20M%C3%B6glichkeiten%20der%20Kleinkindbetreuung%20zwischen%20Erziehungsurlaub%20und%20Kindergarten%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Formen und Möglichkeiten der Kleinkindbetreuung zwischen Erziehungsurlaub und Kindergarten: Methods and possibilities of caring for small children between parental leave and kindergarten</a></p><div class="authors">Andrea Schröther <span class="pages">p. 53-74</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Formen%20und%20M%C3%B6glichkeiten%20der%20Kleinkindbetreuung%20zwischen%20Erziehungsurlaub%20und%20Kindergarten%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Relative%20Einkommensarmut%20bei%20Kindern%20in%20Deutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Relative Einkommensarmut bei Kindern in Deutschland: Relative income poverty among children in Germany</a></p><div class="authors">Stefan Weick <span class="pages">p. 75-102</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Relative%20Einkommensarmut%20bei%20Kindern%20in%20Deutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Familienpolitik%20in%20D%C3%A4nemark%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Familienpolitik in Dänemark: Family policy in Denmark</a></p><div class="authors">Claus Wendt <span class="pages">p. 103-115</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Familienpolitik%20in%20D%C3%A4nemark%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

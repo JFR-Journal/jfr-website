@@ -1,0 +1,32 @@
+---
+pagetitle: "Vol. 14 No. 3 (2002)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/57">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 14 No. 3 (2002)</nav>
+<h1>Vol. 14 No. 3 (2002)</h1>
+<div class="jfr-issue-meta">
+<p><strong>Published:</strong> 2002-12-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Erwerbsverhalten%20von%20Erziehungsurlauberinnen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Erwerbsverhalten von Erziehungsurlauberinnen: Professional activity during maternal leave</a></p><div class="authors">Birgit John, Erich Stutzer <span class="pages">p. 215-233</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Erwerbsverhalten%20von%20Erziehungsurlauberinnen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Paarbeziehung%20Erwachsener%20und%20Erinnerungen%20an%20die%20Eltern-Kind-Beziehung%3A%20eine%20Untersuchung%20zur%20Kontinuit%C3%A4t%20von%20Bindung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die Paarbeziehung Erwachsener und Erinnerungen an die Eltern-Kind-Beziehung: eine Untersuchung zur Kontinuität von Bindung: Adult partnerships and memories of the parent-child-relationship: an empirical study of the continuity of attachment</a></p><div class="authors">Eva Neumann <span class="pages">p. 234-256</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Paarbeziehung%20Erwachsener%20und%20Erinnerungen%20an%20die%20Eltern-Kind-Beziehung%3A%20eine%20Untersuchung%20zur%20Kontinuit%C3%A4t%20von%20Bindung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Identity%20problems%20related%20to%20an%20absent%20genetic%20father%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Identity problems related to an absent genetic father: Mit dem abwesenden Vater verbundene Identitätsprobleme</a></p><div class="authors">Mark Meerum Terwogt, Caroline J. Meerum Terwogt-Reijnders, Suus M. J. van Hekken <span class="pages">p. 257-271</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Identity%20problems%20related%20to%20an%20absent%20genetic%20father%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Determinanten%20des%20Familienklimas%20unter%20besonderer%20Ber%C3%BCcksichtigung%20sozial%C3%B6kologischer%20Kontextfaktoren%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Determinanten des Familienklimas unter besonderer Berücksichtigung sozialökologischer Kontextfaktoren: Determinants of family climate, with special consideration of socioecologic contextual factors</a></p><div class="authors">Isolde Heintze <span class="pages">p. 272-294</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Determinanten%20des%20Familienklimas%20unter%20besonderer%20Ber%C3%BCcksichtigung%20sozial%C3%B6kologischer%20Kontextfaktoren%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

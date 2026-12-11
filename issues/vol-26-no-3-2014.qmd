@@ -1,0 +1,39 @@
+---
+pagetitle: "Vol. 26 No. 3 (2014): Timing and spacing of births: Effects for parents and children"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/3">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 26 No. 3 (2014): Timing and spacing of births: Effects for parents and children</nav>
+<h1>Vol. 26 No. 3 (2014): Timing and spacing of births: Effects for parents and children</h1>
+<div class="jfr-issue-meta">
+<p><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-2014-26-3">https://doi.org/10.20377/jfr-2014-26-3</a></p>
+<p><strong>Published:</strong> 2014-12-01</p>
+</div>
+<div class="jfr-issue-description">
+<p>Guest editor: Henriette Engelhardt</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Editorial</a></p><div class="authors">Henriette Engelhardt-Wölfler, Kurt P. Bierschock <span class="pages">p. 264</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v26i3.18988%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Introduction to the special issue on: Timing and spacing of births: Effects for parents and children</a></p><div class="authors">Henriette Engelhardt <span class="pages">p. 265-268</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v26i3.18988%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v26i3.18989%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Is there a wrong time for a right decision? The impact of the timing of first births and the spacing of second births on women’s careers: Gibt es einen falschen Zeitpunkt für eine richtige Entscheidung? Der Einfluss des Timings der Erstgeburt und des Spacings der Zweitgeburt auf die Karrieren von Frauen</a></p><div class="authors">Uta Brehm, Sandra Buchholz <span class="pages">p. 269-301</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v26i3.18989%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v26i3.18990%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">The effects of the first birth timing on women’s wages: A longitudinal analysis based on the German Socio-Economic Panel: Die Einkommensseffekte des Zeitpunkts der ersten Geburt: Eine Längsschnittanalyse auf Basis des Sozio-oekonomischen Panels</a></p><div class="authors">Tobias Putz, Henriette Engelhardt <span class="pages">p. 302-330</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v26i3.18990%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v26i3.18991%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Timing of first birth and well-being in later life: Der Zeitpunkt der ersten Geburt und das Wohlbefinden im späteren Leben</a></p><div class="authors">Henriette Engelhardt, Jessica Schreyer <span class="pages">p. 331-346</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v26i3.18991%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v26i3.18992%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Effects of age at first birth on health of mothers aged 45 to 56: Effekte des Alters der Mutter bei Erstgeburt auf ihre Gesundheit im Alter zwischen 45 und 56 Jahren</a></p><div class="authors">Friederike U. Schlücker, A. Raphaela Blumenfelder <span class="pages">p. 347-371</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v26i3.18992%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v26i3.18993%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Sibling structure and educational achievement: How do the number of siblings, birth order, and birth spacing affect children’s vocabulary competences?: Geschwisterstrukturen und Bildungserfolg: Zur Bedeutung von Geschwisteranzahl, Geburtenreihenfolge und Geburtenabstand für die Wortschatzkompetenzen von Grundschulkindern</a></p><div class="authors">Claudia Karwath, Ilona Relikowski, Monja Schmitt <span class="pages">p. 372-396</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v26i3.18993%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

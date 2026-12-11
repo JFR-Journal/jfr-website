@@ -1,0 +1,53 @@
+---
+pagetitle: "His and her working hours and well-Being in Germany: A longitudinal crossover-spillover analysis"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/372">
+      <meta name="citation_title" content="His and her working hours and well-Being in Germany: A longitudinal crossover-spillover analysis">
+      <meta name="citation_author" content="Daniele Florean">
+      <meta name="citation_author" content="Henriette Engelhardt">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="32">
+      <meta name="citation_issue" content="2">
+      <meta name="citation_firstpage" content="249">
+      <meta name="citation_lastpage" content="273">
+      <meta name="citation_publication_date" content="2020/09/09">
+      <meta name="citation_doi" content="10.20377/jfr-372">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-372/files/schulz_249_florean_2020_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-32-no-2-2020.html">Vol. 32 No. 2 (2020): Parental work and family/child well-being</a><span class="sep">/</span>Articles</nav>
+<h1>His and her working hours and well-Being in Germany: A longitudinal crossover-spillover analysis</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Daniele Florean</div><div class="aff">Humboldt University of Berlin</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0003-4116-1241">https://orcid.org/0000-0003-4116-1241</a></div></div><div class="jfr-author"><div class="name">Henriette Engelhardt</div><div class="aff">Otto-Friedrich Universität Bamberg</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-4402-5256">https://orcid.org/0000-0002-4402-5256</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-372">https://doi.org/10.20377/jfr-372</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> Work-family balance, Wellbeing, Working hours, Hybrid models</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p>This paper investigates the relationship between work time arrangements and personal well-being in married and cohabiting couples. Using data from the German Socio-Economic Panel Survey (SOEP), we study how the number of hours worked by the survey respondents and their partners influenced their own well-being. We also investigate possible transmission mechanisms between the two variables, namely income, hours spent in homemaking and care activities, and possible mismatch between desired and actual hours. Using Hybrid panel models we find evidence of different relations according to the respondent’s gender: Women report higher satisfaction with the increase of their partner’s working hours, while the opposite is true for men. At the same time, own hours have a positive effect on men’s life satisfaction, while they have the opposite effect for women. The presence of young children in the household further amplifies these results. Our conclusion is that respondents are happier when their and their partner’s behavior conforms to the roles of female homemaker and male breadwinner. Considering the absence of a strong mechanism related to time needs and time desires, we suggest those results are related to strong traditional attitudes towards gender roles and female labor force participation in the country considered.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_249_florean_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2020-09-09</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Florean, D., &amp; Engelhardt, H. (2020). His and her working hours and well-Being in Germany: A longitudinal crossover-spillover analysis. <i>Journal of Family Research</i>, <i>32</i>(2), 249–273. https://doi.org/10.20377/jfr-372</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-32-no-2-2020.html">Vol. 32 No. 2 (2020): Parental work and family/child well-being</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

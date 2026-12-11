@@ -1,0 +1,32 @@
+---
+pagetitle: "Vol. 8 No. 1 (1996)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/75">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 8 No. 1 (1996)</nav>
+<h1>Vol. 8 No. 1 (1996)</h1>
+<div class="jfr-issue-meta">
+<p><strong>Published:</strong> 1996-04-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Familien-%20und%20Haushaltskontext%20als%20Determinanten%20der%20Gewalt%20an%20Schulen%3A%20Ergebnisse%20der%20N%C3%BCrnberger%20Sch%C3%BCler%20Studie%201994%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Familien- und Haushaltskontext als Determinanten der Gewalt an Schulen: Ergebnisse der Nürnberger Schüler Studie 1994</a></p><div class="authors">Walter Funk <span class="pages">p. 5-45</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Familien-%20und%20Haushaltskontext%20als%20Determinanten%20der%20Gewalt%20an%20Schulen%3A%20Ergebnisse%20der%20N%C3%BCrnberger%20Sch%C3%BCler%20Studie%201994%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Einelternfamilien%20in%20Gro%C3%9Fbritannien%20und%20Deutschland%3A%20struktureller%20Rahmen%20und%20Lebensverh%C3%A4ltnisse%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Einelternfamilien in Großbritannien und Deutschland: struktureller Rahmen und Lebensverhältnisse: Single-parent families in Great Britain and Germany: structural framework and living conditions</a></p><div class="authors">Susanne Wagner <span class="pages">p. 46-78</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Einelternfamilien%20in%20Gro%C3%9Fbritannien%20und%20Deutschland%3A%20struktureller%20Rahmen%20und%20Lebensverh%C3%A4ltnisse%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22M%C3%A4dchenerziehung%20auf%20ostdeutsch%20-%20%27Ich%20will%20ja%20%27nen%20guten%20Beruf%20kriegen%27%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Mädchenerziehung auf ostdeutsch - 'Ich will ja 'nen guten Beruf kriegen': Education of girls in east German - 'I really want to get a good job'</a></p><div class="authors">Renate Wald <span class="pages">p. 79-116</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22M%C3%A4dchenerziehung%20auf%20ostdeutsch%20-%20%27Ich%20will%20ja%20%27nen%20guten%20Beruf%20kriegen%27%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Familienbildung%20gestern%20und%20heute%20aus%20regionaler%20Sicht%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Familienbildung gestern und heute aus regionaler Sicht: Family formation in the past and present from a regional viewpoint</a></p><div class="authors">Karl Schwarz <span class="pages">p. 117-131</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Familienbildung%20gestern%20und%20heute%20aus%20regionaler%20Sicht%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

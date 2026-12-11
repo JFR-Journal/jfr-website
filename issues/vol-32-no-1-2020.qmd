@@ -1,0 +1,35 @@
+---
+pagetitle: "Vol. 32 No. 1 (2020)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/23">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 32 No. 1 (2020)</nav>
+<h1>Vol. 32 No. 1 (2020)</h1>
+<div class="jfr-issue-meta">
+<p><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-2020-32-1">https://doi.org/10.20377/jfr-2020-32-1</a></p>
+<p><strong>Published:</strong> 2020-04-01</p>
+</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-158/">Grandparent-grandchild relationships and grandchildren's well-being after parental divorce in Flanders, Belgium. Does lineage matter?</a></p><div class="authors">Maaike Jappens, Jan van Bavel <span class="pages">1-24</span></div><div><a class="jfr-galley" href="/articles/jfr-158/files/schulz_jappens_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-156/">Single mothers' contact frequency with family and non-family members</a></p><div class="authors">Hannah Zagel <span class="pages">25-44</span></div><div><a class="jfr-galley" href="/articles/jfr-156/files/schulz_zagel_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-160/">Family involvement in the context of chronic diseases: The role of social support in treatment decision-making for surgical procedures</a></p><div class="authors">Elena Link, Doreen Reifegerste, Christoph Klimmt <span class="pages">45-71</span></div><div><a class="jfr-galley" href="/articles/jfr-160/files/schulz_reifegerste_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-159/">The consequence of birth spacing for first- and second-born siblings’ long-term income rank: A restrictive two-child family approach</a></p><div class="authors">Roujman Shahbazian <span class="pages">72-104</span></div><div><a class="jfr-galley" href="/articles/jfr-159/files/schulz_shahbazian_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-157/">Influence of intrafamilial abuse in children's change of values towards their parents</a></p><div class="authors">Miguel Clemente, Dolores Padilla-Racero <span class="pages">105-122</span></div><div><a class="jfr-galley" href="/articles/jfr-157/files/schulz_clemente_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-355/">The consequences of work-family conflict in families on the behavior of the child</a></p><div class="authors">Annelies Van den Eynde, Elke Claessens, Dimitri Mortelmans <span class="pages">123-144</span></div><div><a class="jfr-galley" href="/articles/jfr-355/files/schulz_vandeneynde_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-368/">Unemployment and separation: Evidence from five European countries</a></p><div class="authors">Anne Solaz, Marika Jalovaara, Michaela Kreyenfeld, Silvia Meggiolaro, Dimitri Mortelmans, Inge Pasteels <span class="pages">145-176</span></div><div><a class="jfr-galley" href="/articles/jfr-368/files/schulz_solaz_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+```
+

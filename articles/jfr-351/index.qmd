@@ -1,0 +1,54 @@
+---
+pagetitle: "Examining transnational care circulation trajectories within immobilizing regimes of migration: Implications for proximate care"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/351">
+      <meta name="citation_title" content="Examining transnational care circulation trajectories within immobilizing regimes of migration: Implications for proximate care">
+      <meta name="citation_author" content="Laura Merla">
+      <meta name="citation_author" content="Majella Kilkey">
+      <meta name="citation_author" content="Loretta Baldassar">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="32">
+      <meta name="citation_issue" content="3">
+      <meta name="citation_firstpage" content="514–536">
+      <meta name="citation_lastpage" content="514–536">
+      <meta name="citation_publication_date" content="2020/12/02">
+      <meta name="citation_doi" content="10.20377/jfr-351">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-351/files/schulz_7_merla2_2020_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-32-no-3-2020.html">Vol. 32 No. 3 (2020): Transnational care: Families confronting borders</a><span class="sep">/</span>Articles</nav>
+<h1>Examining transnational care circulation trajectories within immobilizing regimes of migration: Implications for proximate care</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Laura Merla</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-4823-9075">https://orcid.org/0000-0002-4823-9075</a></div></div><div class="jfr-author"><div class="name">Majella Kilkey</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-0842-7290">https://orcid.org/0000-0002-0842-7290</a></div></div><div class="jfr-author"><div class="name">Loretta Baldassar</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-6246-4773">https://orcid.org/0000-0001-6246-4773</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-351">https://doi.org/10.20377/jfr-351</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> transnational families, care circulation, regimes of mobility, proximity, wellbeing</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p>In this paper we argue that the current political context of restrictionist migration policies is dramatically affecting people’s capacity to cross borders to engage in proximate care with their relatives, which is a central, yet often overlooked, feature of transnational care practices. We examine how the wider context of temporality, restrictive mobility, and heightened uncertainty about the future affect people’s ability to be mobile and to move back and forth for caregiving. In examining the wellbeing effects of such restrictions, we highlight their variable impact depending on factors such as socio-economic positioning, life-course stage and health. The first sections of the paper present the care circulation framework and the particular meaning and function of proximate forms of care, as well as the main categories of care-related mobility that support this. We illustrate the dynamics and challenges faced by transnational family members, who engage in these care-related mobilities, through three vignettes involving care circulation between India and the UK, China and Australia, and Morocco and Belgium. In the final section, we discuss our vignettes in relation to the political, physical, social and time dimensions of current regimes of mobility that impact on care-related mobilities. We argue that the regimes of mobility that currently govern care-related mobilities are best understood as ‘immobilizing regimes’ with important and undervalued implications for ontological security and wellbeing.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_7_merla2_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2020-12-02</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Merla, L., Kilkey, M., &amp; Baldassar, L. (2020). Examining transnational care circulation trajectories within immobilizing regimes of migration: Implications for proximate care. <i>Journal of Family Research</i>, <i>32</i>(3), 514–536. https://doi.org/10.20377/jfr-351</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-32-no-3-2020.html">Vol. 32 No. 3 (2020): Transnational care: Families confronting borders</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

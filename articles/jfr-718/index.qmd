@@ -1,0 +1,54 @@
+---
+pagetitle: "Children’s well-being and intra-household family relationships during the first COVID-19 lockdown in France"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/718">
+      <meta name="citation_title" content="Children’s well-being and intra-household family relationships during the first COVID-19 lockdown in France">
+      <meta name="citation_author" content="Ariane Pailhé">
+      <meta name="citation_author" content="Lidia Panico">
+      <meta name="citation_author" content="Anne Solaz">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="34">
+      <meta name="citation_issue" content="1">
+      <meta name="citation_firstpage" content="249">
+      <meta name="citation_lastpage" content="280">
+      <meta name="citation_publication_date" content="2022/04/01">
+      <meta name="citation_doi" content="10.20377/jfr-718">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-718/files/edoff_10_Pailhe_et_al_2022_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a><span class="sep">/</span>Articles</nav>
+<h1>Children’s well-being and intra-household family relationships during the first COVID-19 lockdown in France</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Ariane Pailhé</div><div class="aff">French Institute for Demographic Studies, INED</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-4115-2620">https://orcid.org/0000-0002-4115-2620</a></div></div><div class="jfr-author"><div class="name">Lidia Panico</div><div class="aff">French Institute for Demographic Studies, INED</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-9291-7622">https://orcid.org/0000-0001-9291-7622</a></div></div><div class="jfr-author"><div class="name">Anne Solaz</div><div class="aff">Ined</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-6421-9093">https://orcid.org/0000-0001-6421-9093</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-718">https://doi.org/10.20377/jfr-718</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> lockdown, COVID-19, child well-being, family functioning, siblings</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>This article explores the consequences of the first COVID-19 lockdown in the spring of 2020 in France on intra-family relationships and 9-year-old children's socio-emotional well-being.</p><p><strong>Background: </strong>On 17th March 2020, France began a strict lockdown to contain the COVID-19 pandemic, with school closures and limited outings permitted until early June. All family routines and work-life arrangements were impacted. A major concern relates to how these measures impacted family and child well-being.</p><p><strong>Method: </strong>We use data from the Elfe Sapris survey, administered during the first lockdown to about 5,000 families participating to the Etude longitudinale française depuis l'enfance (Elfe), a nationally representative birth cohort of children born in 2011. We analysed correlations between parents' socioeconomic and living conditions on four relational indicators: the experience of lockdown, the quality of relationships between parents and children, and between siblings, and an indicator of children’s socio-emotional well-being, the Strengths and Difficulties Questionnaire (SDQ).</p><p><strong>Results: </strong>The impact of the lockdown on family well-being was conditional on socio-economic factors and their changes over the period. Deterioration of households' financial situation and having to work outside the home during lockdown was negatively correlated with family relationships and children’s socio-emotional well-being.</p><p><strong>Conclusion: </strong>Overall, our results suggest that while France's first lockdown was a relatively positive period for many households with a primary-school-aged child, we highlight that restrictions exacerbated existing difficulties for disadvantaged families.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/edoff_10_Pailhe_et_al_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2022-04-01</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Pailhé, A., Panico, L., &amp; Solaz, A. (2022). Children’s well-being and intra-household family relationships during the first COVID-19 lockdown in France. <i>Journal of Family Research</i>, <i>34</i>(1), 249–280. https://doi.org/10.20377/jfr-718</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

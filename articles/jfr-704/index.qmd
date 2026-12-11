@@ -1,0 +1,55 @@
+---
+pagetitle: "Who suffered most? Parental stress and mental health during the COVID-19 pandemic in Germany"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/704">
+      <meta name="citation_title" content="Who suffered most? Parental stress and mental health during the COVID-19 pandemic in Germany">
+      <meta name="citation_author" content="Jianghong Li">
+      <meta name="citation_author" content="Mareike Bünning">
+      <meta name="citation_author" content="Till Kaiser">
+      <meta name="citation_author" content="Lena Hipp">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="34">
+      <meta name="citation_issue" content="1">
+      <meta name="citation_firstpage" content="281">
+      <meta name="citation_lastpage" content="309">
+      <meta name="citation_publication_date" content="2022/04/01">
+      <meta name="citation_doi" content="10.20377/jfr-704">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-704/files/edoff_11_li_et_al_2022_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a><span class="sep">/</span>Articles</nav>
+<h1>Who suffered most? Parental stress and mental health during the COVID-19 pandemic in Germany</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Jianghong Li</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-2544-7592">https://orcid.org/0000-0002-2544-7592</a></div></div><div class="jfr-author"><div class="name">Mareike Bünning</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-9419-5723">https://orcid.org/0000-0001-9419-5723</a></div></div><div class="jfr-author"><div class="name">Till Kaiser</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0003-4984-1874">https://orcid.org/0000-0003-4984-1874</a></div></div><div class="jfr-author"><div class="name">Lena Hipp</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-1535-8748">https://orcid.org/0000-0002-1535-8748</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-704">https://doi.org/10.20377/jfr-704</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> COVID-19, parenting stress, gender inequality, mental health, psychological distress, Germany, children</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>This study examines gender and socioeconomic inequalities in parental psychological wellbeing (parenting stress and psychological distress) during the COVID-19 pandemic in Germany.</p><p><strong>Background: </strong>The dramatic shift of childcare and schooling responsibility from formal institutions to private households during the pandemic has put families under enormous stress and raised concerns about caregivers' health and wellbeing. Despite the overwhelming media attention to families’ wellbeing, to date limited research has examined parenting stress and parental psychological distress during the COVID-19 pandemic, particularly in Germany.</p><p><strong>Method: </strong>We analyzed four waves of panel data (N= 1,771) from an opt-in online survey, which was conducted between March 2020 and April 2021. Multivariable OLS regressions were used to estimate variations in the pandemic's effects on parenting stress and psychological distress by various demographic and socioeconomic characteristics.</p><p><strong>Results: </strong>Overall, levels of parenting stress and psychological distress increased during the pandemic. During the first and third wave of the COVID-19 pandemic, mothers, parents with children younger than 11 years, parents with two or more children, parents working from home as well as parents with financial insecurity experienced higher parenting stress than other sociodemographic groups. Moreover, women, respondents with lower incomes, single parents, and parents with younger children experienced higher levels of psychological distress than other groups.</p><p><strong>Conclusion: </strong>Gender and socioeconomic inequalities in parents' psychological wellbeing increased among the study participants during the pandemic.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/edoff_11_li_et_al_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a><a class="jfr-galley" href="files/schulz_Li_etal_jfr_2021_supplement.pdf"><i class="bi bi-file-earmark-pdf"></i> Online Appendix</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2022-04-01</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Li, J., Bünning, M. ., Kaiser, T., &amp; Hipp, L. . (2022). Who suffered most? Parental stress and mental health during the COVID-19 pandemic in Germany. <i>Journal of Family Research</i>, <i>34</i>(1), 281–309. https://doi.org/10.20377/jfr-704</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

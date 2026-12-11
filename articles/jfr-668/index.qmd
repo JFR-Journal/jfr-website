@@ -1,0 +1,52 @@
+---
+pagetitle: "Flexible working for all? How collective constructions by Austrian employers and employees perpetuate gendered inequalities"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/668">
+      <meta name="citation_title" content="Flexible working for all? How collective constructions by Austrian employers and employees perpetuate gendered inequalities">
+      <meta name="citation_author" content="Eva-Maria Schmidt">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="34">
+      <meta name="citation_issue" content="2">
+      <meta name="citation_firstpage" content="615">
+      <meta name="citation_lastpage" content="642">
+      <meta name="citation_publication_date" content="2022/09/14">
+      <meta name="citation_doi" content="10.20377/jfr-668">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-668/files/edoff_2_schmidt_2022_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-34-no-2-2022.html">Vol. 34 No. 2 (2022)</a><span class="sep">/</span>Articles</nav>
+<h1>Flexible working for all? How collective constructions by Austrian employers and employees perpetuate gendered inequalities</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Eva-Maria Schmidt</div><div class="aff">University of Vienna</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0003-2309-249X">https://orcid.org/0000-0003-2309-249X</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-668">https://doi.org/10.20377/jfr-668</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> part-time work, women's labor participation, career opportunities, gender ideologies, gender equality</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective:</strong> This paper pursues the question as to how extended flexible working possibilities in the labor market are legitimized among employers and employees and whether they have potential to mitigate inequalities.</p><p><strong>Background:</strong> Persistent and increasing gendered inequalities in Austria are reflected in the unequal division of unpaid family work in parental couples and in men’s stable full-time employment while women increasingly work part-time. In recent years, employers have expanded flexible working possibilities for all employees, regardless of their gender, also in leading positions and especially for those with family responsibilities.</p><p><strong>Method:</strong> We conducted six focus groups and 16 semi-structured interviews with employers (n=30) and employees (n=25) from 29 contrasting companies across Austria. An in-depth reconstructive analysis facilitated our exploration of collective notions and concepts associated with flexible work and career opportunities.</p><p><strong>Results:</strong> The respondents constructed part-time and flexible work as a new norm strongly connected to women with (potential) children. At the same time, employers and employees legitimized that these women must be protected from penalties resulting from the ideal worker norm still in force and must be variously supported by employers. However, men – the partners of women they could support by making use of these options and taking over childcare – are not constructed as a target group.</p><p><strong>Conclusion:</strong> In a cultural context such as Austria, family-friendly flexible working opportunities perpetuate rather than level gendered inequalities, as men’s need for those opportunities do not emerge in the constructions. The lack thereof is neither explicitly addressed nor challenged.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/edoff_2_schmidt_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a><a class="jfr-galley" href="files/schulz_Schmidt_jfr_2021_online_appendix.pdf"><i class="bi bi-file-earmark-pdf"></i> Online Appendix</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2022-09-14</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Schmidt, E.-M. (2022). Flexible working for all? How collective constructions by Austrian employers and employees perpetuate gendered inequalities. <i>Journal of Family Research</i>, <i>34</i>(2), 615–642. https://doi.org/10.20377/jfr-668</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-34-no-2-2022.html">Vol. 34 No. 2 (2022)</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

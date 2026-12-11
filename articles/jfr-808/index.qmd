@@ -1,0 +1,53 @@
+---
+pagetitle: "Family lives during the COVID-19 pandemic in European Societies: Introduction to the Special Issue"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/808">
+      <meta name="citation_title" content="Family lives during the COVID-19 pandemic in European Societies: Introduction to the Special Issue">
+      <meta name="citation_author" content="Ulrike Zartler">
+      <meta name="citation_author" content="Katarzyna Suwada">
+      <meta name="citation_author" content="Michaela Kreyenfeld">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="34">
+      <meta name="citation_issue" content="1">
+      <meta name="citation_firstpage" content="1">
+      <meta name="citation_lastpage" content="15">
+      <meta name="citation_publication_date" content="2022/04/01">
+      <meta name="citation_doi" content="10.20377/jfr-808">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-808/files/edoff_01_zartler_et_al_intro_2022_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a><span class="sep">/</span>Articles</nav>
+<h1>Family lives during the COVID-19 pandemic in European Societies: Introduction to the Special Issue</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Ulrike Zartler</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-8833-8713">https://orcid.org/0000-0002-8833-8713</a></div></div><div class="jfr-author"><div class="name">Katarzyna Suwada</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-8785-855X">https://orcid.org/0000-0001-8785-855X</a></div></div><div class="jfr-author"><div class="name">Michaela Kreyenfeld</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-9420-3818">https://orcid.org/0000-0001-9420-3818</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-808">https://doi.org/10.20377/jfr-808</a></div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective</strong>: This chapter introduces the reader to the Special Issue "Family Lives during the COVID-19 Pandemic in European Societies".</p><p><strong>Background</strong>: This Special Issue analyses how families, parents, and children have been affected by the COVID-19 pandemic, and how they have been coping with its related challenges in different societal contexts.</p><p><strong>Method</strong>: The studies collected in this Special Issue are based on qualitative, quantitative, and mixed-methods approaches and data that have been gathered during 2020 in a range of European countries. It covers the first lockdown period, the reopening phases, and the months thereafter.</p><p><strong>Results</strong>: The 20 contributions of this Special Issue show that families shouldered large responsibilities during the pandemic. While the pandemic did not lead to radical shifts in gendered care patterns, mothers and fathers experienced the pandemic differently, with mothers reporting higher levels of stress. Moreover, there was great heterogeneity in how different types of families and children were affected by the pandemic. Single parents and parents and children in low-income households were most strongly affected in their social and economic wellbeing. Social and economic distress are strongly interwoven, and the developments during the pandemic aggravated existing social disparities. </p><p><strong>Conclusion</strong>: This Special Issue underlines the importance of the family for the functioning of societies during times of crisis. It also shows that policy makers often adopted a too narrow view of what constitutes a family and did not adequately address family diversity in their decision making. This Special Issue furthermore emphasized that there is a danger that the pandemic will increase disparities between families. Thus, parents and their children need adequate support measures that are tailored to their needs, and that are designed to alleviate these social, economic and educational disparities.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/edoff_01_zartler_et_al_intro_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2022-04-01</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Zartler, U., Suwada, K., &amp; Kreyenfeld, M. (2022). Family lives during the COVID-19 pandemic in European Societies: Introduction to the Special Issue. <i>Journal of Family Research</i>, <i>34</i>(1), 1–15. https://doi.org/10.20377/jfr-808</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

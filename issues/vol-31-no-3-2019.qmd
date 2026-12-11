@@ -1,0 +1,39 @@
+---
+pagetitle: "Vol. 31 No. 3 (2019): Family migration processes in a comparative perspective"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/22">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 31 No. 3 (2019): Family migration processes in a comparative perspective</nav>
+<h1>Vol. 31 No. 3 (2019): Family migration processes in a comparative perspective</h1>
+<div class="jfr-issue-meta">
+<p><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-2019-31-3">https://doi.org/10.20377/jfr-2019-31-3</a></p>
+<p><strong>Published:</strong> 2019-12-01</p>
+</div>
+<div class="jfr-issue-description">
+<p>Guest editors: Can M. Aybek, Nadja Milewski</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Editorial</a></p><div class="authors">Henriette Engelhardt-Wölfler, Kurt P. Bierschock <span class="pages">p. 246</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v31i3.01%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Introduction to the Special Issue on “Family migration processes in a comparative perspective”</a></p><div class="authors">Can M. Aybek, Nadja Milewski <span class="pages">p. 247-263</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v31i3.01%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v31i3.02%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Dynamics of change in transnational families - Biographical perspectives on family figurations between Spain and Ecuador: Wandlungsdynamiken in transnationalen Familien – Biographische Perspektiven auf Familienfigurationen zwischen Spanien und Ecuador</a></p><div class="authors">Christian Schramm <span class="pages">p. 264-286</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v31i3.02%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v31i3.03%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Building a new life and (re)making a family. Young Syrian refugee women in the Netherlands navigating between family and career: Ein neues Leben beginnen und eine Familie (wieder)herstellen: Wie junge geflüchtete Frauen aus Syrien in den Niederlanden zwischen Familie und Beruf navigieren</a></p><div class="authors">Ada Ruis <span class="pages">p. 287-302</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v31i3.03%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v31i3.04%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Together or apart? Spousal migration and reunification practices of recent refugees to Germany: Zusammen oder getrennt? Paarspezifische Migrations- und Familiennachzugspraktiken von neu angekommenen Geflüchteten in Deutschland</a></p><div class="authors">Elisabeth K. Kraus, Lenore Sauer, Laura Wenzel <span class="pages">p. 303-332</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v31i3.04%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v31i3.05%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">What role does timing play in migrants’ transition to marriage? A comparison between endogamous and exogamous marriages: Welchen Einfluss hat die Aufenthaltsdauer auf das Timing der Heirat? Ein Vergleich zwischen endogamen und exogamen Eheschließungen</a></p><div class="authors">Giuseppe Gabrielli, Elisa Barbiano di Belgiojoso, Laura Terzera, Anna Paterno <span class="pages">p. 333-360</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v31i3.05%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v31i3.06%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">A different perspective on exogamy: Are non-migrant partners in mixed unions more liberal in their attitudes toward gender, family, and religion than other natives?: Ein anderer Blick auf Exogamie: Sind Nichtmigranten in Partnerschaften mit Migranten in ihren Einstellungen zu Geschlechterrollen, Familie und Religion liberaler als andere Einheimische?</a></p><div class="authors">Mirko K. Braack, Nadja Milewski <span class="pages">p. 361-386</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v31i3.06%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

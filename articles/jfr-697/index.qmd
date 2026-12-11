@@ -1,0 +1,53 @@
+---
+pagetitle: "Has Covid-19 increased gender inequalities in professional advancement? Cross-country evidence on productivity differences between male and female software developers"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/697">
+      <meta name="citation_title" content="Has Covid-19 increased gender inequalities in professional advancement? Cross-country evidence on productivity differences between male and female software developers">
+      <meta name="citation_author" content="Lena Hipp">
+      <meta name="citation_author" content="Markus Konrad">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="34">
+      <meta name="citation_issue" content="1">
+      <meta name="citation_firstpage" content="134">
+      <meta name="citation_lastpage" content="160">
+      <meta name="citation_publication_date" content="2022/04/01">
+      <meta name="citation_doi" content="10.20377/jfr-697">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-697/files/edoff_06_hipp_konrad_2022_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a><span class="sep">/</span>Articles</nav>
+<h1>Has Covid-19 increased gender inequalities in professional advancement? Cross-country evidence on productivity differences between male and female software developers</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Lena Hipp</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-1535-8748">https://orcid.org/0000-0002-1535-8748</a></div></div><div class="jfr-author"><div class="name">Markus Konrad</div><div class="aff">WZB Berlin Social Science Center</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-9796-7538">https://orcid.org/0000-0002-9796-7538</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-697">https://doi.org/10.20377/jfr-697</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> gender, covid-19, inequality, productivity, international comparison, github</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>This article analyzed gender differences in professional advancement following the outbreak of the Covid-19 pandemic based on data from open-source software developers in 37 countries.</p><p><strong>Background: </strong>Men and women may have been affected differently from the social distancing measures implemented to contain the Covid-19 pandemic. Given that men and women tend to work in different jobs and that they have been unequally involved in childcare duties, school and workplace closings may have impacted men’s and women’s professional lives unequally.</p><p><strong>Method: </strong>We analyzed original data from the world’s largest social coding community, GitHub. We first estimated a Holt-Winters forecast model to compare the predicted and the observed average weekly productivity of a random sample of male and female developers (N=177,480) during the first lockdown period in 2020. To explain the cross-country variation in the gendered effects of the Covid-19 pandemic on software developers’ productivity, we estimated two-way fixed effects models with different lockdown measures as predictors – school and workplace closures, in particular.</p><p><strong>Results: </strong>In most countries, both male and female developers were, on average, more productive than predicted, and productivity increased for both genders with increasing lockdown stringency. When examining the effects of the most relevant types of lockdown measures separately, we found that stay-at-home restrictions increased both men’s and women’s productivity and that workplace closures also increased the number of weekly contributions on average – but for women, only when schools were open.</p><p><strong>Conclusion: </strong>Having found gender differences in the effect of workplace closures contingent on school and daycare closures within a population that is relatively young and unlikely to have children (software developers), we conclude that the Covid-19 pandemic may indeed have contributed to increased gender inequalities in professional advancement.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/edoff_06_hipp_konrad_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2022-04-01</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Hipp, L., &amp; Konrad, M. (2022). Has Covid-19 increased gender inequalities in professional advancement? Cross-country evidence on productivity differences between male and female software developers. <i>Journal of Family Research</i>, <i>34</i>(1), 134–160. https://doi.org/10.20377/jfr-697</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

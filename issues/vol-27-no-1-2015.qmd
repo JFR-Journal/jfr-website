@@ -1,0 +1,36 @@
+---
+pagetitle: "Vol. 27 No. 1 (2015)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/4">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 27 No. 1 (2015)</nav>
+<h1>Vol. 27 No. 1 (2015)</h1>
+<div class="jfr-issue-meta">
+<p><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-2015-27-1">https://doi.org/10.20377/jfr-2015-27-1</a></p>
+<p><strong>Published:</strong> 2015-04-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Editorial</a></p><div class="authors">Henriette Engelhardt-Wölfler, Kurt P. Bierschock <span class="pages">p. 2</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v27i1.18585%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Alles eine Frage der Opportunität, oder nicht? Multilokalität und Wohnentfernung nach Trennung und Scheidung: It's all a question of opportunity, isn’t it? Multi-locality and residential distance in post-separation families</a></p><div class="authors">Michaela Schier, Sandra Hubert <span class="pages">p. 3-31</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v27i1.18585%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v27i1.18586%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Der Einfluss der elterlichen Trennung im Jugendalter auf die Depressivität von Jugendlichen: The impact of parental separation on adolescents’ depressive symptoms</a></p><div class="authors">Michael Feldhaus, Andreas Timm <span class="pages">p. 32-52</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v27i1.18586%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v27i1.18587%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Teilzeiterwerbstätigkeit während des Bezugs von Elterngeld: Part-time employment while receiving parental leave benefits</a></p><div class="authors">Jessica Schreyer <span class="pages">p. 53-77</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v27i1.18587%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v27i1.18588%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Wer arbeitet wie viel? Entscheidungen über den Erwerbsumfang im Partnerschaftskontext: How is the work split? Decisions about the scope of employment in partnerships</a></p><div class="authors">Corinna Frodermann <span class="pages">p. 78-104</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v27i1.18588%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v27i1.18589%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Dyadisches Coping und Partnerschaftszufriedenheit bei verschiedenen Liebesstilen: Dyadic coping and relationship satisfaction in different love styles</a></p><div class="authors">Simona Gagliardi, Guy Bodenmann, Nina Heinrichs <span class="pages">p. 105-121</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%2210.3224%2Fzff.v27i1.18589%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22ifb-Mitteilungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">ifb-Mitteilungen</a></p><div class="authors">ifb-Team <span class="pages">p. 122-124</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22ifb-Mitteilungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

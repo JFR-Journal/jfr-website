@@ -1,0 +1,55 @@
+---
+pagetitle: "Parents’ nonstandard work schedules and children’s social and emotional wellbeing: A mixed-methods analysis in Germany"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/371">
+      <meta name="citation_title" content="Parents’ nonstandard work schedules and children’s social and emotional wellbeing: A mixed-methods analysis in Germany">
+      <meta name="citation_author" content="Jianghong Li">
+      <meta name="citation_author" content="Heike Ohlbrecht">
+      <meta name="citation_author" content="Matthias Pollmann-Schult">
+      <meta name="citation_author" content="Filip Elias Habib">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="32">
+      <meta name="citation_issue" content="2">
+      <meta name="citation_firstpage" content="330">
+      <meta name="citation_lastpage" content="356">
+      <meta name="citation_publication_date" content="2020/09/09">
+      <meta name="citation_doi" content="10.20377/jfr-371">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-371/files/schulz_330_li_2020_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-32-no-2-2020.html">Vol. 32 No. 2 (2020): Parental work and family/child well-being</a><span class="sep">/</span>Articles</nav>
+<h1>Parents’ nonstandard work schedules and children’s social and emotional wellbeing: A mixed-methods analysis in Germany</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Jianghong Li</div></div><div class="jfr-author"><div class="name">Heike Ohlbrecht</div></div><div class="jfr-author"><div class="name">Matthias Pollmann-Schult</div></div><div class="jfr-author"><div class="name">Filip Elias Habib</div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-371">https://doi.org/10.20377/jfr-371</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> nonstandard work schedules, shift work, parents, social and emotional wellbeing, children, mixed methods, pairfam</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p>Many children live in households where either one or both parents work nonstandard schedules in the evening, night or weekend. Using a mixed methods design, this study examined whether nonstandard work schedules were linked to lower social and emotional wellbeing in children. The quantitative analysis based on the German Family Panel Study (pairfam) showed that children whose parents worked rotating shifts and other types of nonstandard schedules reported elevated levels of emotional and conduct problems. However, not all types of nonstandard schedules were detrimental to child wellbeing: fixed shift work did not have a negative impact on child social and emotional wellbeing. Overall, the effect of mothers’ work schedule on child wellbeing was stronger than that of fathers. The qualitative interviews revealed that nonstandard work schedules made everyday life unsettling and family environment chaotic because it was difficult to plan. Thus, for most families where one or both parents worked such schedules stress was a defining feature of the daily life and parents accepted it as “part of their life”. Families used different strategies to deal with stress and attempted to protect children from it. Contingent on what resources available to them, some families managed well, while others did not cope so well and children were adversely affected.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_330_li_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2020-09-09</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Li, J., Ohlbrecht, H., Pollmann-Schult, M., &amp; Habib, F. E. (2020). Parents’ nonstandard work schedules and children’s social and emotional wellbeing: A mixed-methods analysis in Germany. <i>Journal of Family Research</i>, <i>32</i>(2), 330–356. https://doi.org/10.20377/jfr-371</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-32-no-2-2020.html">Vol. 32 No. 2 (2020): Parental work and family/child well-being</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

@@ -1,0 +1,32 @@
+---
+pagetitle: "Vol. 14 No. 1 (2002)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/59">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 14 No. 1 (2002)</nav>
+<h1>Vol. 14 No. 1 (2002)</h1>
+<div class="jfr-issue-meta">
+<p><strong>Published:</strong> 2002-04-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Scheidungsursachen%20und%20-verlauf%20aus%20der%20Sicht%20der%20Geschiedenen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Scheidungsursachen und -verlauf aus der Sicht der Geschiedenen: The causes and progression of divorce - divorced persons' views</a></p><div class="authors">Guy Bodenmann, Thomas Bradbury, Sabine Maderasz <span class="pages">p. 5-20</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Scheidungsursachen%20und%20-verlauf%20aus%20der%20Sicht%20der%20Geschiedenen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Determinanten%20innerfamilialer%20Arbeitsteilung%3A%20eine%20Betrachtung%20im%20L%C3%A4ngsschnitt%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Determinanten innerfamilialer Arbeitsteilung: eine Betrachtung im Längsschnitt: Determinants of the division of work within the household from a longitudinal perspective</a></p><div class="authors">Daniela Klaus, Anja Steinbach <span class="pages">p. 21-43</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Determinanten%20innerfamilialer%20Arbeitsteilung%3A%20eine%20Betrachtung%20im%20L%C3%A4ngsschnitt%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Familiale%20Ressourcen%20und%20Bildungschancen%3A%20Konsequenzen%20eines%20fr%C3%BChzeitigen%20Elternverlustes%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Familiale Ressourcen und Bildungschancen: Konsequenzen eines frühzeitigen Elternverlustes: Family resources and educational opportunities: consequences of early loss of parents</a></p><div class="authors">Steffen Hillmert <span class="pages">p. 44-69</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Familiale%20Ressourcen%20und%20Bildungschancen%3A%20Konsequenzen%20eines%20fr%C3%BChzeitigen%20Elternverlustes%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Lebensstile%20im%20Haushalts-%20und%20Familienkontext%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Lebensstile im Haushalts- und Familienkontext: Lifestyles of housholds and families</a></p><div class="authors">Andreas Klocke, Annette Spellerberg, Detlev Lück <span class="pages">p. 70-87</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Lebensstile%20im%20Haushalts-%20und%20Familienkontext%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

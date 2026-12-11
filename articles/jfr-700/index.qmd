@@ -1,0 +1,55 @@
+---
+pagetitle: "Female employment and migration in European countries: Introduction to the Special Issue"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/700">
+      <meta name="citation_title" content="Female employment and migration in European countries: Introduction to the Special Issue">
+      <meta name="citation_author" content="Michaela Kreyenfeld">
+      <meta name="citation_author" content="Claudia Diehl">
+      <meta name="citation_author" content="Martin Kroh">
+      <meta name="citation_author" content="Johannes Giesecke">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="33">
+      <meta name="citation_issue" content="2">
+      <meta name="citation_firstpage" content="230">
+      <meta name="citation_lastpage" content="251">
+      <meta name="citation_publication_date" content="2021/09/06">
+      <meta name="citation_doi" content="10.20377/jfr-700">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-700/files/schulz_1_kreyenfeld_2021_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-33-no-2-2021.html">Vol. 33 No. 2 (2021): Employment and family behavior after migration</a><span class="sep">/</span>Articles</nav>
+<h1>Female employment and migration in European countries: Introduction to the Special Issue</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Michaela Kreyenfeld</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-9420-3818">https://orcid.org/0000-0001-9420-3818</a></div></div><div class="jfr-author"><div class="name">Claudia Diehl</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-5309-2960">https://orcid.org/0000-0002-5309-2960</a></div></div><div class="jfr-author"><div class="name">Martin Kroh</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-4889-8425">https://orcid.org/0000-0002-4889-8425</a></div></div><div class="jfr-author"><div class="name">Johannes Giesecke</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-6678-5811">https://orcid.org/0000-0002-6678-5811</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-700">https://doi.org/10.20377/jfr-700</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> Europe, female employment, gender roles, labor market integration, migration</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>This chapter introduces the reader to the Special Issue "Female Employment and Migration in European Countries".</p><p><strong>Background: </strong>While there is a large body of research on the labour market performance of male migrants, women’s employment behaviour after migration has only recently moved into the focus of attention.</p><p><strong>Method: </strong>This Special Issue draws on various research methods and data sources, including register, census, and survey data. Some of the studies focus on specific national contexts, such as the German, Spanish, Dutch, and Belgian situations. Other studies compare female migrants across European countries and between origin and destination countries.</p><p><strong>Results: </strong>The contributions in this Special Issue help to disentangle the complex interplay of socio-economic factors, family and fertility behaviour, gender role attitudes, and institutional constraints and policies that shape the employment behaviour of migrant women after they migrate.</p><p><strong>Conclusion: </strong>In many European countries, the employment rates of first-generation female migrants, and particularly those of women from non-EU countries of origin, lag behind the employment rates of native women. While prior research has often reported that socio-economic and cultural factors play a role in shaping the employment behaviour of female migrants, the contributions in this volume also emphasise the strong relevance of institutional factors in the receiving country, including migration, family, and labour market policies.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_1_kreyenfeld_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2021-09-06</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Kreyenfeld, M., Diehl, C., Kroh, M., &amp; Giesecke, J. (2021). Female employment and migration in European countries: Introduction to the Special Issue. <i>Journal of Family Research</i>, <i>33</i>(2), 230–251. https://doi.org/10.20377/jfr-700</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-33-no-2-2021.html">Vol. 33 No. 2 (2021): Employment and family behavior after migration</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

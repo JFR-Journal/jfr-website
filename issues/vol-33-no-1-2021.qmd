@@ -1,0 +1,36 @@
+---
+pagetitle: "Vol. 33 No. 1 (2021)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/96">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 33 No. 1 (2021)</nav>
+<h1>Vol. 33 No. 1 (2021)</h1>
+<div class="jfr-issue-meta">
+<p><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-2021-33-1">https://doi.org/10.20377/jfr-2021-33-1</a></p>
+<p><strong>Published:</strong> 2021-04-12</p>
+</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-365/">The intergenerational transmission of loneliness between parents and their adult children</a></p><div class="authors">Lara Augustijn <span class="pages">1-21</span></div><div><a class="jfr-galley" href="/articles/jfr-365/files/schulz_1_augustijn_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-367/">Social isolation as a consequence of transitions in partner relationships: How formations and endings of partner relationships affect the risk of social disconnectedness</a></p><div class="authors">Jan Eckhard <span class="pages">22-71</span></div><div><a class="jfr-galley" href="/articles/jfr-367/files/schulz_2_eckhard_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-373/">Gender-specific patterns and determinants of spillover between work and family: The role of partner support in dual-earner couples</a></p><div class="authors">Ayhan Adams, Katrin Golsch <span class="pages">72-98</span></div><div><a class="jfr-galley" href="/articles/jfr-373/files/schulz_3_adams_golsch_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-488/">The virus changed everything, didn’t it? Couples’ division of housework and childcare before and during the Corona crisis</a></p><div class="authors">Karsten Hank, Anja Steinbach <span class="pages">99-114</span></div><div><a class="jfr-galley" href="/articles/jfr-488/files/schulz_4_hank_steinbach_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-381/">Trait-specific testing of the equal environment assumption: The case of school grades and upper secondary school attendance</a></p><div class="authors">Bastian Mönkediek <span class="pages">115-147</span></div><div><a class="jfr-galley" href="/articles/jfr-381/files/schulz_5_moenkediek_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-419/">Attitudes towards sharing housework in couple context: An empirical, factorial survey approach</a></p><div class="authors">Florian Schulz <span class="pages">148-183</span></div><div><a class="jfr-galley" href="/articles/jfr-419/files/edoff_schulz_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a><a class="jfr-galley" href="https://osf.io/msx35/"><i class="bi bi-box-arrow-up-right"></i>OSF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-426/">Uncertainty in fertility intentions from a life course perspective: Which life course markers matter?</a></p><div class="authors">Anne-Kristin Kuhnt, Lara Minkus, Petra Buhr <span class="pages">184-208</span></div><div><a class="jfr-galley" href="/articles/jfr-426/files/schulz_kuhnt_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-578/">A meta-analytic investigation of the relationships between different dimensions of family strengths and personal and family well-being</a></p><div class="authors">Carl Dunst <span class="pages">209-229</span></div><div><a class="jfr-galley" href="/articles/jfr-578/files/schulz_dunst_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+```
+

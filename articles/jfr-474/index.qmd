@@ -1,0 +1,53 @@
+---
+pagetitle: "Gendered integration? How recently arrived male and female refugees fare on the German labour market"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/474">
+      <meta name="citation_title" content="Gendered integration? How recently arrived male and female refugees fare on the German labour market">
+      <meta name="citation_author" content="Zerrin Salikutluk">
+      <meta name="citation_author" content="Katrin Menke">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="33">
+      <meta name="citation_issue" content="2">
+      <meta name="citation_firstpage" content="284">
+      <meta name="citation_lastpage" content="321">
+      <meta name="citation_publication_date" content="2021/09/06">
+      <meta name="citation_doi" content="10.20377/jfr-474">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-474/files/schulz_3_salikutluk_2021_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-33-no-2-2021.html">Vol. 33 No. 2 (2021): Employment and family behavior after migration</a><span class="sep">/</span>Articles</nav>
+<h1>Gendered integration? How recently arrived male and female refugees fare on the German labour market</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Zerrin Salikutluk</div><div class="aff">Humboldt-Universität zu Berlin</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-0052-0693">https://orcid.org/0000-0002-0052-0693</a></div></div><div class="jfr-author"><div class="name">Katrin Menke</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-2571-948X">https://orcid.org/0000-0002-2571-948X</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-474">https://doi.org/10.20377/jfr-474</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> refugees, labour market integration, labour force participation, employment probabilities, gender inequalities</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>This paper examines gender differences in the labour market integration of newly arrived refugees in Germany. In particular, we focus on the heterogeneity in employment rates among female refugees.</p><p><strong>Background: </strong>Previous research has demonstrated that refugee women are disadvantaged on the labour market not only compared to their male counterparts, but also compared to other immigrant women. So far, however, little is known about the mechanisms that underlie the specific disadvantages of refugee women.</p><p><strong>Method: </strong>Using data from the IAB-BAMF-SOEP Survey of Refugees, we analyse the labour market participation of refugees who migrated to Germany between 2013 and 2017. To test our theoretical assumptions, we apply logistic regressions.</p><p><strong>Results: </strong>Our results show that compositional differences in qualifications, family structure, institutional support, and networks can partly explain the gender gap in labour force participation that disadvantage refugee women. We find substantial variation in the importance of different determinants for the labour market outcomes of men and women.</p><p><strong>Conclusion: </strong>As the gender gaps in labour supply could be fully attributed to the theoretical mechanisms offered in the literature, further research is needed to disentangle female refugees' employment behaviour.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_3_salikutluk_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2021-09-06</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Salikutluk, Z., &amp; Menke, K. (2021). Gendered integration? How recently arrived male and female refugees fare on the German labour market. <i>Journal of Family Research</i>, <i>33</i>(2), 284–321. https://doi.org/10.20377/jfr-474</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-33-no-2-2021.html">Vol. 33 No. 2 (2021): Employment and family behavior after migration</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

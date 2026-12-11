@@ -1,0 +1,41 @@
+---
+pagetitle: "Vol. 33 No. 2 (2021): Employment and family behavior after migration"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/97">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 33 No. 2 (2021): Employment and family behavior after migration</nav>
+<h1>Vol. 33 No. 2 (2021): Employment and family behavior after migration</h1>
+<div class="jfr-issue-meta">
+<p><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-2021-33-2">https://doi.org/10.20377/jfr-2021-33-2</a></p>
+<p><strong>Published:</strong> 2021-09-06</p>
+</div>
+<div class="jfr-issue-description">
+<p>Guest editors: Michaela Kreyenfeld, Claudia Diehl, Martin Kroh &amp; Johannes Giesecke</p>
+</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-700/">Female employment and migration in European countries: Introduction to the Special Issue</a></p><div class="authors">Michaela Kreyenfeld, Claudia Diehl, Martin Kroh, Johannes Giesecke <span class="pages">230-251</span></div><div><a class="jfr-galley" href="/articles/jfr-700/files/schulz_1_kreyenfeld_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-492/">From &quot;guest workers&quot; to EU migrants: A gendered view on the labour market integration of different arrival cohorts in Germany</a></p><div class="authors">Maximilian Sprengholz, Claudia Diehl, Johannes Giesecke, Michaela Kreyenfeld <span class="pages">252-283</span></div><div><a class="jfr-galley" href="/articles/jfr-492/files/schulz_2_sprengholz_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-474/">Gendered integration? How recently arrived male and female refugees fare on the German labour market</a></p><div class="authors">Zerrin Salikutluk, Katrin Menke <span class="pages">284-321</span></div><div><a class="jfr-galley" href="/articles/jfr-474/files/schulz_3_salikutluk_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-462/">The labor market participation of recently-arrived immigrant women in Germany</a></p><div class="authors">Bentley Schieckoff, Claudia Diehl <span class="pages">322-350</span></div><div><a class="jfr-galley" href="/articles/jfr-462/files/schulz_4_schieckoff_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a><a class="jfr-galley" href="/articles/jfr-462/files/schulz_4_schieckoff_diehl_appendix_1_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>Online supplement (Appendix I)</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-490/">Migration and intergenerational stability in female employment: The impact of differences between sending and receiving countries</a></p><div class="authors">Dorian Tsolak, Marvin Bürmann, Martin Kroh <span class="pages">351-404</span></div><div><a class="jfr-galley" href="/articles/jfr-490/files/schulz_5_tsolak_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a><a class="jfr-galley" href="/articles/jfr-490/files/schulz_tsolak_etal_2021_figure_a1.pdf"><i class="bi bi-file-earmark-pdf"></i>Figure A1 (PDF)</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-554/">Changing roles of religiosity and patriarchy in women's employment in different religions in Europe between 2004 and 2016</a></p><div class="authors">Ayse Guveli, Niels Spierings <span class="pages">405-438</span></div><div><a class="jfr-galley" href="/articles/jfr-554/files/schulz_6_guveli_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-491/">Marriage migration and women's entry into the German labour market</a></p><div class="authors">Cristina Samper, Michaela Kreyenfeld <span class="pages">439-466</span></div><div><a class="jfr-galley" href="/articles/jfr-491/files/schulz_7_samper_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-463/">Migrant-native differentials in the uptake of (in)formal childcare in Belgium: The role of mothers’ employment opportunities and care availability</a></p><div class="authors">Naomi Biegel, Jonas Wood, Karel Neels <span class="pages">467-508</span></div><div><a class="jfr-galley" href="/articles/jfr-463/files/schulz_9_biegel_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-497/">The double penalty: How female migrants manage family responsibilities in the Spanish dual labour market</a></p><div class="authors">María Sánchez-Domínguez, Luis Guirola Abenza <span class="pages">509-540</span></div><div><a class="jfr-galley" href="/articles/jfr-497/files/schulz_8_sanchez_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-484/">Network explanations of the gender gap in migrants’ employment patterns: Use of online and offline networks in the Netherlands</a></p><div class="authors">Başak Bilecen, Verena Seibel <span class="pages">541-565</span></div><div><a class="jfr-galley" href="/articles/jfr-484/files/schulz_bilecen_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+```
+

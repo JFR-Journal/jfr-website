@@ -1,0 +1,52 @@
+---
+pagetitle: "Changing mobility regimes and care: Central American women confronting processes of entrapment in southern Mexico"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/361">
+      <meta name="citation_title" content="Changing mobility regimes and care: Central American women confronting processes of entrapment in southern Mexico">
+      <meta name="citation_author" content="Susanne Willers">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="32">
+      <meta name="citation_issue" content="3">
+      <meta name="citation_firstpage" content="455">
+      <meta name="citation_lastpage" content="472">
+      <meta name="citation_publication_date" content="2020/12/02">
+      <meta name="citation_doi" content="10.20377/jfr-361">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-361/files/schulz_4_willers_2020_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-32-no-3-2020.html">Vol. 32 No. 3 (2020): Transnational care: Families confronting borders</a><span class="sep">/</span>Articles</nav>
+<h1>Changing mobility regimes and care: Central American women confronting processes of entrapment in southern Mexico</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Susanne Willers</div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-361">https://doi.org/10.20377/jfr-361</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> mobility regimes, care, refugee families, entrapment, survival strategies</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p>The humanitarian crisis of Central American minor migrants in 2014 and the massive migration enforcement in Mexico during its aftermath altered the mobility of people flee-ing violence in Central America. Anti-immigration measures particularly affect women with children. Due to violence along migration routes and the lack of financial resources to migrate north, many of them must settle in southern Mexico. In this situation, access-ing formal rights through refugee protection status in Mexico becomes an important sur-vival strategy. However, this process of legalizing their immigration status requires time, knowledge, and the provision of care by other family members. This paper focuses on the experiences of refugee claimants in the southern Mexican town of Tapachula. Based on fieldwork conducted there in 2018 and drawing on earlier research from 2013 and 2014, this paper aims to analyse women’s experiences and strategies and the role of care provi-sion during this process. Findings highlight processes of re-victimization due to segment-ed labour markets and other aspects of structural and gender-based violence that impact women’s agency during this process.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_4_willers_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2020-12-02</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Willers, S. (2020). Changing mobility regimes and care: Central American women confronting processes of entrapment in southern Mexico. <i>Journal of Family Research</i>, <i>32</i>(3), 455–472. https://doi.org/10.20377/jfr-361</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-32-no-3-2020.html">Vol. 32 No. 3 (2020): Transnational care: Families confronting borders</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

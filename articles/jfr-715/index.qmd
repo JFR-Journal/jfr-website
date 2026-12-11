@@ -1,0 +1,53 @@
+---
+pagetitle: "Strengths and problems of families in contact with child protective services during the COVID-19 pandemic"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/715">
+      <meta name="citation_title" content="Strengths and problems of families in contact with child protective services during the COVID-19 pandemic">
+      <meta name="citation_author" content="Susanne Witte">
+      <meta name="citation_author" content="Heinz Kindler">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="34">
+      <meta name="citation_issue" content="1">
+      <meta name="citation_firstpage" content="394">
+      <meta name="citation_lastpage" content="428">
+      <meta name="citation_publication_date" content="2022/04/01">
+      <meta name="citation_doi" content="10.20377/jfr-715">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-715/files/edoff_15_Witte_Kindler_2022_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a><span class="sep">/</span>Articles</nav>
+<h1>Strengths and problems of families in contact with child protective services during the COVID-19 pandemic</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Susanne Witte</div><div class="aff">Deutsches Jugendinstitut e.V.</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-5093-4387">https://orcid.org/0000-0001-5093-4387</a></div></div><div class="jfr-author"><div class="name">Heinz Kindler</div><div class="aff">Deutsches Jugendinstitut e.V.</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-9077-5883">https://orcid.org/0000-0002-9077-5883</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-715">https://doi.org/10.20377/jfr-715</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> child protection, family dynamics, COVID-19 pandemic</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective:</strong> The study investigates the dynamics within families in contact with child protective services in reaction to the Covid-19 pandemic as perceived by social workers. Based on the Family Adjustment and Adaptation Response (FAAR) model, strengths and problems are outlined.</p><p><strong>Background: </strong>Following the first lockdown of public life in March 2020, concerns about children’s well-being have been raised. Practitioners and scientists alike worried that particularly children in families with multiple problems would suffer severe abuse and neglect. However, it remains unclear how these families have actually been affected by the Covid-19 pandemic and the measures to reduce transmission of SARS-CoV-2.</p><p><strong>Method: </strong>Child protection caseworkers from 40 child and youth welfare authorities across Germany were interviewed twice via telephone. The first interview was conducted during summer 2020, and the second interview two months later. Caseworkers were questioned about their professional experience in their daily work since March 2020. Moreover, they provided information on the perceived effects of the Covid-19 pandemic on families in contact with child protective services.</p><p><strong>Results: </strong>The interviews were analyzed using content analyses. Six overall challenges for families were identified. Families reacted differently to these. The caseworkers reported problems in families like increased parental conflict, media use, and alcohol consumption during the first lockdown. Nevertheless in some families, the caseworkers also perceived there to be less stress and tension during the lockdown in March 2020 due to fewer school requirements. Furthermore, some families were able to establish routines, activate resources, and find solutions for problems on their own. At the time of the second interview, some families’ problems had increased, particularly regarding children’s difficulties at school due to insufficient homeschooling.</p><p><strong>Conclusion: </strong>The results show that the effects of the Covid-19 pandemic on child protection families are positive and negative. Some are resourceful in the face of adversities, and others show an aggravation of problems. The results are discussed in light of findings on family dynamics during the Covid-19 pandemic in other countries.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/edoff_15_Witte_Kindler_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2022-04-01</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Witte, S., &amp; Kindler, H. (2022). Strengths and problems of families in contact with child protective services during the COVID-19 pandemic. <i>Journal of Family Research</i>, <i>34</i>(1), 394–428. https://doi.org/10.20377/jfr-715</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-34-no-1-2022.html">Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

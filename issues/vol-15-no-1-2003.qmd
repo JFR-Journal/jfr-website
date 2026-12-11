@@ -1,0 +1,32 @@
+---
+pagetitle: "Vol. 15 No. 1 (2003)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/55">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 15 No. 1 (2003)</nav>
+<h1>Vol. 15 No. 1 (2003)</h1>
+<div class="jfr-issue-meta">
+<p><strong>Published:</strong> 2003-04-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Determinanten%20der%20Wiederheirat%20nach%20der%20ersten%20Scheidung%20in%20der%20Bundesrepublik%20Deutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Determinanten der Wiederheirat nach der ersten Scheidung in der Bundesrepublik Deutschland: Determinants of remarriage after the first divorce in Germany</a></p><div class="authors">Teresa Lankuttis, Hans-Peter Blossfeld <span class="pages">p. 5-24</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Determinanten%20der%20Wiederheirat%20nach%20der%20ersten%20Scheidung%20in%20der%20Bundesrepublik%20Deutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Elterliche%20Erziehung%20und%20Problemverhalten%20bei%20Jugendlichen%3A%20Analysen%20reziproker%20Effekte%20im%20L%C3%A4ngsschnitt%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Elterliche Erziehung und Problemverhalten bei Jugendlichen: Analysen reziproker Effekte im Längsschnitt: Parenting and problem behavior among adolescents: longitudinal analyses of reciprocal effects</a></p><div class="authors">Peter Noack, Bärbel Kracke <span class="pages">p. 25-37</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Elterliche%20Erziehung%20und%20Problemverhalten%20bei%20Jugendlichen%3A%20Analysen%20reziproker%20Effekte%20im%20L%C3%A4ngsschnitt%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Vom%20Leitbild%20zum%20%E2%80%9CLeidbild%E2%80%9D%3A%20Singles%2C%20ihre%20ver%C3%A4nderte%20Wahrnehmung%20und%20der%20%E2%80%9CWandel%20des%20Wertewandels%E2%80%9D%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Vom Leitbild zum “Leidbild”: Singles, ihre veränderte Wahrnehmung und der “Wandel des Wertewandels”: From admiration to pity: changes in how singles are perceived and the re-emergence of traditional values</a></p><div class="authors">Stefan Hradil <span class="pages">p. 38-54</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Vom%20Leitbild%20zum%20%E2%80%9CLeidbild%E2%80%9D%3A%20Singles%2C%20ihre%20ver%C3%A4nderte%20Wahrnehmung%20und%20der%20%E2%80%9CWandel%20des%20Wertewandels%E2%80%9D%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Gerechtigkeitstheorien%20und%20Familienbegriff%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Gerechtigkeitstheorien und Familienbegriff: Theories of justice and the concept of family</a></p><div class="authors">Clemens Sedmak <span class="pages">p. 55-73</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Gerechtigkeitstheorien%20und%20Familienbegriff%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

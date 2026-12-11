@@ -1,0 +1,33 @@
+---
+pagetitle: "Vol. 17 No. 3 (2005)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/50">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 17 No. 3 (2005)</nav>
+<h1>Vol. 17 No. 3 (2005)</h1>
+<div class="jfr-issue-meta">
+<p><strong>Published:</strong> 2005-12-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Konflikte%20in%20Partnerschaften%3A%20erste%20Befunde%20der%20K%C3%B6lner%20Paarbefragung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Konflikte in Partnerschaften: erste Befunde der Kölner Paarbefragung: Conflicts in relationships: first results of the Cologne couples survey</a></p><div class="authors">Michael Wagner, Bernd Weiß <span class="pages">p. 217-250</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Konflikte%20in%20Partnerschaften%3A%20erste%20Befunde%20der%20K%C3%B6lner%20Paarbefragung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Wahrnehmung%20und%20Bew%C3%A4ltigung%20von%20Konflikten%20und%20die%20Stabilit%C3%A4t%20von%20Partnerschaften%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Wahrnehmung und Bewältigung von Konflikten und die Stabilität von Partnerschaften: Couple interaction, perceived conflict, and relationship stability</a></p><div class="authors">Oliver Arránz Becker, Kirsten Rüssmann, Paul B. Hill <span class="pages">p. 251-278</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Wahrnehmung%20und%20Bew%C3%A4ltigung%20von%20Konflikten%20und%20die%20Stabilit%C3%A4t%20von%20Partnerschaften%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Gemeinsame%20Zeit%20in%20Partnerschaften%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Gemeinsame Zeit in Partnerschaften: Time couples spend together</a></p><div class="authors">Thomas Weißbrodt <span class="pages">p. 279-307</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Gemeinsame%20Zeit%20in%20Partnerschaften%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Partnerschaft%20zwischen%20Anspruch%20und%20Wirklichkeit%3A%20Anforderungen%20von%20Ehepartnern%20und%20ihre%20Wirkung%20in%20der%20Ehebeziehung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Partnerschaft zwischen Anspruch und Wirklichkeit: Anforderungen von Ehepartnern und ihre Wirkung in der Ehebeziehung: Couple relationships - demand and reality: standards of spouses and their effects within marriage</a></p><div class="authors">Eva Wunderer <span class="pages">p. 308-332</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Partnerschaft%20zwischen%20Anspruch%20und%20Wirklichkeit%3A%20Anforderungen%20von%20Ehepartnern%20und%20ihre%20Wirkung%20in%20der%20Ehebeziehung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Im%20Wettbewerb%20um%20%E2%80%9CFamilienfreundlichkeit%E2%80%9D%3A%20Konstruktionen%20familienfreundlicher%20Wirklichkeiten%20zwischen%20gleichstellerischen%20Idealen%20und%20pragmatischer%20Machbarkeit%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Im Wettbewerb um “Familienfreundlichkeit”: Konstruktionen familienfreundlicher Wirklichkeiten zwischen gleichstellerischen Idealen und pragmatischer Machbarkeit: Competing for “family friendliness”: the construction of family friendly realities between the utopia of gender equality and pragmatic feasiblity</a></p><div class="authors">Anja Ostendorp, Julia C. Nentwich <span class="pages">p. 333-356</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Im%20Wettbewerb%20um%20%E2%80%9CFamilienfreundlichkeit%E2%80%9D%3A%20Konstruktionen%20familienfreundlicher%20Wirklichkeiten%20zwischen%20gleichstellerischen%20Idealen%20und%20pragmatischer%20Machbarkeit%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

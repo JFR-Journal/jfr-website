@@ -1,0 +1,70 @@
+---
+pagetitle: "Contact"
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span>Contact</nav>
+<h1 class="jfr-page-title">Contact</h1>
+<div class="jfr-notice"><p class="k">During the shutdown</p><p>The editorial office remains reachable by e-mail at <a href="mailto:jfr@ifb.uni-bamberg.de">jfr@ifb.uni-bamberg.de</a>. Reviewers can send their reports to this address; we will enter them into the system for you.</p></div>
+<div class="contact_section">
+<div class="address">
+State Institute for Family Research at the University of Bamberg (ifb)<br>
+Heinrichsdamm 4<br>
+96047 Bamberg<br>
+Germany
+</div>
+<div class="contact primary">
+<h3>
+Principal Contact
+</h3>
+<div class="name">
+Henriette Engelhardt-Wölfler, Editor-in-chief
+</div>
+<div class="affiliation">
+State Institute for Family Research at the University of Bamberg (ifb)
+</div>
+<div class="phone">
+<span class="label">
+Phone
+</span>
+<span class="value">
++49951965250
+</span>
+</div>
+<div class="email">
+<a href="mailto:jfr@ifb.uni-bamberg.de">jfr@ifb.uni-bamberg.de</a>
+</div>
+</div>
+<div class="contact support">
+<h3>
+Support Contact
+</h3>
+<div class="name">
+University of Bamberg Press
+</div>
+<div class="phone">
+<span class="label">
+Phone
+</span>
+<span class="value">
++499518631595
+</span>
+</div>
+<div class="email">
+<a href="mailto:ubp@uni-bamberg.de">ubp@uni-bamberg.de</a>
+</div>
+</div>
+</div>
+```
+

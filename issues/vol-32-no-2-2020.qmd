@@ -1,0 +1,39 @@
+---
+pagetitle: "Vol. 32 No. 2 (2020): Parental work and family/child well-being"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/46">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 32 No. 2 (2020): Parental work and family/child well-being</nav>
+<h1>Vol. 32 No. 2 (2020): Parental work and family/child well-being</h1>
+<div class="jfr-issue-meta">
+<p><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-2020-32-2">https://doi.org/10.20377/jfr-2020-32-2</a></p>
+<p><strong>Published:</strong> 2020-09-09</p>
+</div>
+<div class="jfr-issue-description">
+<p>Guest editors: Matthias Pollmann-Schult &amp; Jianghong Li</p>
+</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-422/">Introduction to the Special Issue “Parental work and family/child well-being”</a></p><div class="authors">Matthias Pollmann-Schult, Jianghong Li <span class="pages">177-191</span></div><div><a class="jfr-galley" href="/articles/jfr-422/files/schulz_171_mps_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-359/">Like ships passing in the night? Nonstandard work schedules and spousal satisfaction in Finland, the Netherlands and the United Kingdom</a></p><div class="authors">Kaisa Malinen, Anna Rönkä, Eija Sevón <span class="pages">192-213</span></div><div><a class="jfr-galley" href="/articles/jfr-359/files/schulz_192_malinen_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-357/">Temporary employment and work‐life balance in Australia</a></p><div class="authors">Inga Laß, Mark Wooden <span class="pages">214-248</span></div><div><a class="jfr-galley" href="/articles/jfr-357/files/schulz_214_lass_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-372/">His and her working hours and well-Being in Germany: A longitudinal crossover-spillover analysis</a></p><div class="authors">Daniele Florean, Henriette Engelhardt <span class="pages">249-273</span></div><div><a class="jfr-galley" href="/articles/jfr-372/files/schulz_249_florean_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-358/">It’s getting late today, please do the laundry: The influence of long-distance commuting on the division of domestic labor</a></p><div class="authors">Anna Stenpaß, Stefanie Kley <span class="pages">274-306</span></div><div><a class="jfr-galley" href="/articles/jfr-358/files/schulz_274_stenpass_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-366/">Maternal employment dynamics and childhood overweight: Evidence from Germany</a></p><div class="authors">Michael Kühhirt <span class="pages">307-329</span></div><div><a class="jfr-galley" href="/articles/jfr-366/files/schulz_307_kuehhirt_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-371/">Parents’ nonstandard work schedules and children’s social and emotional wellbeing: A mixed-methods analysis in Germany</a></p><div class="authors">Jianghong Li, Heike Ohlbrecht, Matthias Pollmann-Schult, Filip Elias Habib <span class="pages">330-356</span></div><div><a class="jfr-galley" href="/articles/jfr-371/files/schulz_330_li_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-370/">Parental commuting and child well-being in Germany</a></p><div class="authors">Christine Borowsky, Sonja Drobnič, Michael Feldhaus <span class="pages">357-392</span></div><div><a class="jfr-galley" href="/articles/jfr-370/files/schulz_357_borowsky_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+```
+

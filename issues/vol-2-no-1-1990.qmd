@@ -1,0 +1,31 @@
+---
+pagetitle: "Vol. 2 No. 1 (1990)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/90">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 2 No. 1 (1990)</nav>
+<h1>Vol. 2 No. 1 (1990)</h1>
+<div class="jfr-issue-meta">
+<p><strong>Published:</strong> 1990-04-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Soziales%20Netzwerk%20und%20soziale%20Unterst%C3%BCtzung%20bei%20Ehepaaren%3A%20eine%20Pilotstudie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Soziales Netzwerk und soziale Unterstützung bei Ehepaaren: eine Pilotstudie: Social network and social support among married couples: a pilot study</a></p><div class="authors">Pauline Pointner, Urs Baumann <span class="pages">p. 5-25</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Soziales%20Netzwerk%20und%20soziale%20Unterst%C3%BCtzung%20bei%20Ehepaaren%3A%20eine%20Pilotstudie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Das%20Zusammenspiel%20von%20Familienentwicklung%20und%20Erwerbsverhalten%20von%20Frauen%3A%20empirische%20Umsetzung%20einer%20theoretischen%20Neukonzeptualisierung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Das Zusammenspiel von Familienentwicklung und Erwerbsverhalten von Frauen: empirische Umsetzung einer theoretischen Neukonzeptualisierung: The interplay between family development and employment behavior of women: empirical conversion of a new theoretical conceptualization</a></p><div class="authors">Angelika Tölke <span class="pages">p. 26-54</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Das%20Zusammenspiel%20von%20Familienentwicklung%20und%20Erwerbsverhalten%20von%20Frauen%3A%20empirische%20Umsetzung%20einer%20theoretischen%20Neukonzeptualisierung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22%22Lehre%20und%20Ausbildung%20im%20Themenbereich%20Familie%20an%20bayerischen%20Hochschulen%201988%22%20und%20%22Familienforschung%20in%20Bayern%201988%22%3A%20Bericht%20%C3%BCber%20die%20Neuauflage%20zweier%20Fragebogenerhebungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">&quot;Lehre und Ausbildung im Themenbereich Familie an bayerischen Hochschulen 1988&quot; und &quot;Familienforschung in Bayern 1988&quot;: Bericht über die Neuauflage zweier Fragebogenerhebungen</a></p><div class="authors">Hartmut Kasten <span class="pages">p. 55-62</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22%22Lehre%20und%20Ausbildung%20im%20Themenbereich%20Familie%20an%20bayerischen%20Hochschulen%201988%22%20und%20%22Familienforschung%20in%20Bayern%201988%22%3A%20Bericht%20%C3%BCber%20die%20Neuauflage%20zweier%20Fragebogenerhebungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

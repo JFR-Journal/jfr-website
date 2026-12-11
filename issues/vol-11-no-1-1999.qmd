@@ -1,0 +1,33 @@
+---
+pagetitle: "Vol. 11 No. 1 (1999)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/66">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 11 No. 1 (1999)</nav>
+<h1>Vol. 11 No. 1 (1999)</h1>
+<div class="jfr-issue-meta">
+<p><strong>Published:</strong> 1999-04-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Ehe%20-%20Partnerschaft%20-%20Familie%3A%20Kirche%20in%20einem%20schwierigen%20Lernprozess%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Ehe - Partnerschaft - Familie: Kirche in einem schwierigen Lernprozess: Marriage - partnership - family: the church in a difficult learning process</a></p><div class="authors">Marianna Heimbach-Steins <span class="pages">p. 5-20</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Ehe%20-%20Partnerschaft%20-%20Familie%3A%20Kirche%20in%20einem%20schwierigen%20Lernprozess%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22%22Ehe%20und%20Familie%20stehen%20unter%20dem%20besonderen%20Schutz%20der%20staatlichen%20Ordnung%22%20%28Art.%206%20Grundgesetz%29%3A%20Verfassungsnorm%20und%20Lebenswirklichkeit%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">&quot;Ehe und Familie stehen unter dem besonderen Schutz der staatlichen Ordnung&quot; (Art. 6 Grundgesetz): Verfassungsnorm und Lebenswirklichkeit</a></p><div class="authors">Dieter Henrich <span class="pages">p. 21-31</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22%22Ehe%20und%20Familie%20stehen%20unter%20dem%20besonderen%20Schutz%20der%20staatlichen%20Ordnung%22%20%28Art.%206%20Grundgesetz%29%3A%20Verfassungsnorm%20und%20Lebenswirklichkeit%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Ehe%20und%20Familie%20-%20Konvention%20oder%20Sonderfall%3F%20Ursachen%2C%20Probleme%20und%20Perspektiven%20des%20Wandels%20der%20Lebensformen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Ehe und Familie - Konvention oder Sonderfall? Ursachen, Probleme und Perspektiven des Wandels der Lebensformen: Marriage and family - convention or special case? Causes, problems and prospects relating to the change in ways of life</a></p><div class="authors">Ilona Ostner <span class="pages">p. 32-51</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Ehe%20und%20Familie%20-%20Konvention%20oder%20Sonderfall%3F%20Ursachen%2C%20Probleme%20und%20Perspektiven%20des%20Wandels%20der%20Lebensformen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Zusammen%20und%20getrennt%20wohnende%20Paare%3A%20Unterschiede%20in%20grundlegenden%20Beziehungsdimensionen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Zusammen und getrennt wohnende Paare: Unterschiede in grundlegenden Beziehungsdimensionen</a></p><div class="authors">Sonja Haustein, Hans-Werner Bierhoff <span class="pages">p. 59-76</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Zusammen%20und%20getrennt%20wohnende%20Paare%3A%20Unterschiede%20in%20grundlegenden%20Beziehungsdimensionen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Auf%20in%20die%20Moderne%20mit%20traditionellen%20Strukturen%3F%20Zur%20Entwicklung%20bildungsgleicher%20und%20-ungleicher%20Partnerschaften%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Auf in die Moderne mit traditionellen Strukturen? Zur Entwicklung bildungsgleicher und -ungleicher Partnerschaften: Off to the modern age with traditional structures? Development of equal and inequal education partnerships</a></p><div class="authors">Rolf Müller <span class="pages">p. 77-104</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Auf%20in%20die%20Moderne%20mit%20traditionellen%20Strukturen%3F%20Zur%20Entwicklung%20bildungsgleicher%20und%20-ungleicher%20Partnerschaften%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

@@ -1,0 +1,53 @@
+---
+pagetitle: "Gendered occupational aspirations among German youth: Role of parental occupations, gender division of labour, and family structure"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/603">
+      <meta name="citation_title" content="Gendered occupational aspirations among German youth: Role of parental occupations, gender division of labour, and family structure">
+      <meta name="citation_author" content="Helen Law">
+      <meta name="citation_author" content="Pia Schober">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="34">
+      <meta name="citation_issue" content="2">
+      <meta name="citation_firstpage" content="643">
+      <meta name="citation_lastpage" content="668">
+      <meta name="citation_publication_date" content="2022/09/14">
+      <meta name="citation_doi" content="10.20377/jfr-603">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-603/files/edoff_3_law_schober_2022_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-34-no-2-2022.html">Vol. 34 No. 2 (2022)</a><span class="sep">/</span>Articles</nav>
+<h1>Gendered occupational aspirations among German youth: Role of parental occupations, gender division of labour, and family structure</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Helen Law</div><div class="aff">University of Tuebingen</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-9137-4582">https://orcid.org/0000-0001-9137-4582</a></div></div><div class="jfr-author"><div class="name">Pia Schober</div><div class="aff">University of Tuebingen</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0003-1953-1197">https://orcid.org/0000-0003-1953-1197</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-603">https://doi.org/10.20377/jfr-603</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> intergenerational transmission, occupational gender segregation, parental role modelling, gender division of labour, aspirations, adolescence, family structure</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>This study investigates how multiple domains of parental gender role socialisation as well as parent-child relationships and family structure may shape adolescents’ gendered occupational aspirations.</p><p><strong>Background: </strong>Young people with gender-typical aspirations have a higher chance of choosing gender-typical post-secondary education fields and are more likely to work in gender-typical occupations as adults. Gender norms, family structures and parent-child relationships have undergone profound changes in recent decades. We extend the intergenerational transmission literature by considering whether the influence of parental role modelling may vary according to parent-child relationships and family structure.</p><p><strong>Method: </strong>We draw on data from 2,235 adolescents from the German Socio-Economic Panel and apply logistic regressions.</p><p><strong>Results: </strong>Children whose fathers were employed in gender-typical jobs had a greater likelihood of aspiring to a more gender-typical occupation. This relationship was not significant among sons who did not live continuously with both parents since birth, who were generally more likely to aspire to gender-typical occupations. Surprisingly, the gender-typicality of fathers' occupations seemed more influential among daughters whose parents had separated than among those who lived continuously with both parents. Regarding the parental gender division of paid and unpaid work, only mothers' continuous non-employment was associated with daughters being more likely to aspire to a gender-typical occupation.</p><p><strong>Conclusion: </strong>On the whole, our findings suggest a rather weak influence of parental gender role modelling on children’s persistently gendered occupational aspirations in Germany. Yet, our study extends existing family research by pointing to significant variations across family structures.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/edoff_3_law_schober_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a><a class="jfr-galley" href="files/schulz_law_schober_jfr_2021_online_appendix.pdf"><i class="bi bi-file-earmark-pdf"></i> Online Appendix</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2022-09-14</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Law, H. ., &amp; Schober, P. (2022). Gendered occupational aspirations among German youth: Role of parental occupations, gender division of labour, and family structure. <i>Journal of Family Research</i>, <i>34</i>(2), 643–668. https://doi.org/10.20377/jfr-603</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-34-no-2-2022.html">Vol. 34 No. 2 (2022)</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

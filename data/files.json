@@ -1,0 +1,3120 @@
+[
+  {
+    "article": "1000",
+    "galley_id": "820",
+    "label": "PDF",
+    "path": "articles/jfr-1000/files/jfr-1000_Palmtag_A3.pdf",
+    "size": 444256,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1000",
+    "galley_id": "819",
+    "label": "Replication files",
+    "path": "articles/jfr-1000/files/jfr-1000_Palmtag_Replication_files.zip",
+    "size": 6811,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1002",
+    "galley_id": "791",
+    "label": "PDF",
+    "path": "articles/jfr-1002/files/jfr-1002_Chung_A3.pdf",
+    "size": 477804,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1002",
+    "galley_id": "789",
+    "label": "Appendix",
+    "path": "articles/jfr-1002/files/jfr-1002_Chung_Appendix_A3.pdf",
+    "size": 654833,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1002",
+    "galley_id": "788",
+    "label": "Replication files",
+    "path": "articles/jfr-1002/files/jfr-1002_Chung_replication_files.zip",
+    "size": 51100,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1008",
+    "galley_id": "778",
+    "label": "PDF",
+    "path": "articles/jfr-1008/files/jfr-1008_Berghammer_Riederer_A3.pdf",
+    "size": 559547,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1008",
+    "galley_id": "775",
+    "label": "Appendix",
+    "path": "articles/jfr-1008/files/jfr-1008_Berghammer_Riederer_appendix.pdf",
+    "size": 952492,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1008",
+    "galley_id": "779",
+    "label": "Replication files",
+    "path": "articles/jfr-1008/files/jfr-1008_Berghammer_Riederer_replication_files.zip",
+    "size": 13757,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1012",
+    "galley_id": "838",
+    "label": "PDF",
+    "path": "articles/jfr-1012/files/jfr-1012_Gaehler_Olah_A3.pdf",
+    "size": 379738,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1012",
+    "galley_id": "839",
+    "label": "Replication files",
+    "path": "articles/jfr-1012/files/jfr-1012_G_hler_Olah_Replication_files.zip",
+    "size": 128902,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1013",
+    "galley_id": "801",
+    "label": "PDF",
+    "path": "articles/jfr-1013/files/jfr-1013_Adams_A3.pdf",
+    "size": 393191,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1013",
+    "galley_id": "796",
+    "label": "Appendix",
+    "path": "articles/jfr-1013/files/jfr-1013_Adams_Appendix_A3.pdf",
+    "size": 353806,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1013",
+    "galley_id": "794",
+    "label": "Replication files",
+    "path": "articles/jfr-1013/files/jfr-1013_Adams_Replication_files.zip",
+    "size": 3851,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1018",
+    "galley_id": "764",
+    "label": "PDF",
+    "path": "articles/jfr-1018/files/jfr-1018_Eggers_etal_A3.pdf",
+    "size": 264582,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1020",
+    "galley_id": "776",
+    "label": "PDF",
+    "path": "articles/jfr-1020/files/jfr-1020_Chaloupkova_Pospisilova_final_A3.pdf",
+    "size": 322895,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1020",
+    "galley_id": "773",
+    "label": "Appendix",
+    "path": "articles/jfr-1020/files/jfr-1020-Chaloupkova_Pospisilova_appendix_A3.pdf",
+    "size": 313280,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1020",
+    "galley_id": "774",
+    "label": "Replication files",
+    "path": "articles/jfr-1020/files/jfr-1020_Chaloupkova_Pospisilova_replication_files.zip",
+    "size": 8139,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1021",
+    "galley_id": "828",
+    "label": "PDF",
+    "path": "articles/jfr-1021/files/jfr-1021_Maciejewski_Tuppat_A3.pdf",
+    "size": 432878,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1021",
+    "galley_id": "826",
+    "label": "Appendix",
+    "path": "articles/jfr-1021/files/jfr-1021_Maciejewski_Tuppat_Appendix_A3.pdf",
+    "size": 266314,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1021",
+    "galley_id": "827",
+    "label": "Replication files",
+    "path": "articles/jfr-1021/files/jfr-1021_Maciejewski_Tuppat_replication_files.zip",
+    "size": 6343,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1022",
+    "galley_id": "790",
+    "label": "PDF",
+    "path": "articles/jfr-1022/files/jfr-1022_Wang_Keizer_A3.pdf",
+    "size": 412905,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1027",
+    "galley_id": "755",
+    "label": "PDF",
+    "path": "articles/jfr-1027/files/jfr-1027_schulz_etal_editorial_A3.pdf",
+    "size": 159893,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1028",
+    "galley_id": "824",
+    "label": "PDF",
+    "path": "articles/jfr-1028/files/jfr-1028_Ullrich_A3.pdf",
+    "size": 493323,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1028",
+    "galley_id": "821",
+    "label": "Appendix",
+    "path": "articles/jfr-1028/files/jfr-1028_Ullrich_Appendix_A3.pdf",
+    "size": 747464,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1028",
+    "galley_id": "825",
+    "label": "Replication files",
+    "path": "articles/jfr-1028/files/jfr-1028_Ullrich_Replication_files.zip",
+    "size": 1197944,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1036",
+    "galley_id": "795",
+    "label": "PDF",
+    "path": "articles/jfr-1036/files/jfr-1036_Kaur_etal_A3.pdf",
+    "size": 1238858,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1036",
+    "galley_id": "792",
+    "label": "Appendix",
+    "path": "articles/jfr-1036/files/jfr-1036_Kaur_etal_Appendix_A3.pdf",
+    "size": 145539,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1036",
+    "galley_id": "793",
+    "label": "Replication files",
+    "path": "articles/jfr-1036/files/jfr-1036_kaur_et_al_replication_files.zip",
+    "size": 4546,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1038",
+    "galley_id": "829",
+    "label": "PDF",
+    "path": "articles/jfr-1038/files/jfr-1038_van_de_beek_etal_A3.pdf",
+    "size": 278607,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1040",
+    "galley_id": "830",
+    "label": "PDF",
+    "path": "articles/jfr-1040/files/jfr-1040_vonBose_A3.pdf",
+    "size": 312323,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1054",
+    "galley_id": "810",
+    "label": "PDF",
+    "path": "articles/jfr-1054/files/jfr-1054_Deuflhard_A3.pdf",
+    "size": 479808,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1054",
+    "galley_id": "808",
+    "label": "Appendix",
+    "path": "articles/jfr-1054/files/jfr-1054_Deuflhard_Appendix_A3.pdf",
+    "size": 2002595,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1054",
+    "galley_id": "811",
+    "label": "Replication files",
+    "path": "articles/jfr-1054/files/jfr-1054_Deuflhard_Replication_files.zip",
+    "size": 54968,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1064",
+    "galley_id": "813",
+    "label": "PDF",
+    "path": "articles/jfr-1064/files/jfr-1064_Bozoyan_Schmiedeberg_A3.pdf",
+    "size": 486278,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1064",
+    "galley_id": "806",
+    "label": "Appendix",
+    "path": "articles/jfr-1064/files/jfr-1064_Bozoyan_Schmiedeberg_Appendix_A3.pdf",
+    "size": 1393984,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1064",
+    "galley_id": "812",
+    "label": "Replication files",
+    "path": "articles/jfr-1064/files/jfr-1064_Bozoyan_Schmiedeberg_Replication_files.zip",
+    "size": 7627,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1070",
+    "galley_id": "822",
+    "label": "PDF",
+    "path": "articles/jfr-1070/files/jfr-1070_Spaan_etal_A3.pdf",
+    "size": 461560,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1070",
+    "galley_id": "823",
+    "label": "Replication files",
+    "path": "articles/jfr-1070/files/jfr-1070_Spaan_etal_Replication_files.zip",
+    "size": 8435,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1087",
+    "galley_id": "847",
+    "label": "PDF",
+    "path": "articles/jfr-1087/files/jfr-1087_Cheie_Prodan_A3.pdf",
+    "size": 570374,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1087",
+    "galley_id": "840",
+    "label": "Appendix",
+    "path": "articles/jfr-1087/files/jfr-1087_Cheie_Prodan_Appendix_A3.pdf",
+    "size": 429063,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1087",
+    "galley_id": "848",
+    "label": "Replication files",
+    "path": "articles/jfr-1087/files/jfr-1087_Cheie_Prodan_Replication_files.zip",
+    "size": 378079,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1093",
+    "galley_id": "849",
+    "label": "PDF",
+    "path": "articles/jfr-1093/files/jfr-1093_Dudova_A3.pdf",
+    "size": 337614,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1093",
+    "galley_id": "846",
+    "label": "Appendix",
+    "path": "articles/jfr-1093/files/jfr-1093_Dudova_Appendix_A3.pdf",
+    "size": 185652,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1111",
+    "galley_id": "843",
+    "label": "PDF",
+    "path": "articles/jfr-1111/files/jfr-1111_Abraham_etal_A3.pdf",
+    "size": 422930,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1111",
+    "galley_id": "834",
+    "label": "Appendix",
+    "path": "articles/jfr-1111/files/jfr-1111_Abraham_etal_Appendix_A3.pdf",
+    "size": 370541,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1111",
+    "galley_id": "842",
+    "label": "Replication files",
+    "path": "articles/jfr-1111/files/jfr-1111_Abraham_etal_Replication_files.zip",
+    "size": 10968,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1121",
+    "galley_id": "860",
+    "label": "PDF",
+    "path": "articles/jfr-1121/files/jfr-1121_Taniguchi_Kaufmann_A3.pdf",
+    "size": 407520,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1121",
+    "galley_id": "855",
+    "label": "Appendix",
+    "path": "articles/jfr-1121/files/jfr-1121_Taniguchi_Kaufmann_Appendix_A3.pdf",
+    "size": 277568,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1121",
+    "galley_id": "861",
+    "label": "Replication files",
+    "path": "articles/jfr-1121/files/jfr-1121_Taniguchi_Kaufmann_Replication_code.zip",
+    "size": 7600,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1155",
+    "galley_id": "844",
+    "label": "PDF",
+    "path": "articles/jfr-1155/files/jfr-1155_Tambellini_etal_A3.pdf",
+    "size": 472812,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1155",
+    "galley_id": "841",
+    "label": "Appendix",
+    "path": "articles/jfr-1155/files/jfr-Tambellini_etal_Appendix_A3.pdf",
+    "size": 194824,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1155",
+    "galley_id": "845",
+    "label": "Replication files",
+    "path": "articles/jfr-1155/files/jfr-1155_Tambellini_etal_Replication_files.zip",
+    "size": 9143,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1168",
+    "galley_id": "836",
+    "label": "PDF",
+    "path": "articles/jfr-1168/files/jfr-1186_Hook_Nazio_A3.pdf",
+    "size": 369847,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1168",
+    "galley_id": "835",
+    "label": "Appendix",
+    "path": "articles/jfr-1168/files/jfr-1186_Hook_Nazio_Appendix_A3.pdf",
+    "size": 306907,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1168",
+    "galley_id": "837",
+    "label": "Replication files",
+    "path": "articles/jfr-1168/files/jfr-1168_Hook_Nazio_Replication_files.zip",
+    "size": 1869034,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1181",
+    "galley_id": "875",
+    "label": "PDF",
+    "path": "articles/jfr-1181/files/jfr-1181_Aden_Westphal_A3.pdf",
+    "size": 348215,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1186",
+    "galley_id": "852",
+    "label": "PDF",
+    "path": "articles/jfr-1186/files/jfr-1186_Leshchenko_Strauss_A3.pdf",
+    "size": 1130023,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1186",
+    "galley_id": "850",
+    "label": "Appendix",
+    "path": "articles/jfr-1186/files/jfr-1186_Leshchenko_Strauss_Appendix_A3.pdf",
+    "size": 750289,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1186",
+    "galley_id": "851",
+    "label": "Replication files",
+    "path": "articles/jfr-1186/files/jfr-1186_Leshchenko_Strauss_Replication_files.zip",
+    "size": 13945,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1188",
+    "galley_id": "866",
+    "label": "PDF",
+    "path": "articles/jfr-1188/files/jfr-1188_Fritsch_etal_A3.pdf",
+    "size": 418599,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1188",
+    "galley_id": "865",
+    "label": "Appendix",
+    "path": "articles/jfr-1188/files/jfr-1188_Fritsch_etal_Appendix_A3.pdf",
+    "size": 328907,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1188",
+    "galley_id": "867",
+    "label": "Replication files",
+    "path": "articles/jfr-1188/files/jfr-1188_Fritsch_etal_Replication_files.zip",
+    "size": 5276,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1196",
+    "galley_id": "856",
+    "label": "PDF",
+    "path": "articles/jfr-1196/files/jfr-1196_Dominguez-Folgueras_A3.pdf",
+    "size": 249814,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1196",
+    "galley_id": "857",
+    "label": "Appendix",
+    "path": "articles/jfr-1196/files/jfr-1196_Dominguez-Folgueras_Appendix_A3.pdf",
+    "size": 213568,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1196",
+    "galley_id": "858",
+    "label": "Replication files",
+    "path": "articles/jfr-1196/files/jfr-1196__Dominguez_Replication_files.zip",
+    "size": 4236,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1203",
+    "galley_id": "873",
+    "label": "PDF",
+    "path": "articles/jfr-1203/files/jfr-1203_Frericks_A3.pdf",
+    "size": 338196,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1203",
+    "galley_id": "872",
+    "label": "Appendix",
+    "path": "articles/jfr-1203/files/jfr-1203_Frericks_Appendix_A3.pdf",
+    "size": 303523,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1203",
+    "galley_id": "874",
+    "label": "Replication files",
+    "path": "articles/jfr-1203/files/jfr-1203_Frericks_Replication_files.zip",
+    "size": 11437,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1205",
+    "galley_id": "879",
+    "label": "PDF",
+    "path": "articles/jfr-1205/files/jfr-1205_Nisen_etal_A3.pdf",
+    "size": 417508,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1205",
+    "galley_id": "878",
+    "label": "Appendix",
+    "path": "articles/jfr-1205/files/jfr-1205_Nisen_etal_Appendix_A3.pdf",
+    "size": 581566,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1205",
+    "galley_id": "880",
+    "label": "Replication files",
+    "path": "articles/jfr-1205/files/jfr-1205_Nis_n_etal_Replication_files.zip",
+    "size": 219865,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1206",
+    "galley_id": "863",
+    "label": "PDF",
+    "path": "articles/jfr-1206/files/jfr-1206_Kuhlemann_etal_A3.pdf",
+    "size": 394155,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1206",
+    "galley_id": "862",
+    "label": "Appendix",
+    "path": "articles/jfr-1206/files/jfr-1206_Kuhlemann_etal_Appendix_A3.pdf",
+    "size": 207843,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1206",
+    "galley_id": "864",
+    "label": "Replication files",
+    "path": "articles/jfr-1206/files/jfr-1206_Kuhlemann_etal_Replication_files.zip",
+    "size": 21680,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1216",
+    "galley_id": "899",
+    "label": "PDF",
+    "path": "articles/jfr-1216/files/jfr-1216_Recksiedler_etal_A3.pdf",
+    "size": 386623,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1216",
+    "galley_id": "900",
+    "label": "Appendix",
+    "path": "articles/jfr-1216/files/jfr-1216_Recksiedler_etal_Appendix_A3.pdf",
+    "size": 518836,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1216",
+    "galley_id": "901",
+    "label": "Replication files",
+    "path": "articles/jfr-1216/files/jfr-1216_Recksiedler_etal_Replication_files.zip",
+    "size": 7185,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1220",
+    "galley_id": "921",
+    "label": "PDF",
+    "path": "articles/jfr-1220/files/jfr-1220_lips_etal_A3.pdf",
+    "size": 402776,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1224",
+    "galley_id": "891",
+    "label": "PDF",
+    "path": "articles/jfr-1224/files/jfr-1224_Slaba_etal_A3.pdf",
+    "size": 719617,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1224",
+    "galley_id": "892",
+    "label": "Appendix",
+    "path": "articles/jfr-1224/files/jfr-1224_Slaba_etal_Appendix_A3.pdf",
+    "size": 456951,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1224",
+    "galley_id": "893",
+    "label": "Replication files",
+    "path": "articles/jfr-1224/files/jfr-1224_Slab__etal_Replication_files.zip",
+    "size": 584563,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1226",
+    "galley_id": "869",
+    "label": "PDF",
+    "path": "articles/jfr-1226/files/jfr-1226_Ramos_Vital_A3.pdf",
+    "size": 321614,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1226",
+    "galley_id": "868",
+    "label": "Appendix",
+    "path": "articles/jfr-1226/files/jfr-1226_Ramos_Vital_Appendix_A3.pdf",
+    "size": 289575,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1226",
+    "galley_id": "870",
+    "label": "Replication files",
+    "path": "articles/jfr-1226/files/jfr-1226_Ramos_Vital_Replication_files.zip",
+    "size": 6312,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1243",
+    "galley_id": "859",
+    "label": "PDF",
+    "path": "articles/jfr-1243/files/jfr-1243_Florean_A3.pdf",
+    "size": 384192,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1243",
+    "galley_id": "853",
+    "label": "Appendix",
+    "path": "articles/jfr-1243/files/jfr-1243_Florean_Appendix_A3.pdf",
+    "size": 405489,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1243",
+    "galley_id": "854",
+    "label": "Replication files",
+    "path": "articles/jfr-1243/files/jfr-1243_Florean_Replication_files.zip",
+    "size": 7126,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1248",
+    "galley_id": "906",
+    "label": "PDF",
+    "path": "articles/jfr-1248/files/jfr-1248_Cineli_Buyukkececi_A3.pdf",
+    "size": 451909,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1248",
+    "galley_id": "907",
+    "label": "Appendix",
+    "path": "articles/jfr-1248/files/jfr-1248_Cineli_Buyukkececi_Appendix_A3.pdf",
+    "size": 256587,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1248",
+    "galley_id": "908",
+    "label": "Replication files",
+    "path": "articles/jfr-1248/files/jfr-1248_Cineli_Buyukkececi_Replication_files.zip",
+    "size": 6588,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1259",
+    "galley_id": "885",
+    "label": "PDF",
+    "path": "articles/jfr-1259/files/jfr-1259_Resendez_etal_A3.pdf",
+    "size": 484335,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1259",
+    "galley_id": "886",
+    "label": "Appendix",
+    "path": "articles/jfr-1259/files/jfr-1259_Resendez_etal_Appendix_A3.pdf",
+    "size": 268075,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1259",
+    "galley_id": "887",
+    "label": "Replication files",
+    "path": "articles/jfr-1259/files/jfr-1259_Resendez_etal_Replication_files.zip",
+    "size": 38604,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1263",
+    "galley_id": "898",
+    "label": "PDF",
+    "path": "articles/jfr-1263/files/jfr-1263_Aurel_A3.pdf",
+    "size": 374958,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1264",
+    "galley_id": "888",
+    "label": "PDF",
+    "path": "articles/jfr-1264/files/jfr-1264_Mazzeo_etal_A3.pdf",
+    "size": 572676,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1264",
+    "galley_id": "889",
+    "label": "Appendix",
+    "path": "articles/jfr-1264/files/jfr-1264_Mazzeo_etal_Appendix_A3.pdf",
+    "size": 328336,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1264",
+    "galley_id": "890",
+    "label": "Replication files",
+    "path": "articles/jfr-1264/files/jfr-1264_Mazzeo_etal_Replication_files.zip",
+    "size": 13186,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1266",
+    "galley_id": "894",
+    "label": "PDF",
+    "path": "articles/jfr-1266/files/jfr-1266_Machado_etal_A3.pdf",
+    "size": 366925,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1266",
+    "galley_id": "895",
+    "label": "Appendix",
+    "path": "articles/jfr-1266/files/jfr-1266_Machado_etal_Appendix_A3.pdf",
+    "size": 708586,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1266",
+    "galley_id": "896",
+    "label": "Replication files",
+    "path": "articles/jfr-1266/files/jfr-1266_Machado_etal_Replication_files.zip",
+    "size": 19354,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1268",
+    "galley_id": "881",
+    "label": "PDF",
+    "path": "articles/jfr-1268/files/jfr-1268_Hornung_Struffolino_A3.pdf",
+    "size": 1072097,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1268",
+    "galley_id": "882",
+    "label": "Appendix",
+    "path": "articles/jfr-1268/files/jfr-1268_Hornung_Struffolino_Appendix_A3.pdf",
+    "size": 562945,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1268",
+    "galley_id": "884",
+    "label": "Replication files",
+    "path": "articles/jfr-1268/files/jfr-1268_Hornung_Struffolino_Replication_files.zip",
+    "size": 213059,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1269",
+    "galley_id": "876",
+    "label": "PDF",
+    "path": "articles/jfr-1269/files/jfr-1269_Kuehn_etal_A3.pdf",
+    "size": 440615,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1269",
+    "galley_id": "871",
+    "label": "Appendix",
+    "path": "articles/jfr-1269/files/jfr-1269_Kuehn_etal_Appendix_A3.pdf",
+    "size": 359296,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1269",
+    "galley_id": "877",
+    "label": "Replication files",
+    "path": "articles/jfr-1269/files/jfr-1269_Kuehn_etal_Replication_files.zip",
+    "size": 7404,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1287",
+    "galley_id": "897",
+    "label": "PDF",
+    "path": "articles/jfr-1287/files/jfr-1287_Decieux_etal_A3.pdf",
+    "size": 343459,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1313",
+    "galley_id": "925",
+    "label": "PDF",
+    "path": "articles/jfr-1313/files/jfr-1313_Dieckhoff_etal_A3.pdf",
+    "size": 527004,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1313",
+    "galley_id": "926",
+    "label": "Appendix",
+    "path": "articles/jfr-1313/files/jfr-1313_Dieckhoff_etal_Appendix_A3.pdf",
+    "size": 392384,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1313",
+    "galley_id": "927",
+    "label": "Replication files",
+    "path": "articles/jfr-1313/files/jfr-1313_Dieckhoff_etal_Replication_files.zip",
+    "size": 11878,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1345",
+    "galley_id": "905",
+    "label": "PDF",
+    "path": "articles/jfr-1345/files/jfr-1345_Edwards_etal_A3.pdf",
+    "size": 370348,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1347",
+    "galley_id": "922",
+    "label": "PDF",
+    "path": "articles/jfr-1347/files/jfr-1347_Buber-Ennser_etal_A3.pdf",
+    "size": 498063,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1347",
+    "galley_id": "923",
+    "label": "Appendix",
+    "path": "articles/jfr-1347/files/jfr-1347_Buber-Ennser_etal_Appendix_A3.pdf",
+    "size": 166404,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1347",
+    "galley_id": "924",
+    "label": "Replication files",
+    "path": "articles/jfr-1347/files/jfr-1347_Buber-Ennser_etal_Replication_files.zip",
+    "size": 13666,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1363",
+    "galley_id": "943",
+    "label": "PDF",
+    "path": "articles/jfr-1363/files/jfr-1363_Sladk__Matysiak_A3.pdf",
+    "size": 503307,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1363",
+    "galley_id": "944",
+    "label": "Appendix",
+    "path": "articles/jfr-1363/files/jfr-1363_Sladk__Matysiak_Appendix_A3.pdf",
+    "size": 224696,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1363",
+    "galley_id": "945",
+    "label": "Replication files",
+    "path": "articles/jfr-1363/files/jfr-1363_Sladk__Matysiak_Replication_files.zip",
+    "size": 12524,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1366",
+    "galley_id": "930",
+    "label": "PDF",
+    "path": "articles/jfr-1366/files/jfr-1366_Habicht_A3.pdf",
+    "size": 459142,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1366",
+    "galley_id": "931",
+    "label": "Appendix",
+    "path": "articles/jfr-1366/files/jfr-1366_Habicht_Appendix_A3.pdf",
+    "size": 480100,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1366",
+    "galley_id": "932",
+    "label": "Replication files",
+    "path": "articles/jfr-1366/files/jfr-1366_Habicht_Replication_files.zip",
+    "size": 32772,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1371",
+    "galley_id": "902",
+    "label": "PDF",
+    "path": "articles/jfr-1371/files/jfr-1371_Kailaheimo_etal_A3.pdf",
+    "size": 385417,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1371",
+    "galley_id": "903",
+    "label": "Appendix",
+    "path": "articles/jfr-1371/files/jfr-1371_Kailaheimo_etal_Appendix_A3.pdf",
+    "size": 307586,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1371",
+    "galley_id": "904",
+    "label": "Replication files",
+    "path": "articles/jfr-1371/files/jfr-1371_Kailaheimo_etal_Replication_files.zip",
+    "size": 17666,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1377",
+    "galley_id": "933",
+    "label": "PDF",
+    "path": "articles/jfr-1377/files/jfr-1377_Adriaans_etal_A3.pdf",
+    "size": 378249,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1377",
+    "galley_id": "934",
+    "label": "Appendix",
+    "path": "articles/jfr-1377/files/jfr-1377_Adriaans_etal_Appendix_A3.pdf",
+    "size": 293413,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1377",
+    "galley_id": "935",
+    "label": "Replication files",
+    "path": "articles/jfr-1377/files/jfr-1377_Adriaans_etal_Replication_files.zip",
+    "size": 3952,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1378",
+    "galley_id": "909",
+    "label": "PDF",
+    "path": "articles/jfr-1378/files/jfr-1378_JohansenA3.pdf",
+    "size": 1184298,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1378",
+    "galley_id": "910",
+    "label": "Appendix",
+    "path": "articles/jfr-1378/files/jfr-1378_Johansen_Appendix_A3.pdf",
+    "size": 1964812,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1378",
+    "galley_id": "911",
+    "label": "Replication files",
+    "path": "articles/jfr-1378/files/jfr-1378_Johansen_Replication_files.zip",
+    "size": 20518,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1379",
+    "galley_id": "939",
+    "label": "PDF",
+    "path": "articles/jfr-1379/files/jfr-1379_Cisotto_etal_A3.pdf",
+    "size": 461097,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1379",
+    "galley_id": "940",
+    "label": "Replication files",
+    "path": "articles/jfr-1379/files/jfr-1379_Cisotto_etal_Replication_files.zip",
+    "size": 9502,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1380",
+    "galley_id": "915",
+    "label": "PDF",
+    "path": "articles/jfr-1380/files/jfr_1380_Wilhelm_Schober_A3.pdf",
+    "size": 785072,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1380",
+    "galley_id": "916",
+    "label": "Appendix",
+    "path": "articles/jfr-1380/files/jfr_1380_Wilhelm_Schober_Appendix_A3.pdf",
+    "size": 355544,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1380",
+    "galley_id": "917",
+    "label": "Replication files",
+    "path": "articles/jfr-1380/files/jfr-1380_Wilhelm_Schober_Replication_files.zip",
+    "size": 45087,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1393",
+    "galley_id": "918",
+    "label": "PDF",
+    "path": "articles/jfr-1393/files/jfr-1393_Skopek_etal_A3.pdf",
+    "size": 595267,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1393",
+    "galley_id": "919",
+    "label": "Appendix",
+    "path": "articles/jfr-1393/files/jfr-1393_Skopek_etal_Appendix_A3.pdf",
+    "size": 242754,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1393",
+    "galley_id": "920",
+    "label": "Replication files",
+    "path": "articles/jfr-1393/files/jfr-1393_Skopek_etal_Replication_files.zip",
+    "size": 200515,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1418",
+    "galley_id": "950",
+    "label": "PDF",
+    "path": "articles/jfr-1418/files/jfr-1418_Decimo_A3.pdf",
+    "size": 365903,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1432",
+    "galley_id": "928",
+    "label": "PDF",
+    "path": "articles/jfr-1432/files/jfr-1432_Carbajal_etal_A3.pdf",
+    "size": 338587,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1432",
+    "galley_id": "929",
+    "label": "Appendix",
+    "path": "articles/jfr-1432/files/jfr-1432_Carbajal_etal_Appendix_A3.pdf",
+    "size": 226608,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1439",
+    "galley_id": "941",
+    "label": "PDF",
+    "path": "articles/jfr-1439/files/jfr-1439_Grigorjew_etal_A3.pdf",
+    "size": 317314,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1440",
+    "galley_id": "912",
+    "label": "PDF",
+    "path": "articles/jfr-1440/files/jfr-1440_Kogan_Bauer_A3.pdf",
+    "size": 713348,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1440",
+    "galley_id": "913",
+    "label": "Appendix",
+    "path": "articles/jfr-1440/files/jfr-1440_Kogan_Bauer_Appendix_A3.pdf",
+    "size": 500279,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1440",
+    "galley_id": "914",
+    "label": "Replication files",
+    "path": "articles/jfr-1440/files/jfr-1440_Kogan_Bauer_Replication_files.zip",
+    "size": 18166,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1452",
+    "galley_id": "956",
+    "label": "PDF",
+    "path": "articles/jfr-1452/files/jfr-1452_Merayo_A3.pdf",
+    "size": 324915,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1457",
+    "galley_id": "942",
+    "label": "PDF",
+    "path": "articles/jfr-1457/files/jfr-1457_Zontini_A3.pdf",
+    "size": 282121,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1458",
+    "galley_id": "953",
+    "label": "PDF",
+    "path": "articles/jfr-1458/files/jfr_1458_Kraus_etal_A3.pdf",
+    "size": 394848,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1458",
+    "galley_id": "954",
+    "label": "Appendix",
+    "path": "articles/jfr-1458/files/jfr_1458_Kraus_etal_Appendix_A3.pdf",
+    "size": 269799,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1458",
+    "galley_id": "955",
+    "label": "Replication files",
+    "path": "articles/jfr-1458/files/jfr-1458_Kraus_etal_Replication_files.zip",
+    "size": 10736,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1464",
+    "galley_id": "946",
+    "label": "PDF",
+    "path": "articles/jfr-1464/files/jfr-1464_Salin_etal_A3.pdf",
+    "size": 292732,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1464",
+    "galley_id": "947",
+    "label": "Replication files",
+    "path": "articles/jfr-1464/files/jfr-1464_Salin_etal_Replication_files.zip",
+    "size": 6957,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1470",
+    "galley_id": "949",
+    "label": "PDF",
+    "path": "articles/jfr-1470/files/jfr_1470_Avni_Koren_A3.pdf",
+    "size": 318432,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1472",
+    "galley_id": "936",
+    "label": "PDF",
+    "path": "articles/jfr-1472/files/jfr-1472_Dotti-Sani_etal_A3.pdf",
+    "size": 587275,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1472",
+    "galley_id": "937",
+    "label": "Appendix",
+    "path": "articles/jfr-1472/files/jfr-1472_Dotti-Sani_etal_Appendix_A3.pdf",
+    "size": 749207,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1472",
+    "galley_id": "938",
+    "label": "Replication files",
+    "path": "articles/jfr-1472/files/jfr-1472_Dotti-Sani_etal_Replication_files.zip",
+    "size": 9025,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "1482",
+    "galley_id": "951",
+    "label": "PDF",
+    "path": "articles/jfr-1482/files/jfr-1482_Schmid_etal_A3.pdf",
+    "size": 341853,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "1482",
+    "galley_id": "952",
+    "label": "Replication files",
+    "path": "articles/jfr-1482/files/jfr-1482_Schmid_etal_Replication_files.zip",
+    "size": 4799,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "156",
+    "galley_id": "136",
+    "label": "PDF",
+    "path": "articles/jfr-156/files/schulz_zagel_2020_final_A3a.pdf",
+    "size": 277783,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "157",
+    "galley_id": "137",
+    "label": "PDF",
+    "path": "articles/jfr-157/files/schulz_clemente_2020_final_A3a.pdf",
+    "size": 254366,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "158",
+    "galley_id": "138",
+    "label": "PDF",
+    "path": "articles/jfr-158/files/schulz_jappens_2020_final_A3a.pdf",
+    "size": 363411,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "159",
+    "galley_id": "139",
+    "label": "PDF",
+    "path": "articles/jfr-159/files/schulz_shahbazian_2020_final_A3a.pdf",
+    "size": 527024,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "160",
+    "galley_id": "140",
+    "label": "PDF",
+    "path": "articles/jfr-160/files/schulz_reifegerste_final_A3a.pdf",
+    "size": 300310,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "351",
+    "galley_id": "150",
+    "label": "PDF",
+    "path": "articles/jfr-351/files/schulz_7_merla2_2020_final_A3a.pdf",
+    "size": 303881,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "352",
+    "galley_id": "151",
+    "label": "PDF",
+    "path": "articles/jfr-352/files/schulz_5_radziwinowiczowna_2020_final_A3a.pdf",
+    "size": 302661,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "353",
+    "galley_id": "152",
+    "label": "PDF",
+    "path": "articles/jfr-353/files/schulz_3_naere_2020_final_A3a.pdf",
+    "size": 269701,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "355",
+    "galley_id": "153",
+    "label": "PDF",
+    "path": "articles/jfr-355/files/schulz_vandeneynde_2020_final_A3a.pdf",
+    "size": 359097,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "357",
+    "galley_id": "170",
+    "label": "PDF",
+    "path": "articles/jfr-357/files/schulz_214_lass_2020_final_A3a.pdf",
+    "size": 429534,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "358",
+    "galley_id": "171",
+    "label": "PDF",
+    "path": "articles/jfr-358/files/schulz_274_stenpass_2020_final_A3a.pdf",
+    "size": 459527,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "359",
+    "galley_id": "172",
+    "label": "PDF",
+    "path": "articles/jfr-359/files/schulz_192_malinen_2020_final_A3a.pdf",
+    "size": 427300,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "361",
+    "galley_id": "204",
+    "label": "PDF",
+    "path": "articles/jfr-361/files/schulz_4_willers_2020_final_A3a.pdf",
+    "size": 273749,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "365",
+    "galley_id": "376",
+    "label": "PDF",
+    "path": "articles/jfr-365/files/schulz_1_augustijn_2021_final_A3a.pdf",
+    "size": 302010,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "366",
+    "galley_id": "239",
+    "label": "PDF",
+    "path": "articles/jfr-366/files/schulz_307_kuehhirt_2020_final_A3a.pdf",
+    "size": 726541,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "367",
+    "galley_id": "384",
+    "label": "PDF",
+    "path": "articles/jfr-367/files/schulz_2_eckhard_2021_final_A3a.pdf",
+    "size": 1251026,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "368",
+    "galley_id": "304",
+    "label": "PDF",
+    "path": "articles/jfr-368/files/schulz_solaz_2020_final_A3a.pdf",
+    "size": 525454,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "370",
+    "galley_id": "341",
+    "label": "PDF",
+    "path": "articles/jfr-370/files/schulz_357_borowsky_2020_final_A3a.pdf",
+    "size": 553411,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "371",
+    "galley_id": "342",
+    "label": "PDF",
+    "path": "articles/jfr-371/files/schulz_330_li_2020_final_A3a.pdf",
+    "size": 320868,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "372",
+    "galley_id": "411",
+    "label": "PDF",
+    "path": "articles/jfr-372/files/schulz_249_florean_2020_final_A3a.pdf",
+    "size": 464536,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "373",
+    "galley_id": "401",
+    "label": "PDF",
+    "path": "articles/jfr-373/files/schulz_3_adams_golsch_2021_final_A3a.pdf",
+    "size": 663803,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "374",
+    "galley_id": "343",
+    "label": "PDF",
+    "path": "articles/jfr-374/files/schulz_6_brandhorst_2020_final_A3a.pdf",
+    "size": 280384,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "375",
+    "galley_id": "344",
+    "label": "PDF",
+    "path": "articles/jfr-375/files/schulz_2_amelina_2020_final_A3a.pdf",
+    "size": 321227,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "379",
+    "galley_id": "606",
+    "label": "PDF",
+    "path": "articles/jfr-379/files/edoff_6_fischer_etal_2021_final_A3a.pdf",
+    "size": 489213,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "381",
+    "galley_id": "500",
+    "label": "PDF",
+    "path": "articles/jfr-381/files/schulz_5_moenkediek_2021_final_A3a.pdf",
+    "size": 610476,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "419",
+    "galley_id": "507",
+    "label": "PDF",
+    "path": "articles/jfr-419/files/edoff_schulz_2021_final_A3a.pdf",
+    "size": 683959,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "419",
+    "galley_id": "549",
+    "label": "OSF",
+    "external_url": "https://osf.io/msx35/"
+  },
+  {
+    "article": "419",
+    "galley_id": "506",
+    "label": "Replication files",
+    "path": "articles/jfr-419/files/edoff_schulz_2020_replication_package.zip",
+    "size": 230124,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "420",
+    "galley_id": "383",
+    "label": "PDF",
+    "path": "articles/jfr-420/files/schulz_1_merla_2020_final_A3a.pdf",
+    "size": 338262,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "422",
+    "galley_id": "385",
+    "label": "PDF",
+    "path": "articles/jfr-422/files/schulz_171_mps_2020_final_A3a.pdf",
+    "size": 301116,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "426",
+    "galley_id": "521",
+    "label": "PDF",
+    "path": "articles/jfr-426/files/schulz_kuhnt_2021_final_A3a.pdf",
+    "size": 507347,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "462",
+    "galley_id": "545",
+    "label": "PDF",
+    "path": "articles/jfr-462/files/schulz_4_schieckoff_2021_final_A3a.pdf",
+    "size": 450410,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "462",
+    "galley_id": "544",
+    "label": "Online supplement (Appendix I)",
+    "path": "articles/jfr-462/files/schulz_4_schieckoff_diehl_appendix_1_A3a.pdf",
+    "size": 241368,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "463",
+    "galley_id": "543",
+    "label": "PDF",
+    "path": "articles/jfr-463/files/schulz_9_biegel_2021_final_A3a.pdf",
+    "size": 580772,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "474",
+    "galley_id": "598",
+    "label": "PDF",
+    "path": "articles/jfr-474/files/schulz_3_salikutluk_2021_final_A3a.pdf",
+    "size": 554039,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "484",
+    "galley_id": "539",
+    "label": "PDF",
+    "path": "articles/jfr-484/files/schulz_bilecen_2021_final_A3a.pdf",
+    "size": 432166,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "488",
+    "galley_id": "438",
+    "label": "PDF",
+    "path": "articles/jfr-488/files/schulz_4_hank_steinbach_2021_final_A3a.pdf",
+    "size": 297870,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "490",
+    "galley_id": "596",
+    "label": "PDF",
+    "path": "articles/jfr-490/files/schulz_5_tsolak_2021_final_A3a.pdf",
+    "size": 981101,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "490",
+    "galley_id": "595",
+    "label": "Figure A1 (PDF)",
+    "path": "articles/jfr-490/files/schulz_tsolak_etal_2021_figure_a1.pdf",
+    "size": 32638,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "491",
+    "galley_id": "542",
+    "label": "PDF",
+    "path": "articles/jfr-491/files/schulz_7_samper_2021_final_A3a.pdf",
+    "size": 395046,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "491",
+    "galley_id": "597",
+    "label": "Replication code",
+    "path": "articles/jfr-491/files/schulz_FEM_TOPUBLISH.do",
+    "size": 31474,
+    "content_type": "text/plain"
+  },
+  {
+    "article": "492",
+    "galley_id": "550",
+    "label": "PDF",
+    "path": "articles/jfr-492/files/schulz_2_sprengholz_2021_final_A3a.pdf",
+    "size": 498749,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "496",
+    "galley_id": "604",
+    "label": "PDF",
+    "path": "articles/jfr-496/files/edoff_4_luekemann_2021_final_A3a.pdf",
+    "size": 557616,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "497",
+    "galley_id": "599",
+    "label": "PDF",
+    "path": "articles/jfr-497/files/schulz_8_sanchez_2021_final_A3a.pdf",
+    "size": 677434,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "540",
+    "galley_id": "600",
+    "label": "PDF",
+    "path": "articles/jfr-540/files/schulz_1_setinova_topinkiva_2021_final_A3a.pdf",
+    "size": 693181,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "554",
+    "galley_id": "560",
+    "label": "PDF",
+    "path": "articles/jfr-554/files/schulz_6_guveli_2021_final_A3a.pdf",
+    "size": 475808,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "578",
+    "galley_id": "534",
+    "label": "PDF",
+    "path": "articles/jfr-578/files/schulz_dunst_2021_final_A3a.pdf",
+    "size": 359387,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "600",
+    "galley_id": "601",
+    "label": "PDF",
+    "path": "articles/jfr-600/files/schulz_2_shearman_etal_2021_final_A3a.pdf",
+    "size": 388926,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "603",
+    "galley_id": "636",
+    "label": "PDF",
+    "path": "articles/jfr-603/files/edoff_3_law_schober_2022_final_A3a.pdf",
+    "size": 392357,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "603",
+    "galley_id": "635",
+    "label": "Online Appendix",
+    "path": "articles/jfr-603/files/schulz_law_schober_jfr_2021_online_appendix.pdf",
+    "size": 219933,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "621",
+    "galley_id": "602",
+    "label": "PDF",
+    "path": "articles/jfr-621/files/edoff_3_augustijn_2021_final_A3a.pdf",
+    "size": 458542,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "636",
+    "galley_id": "628",
+    "label": "PDF",
+    "path": "articles/jfr-636/files/edoff_7_verweij_et_al_jfr_2021_final_A3a.pdf",
+    "size": 1027983,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "636",
+    "galley_id": "629",
+    "label": "Replication code",
+    "path": "articles/jfr-636/files/schulz_verveij_etal_2021_replication_files.zip",
+    "size": 17001,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "644",
+    "galley_id": "627",
+    "label": "PDF",
+    "path": "articles/jfr-644/files/edoff_1_wanger_zapf_2022_final_A3a.pdf",
+    "size": 452799,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "644",
+    "galley_id": "626",
+    "label": "Online Appendix",
+    "path": "articles/jfr-644/files/schulz_wagner_zapf_jfr_2021_online_appendix.pdf",
+    "size": 266452,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "666",
+    "galley_id": "605",
+    "label": "PDF",
+    "path": "articles/jfr-666/files/edoff_5_malicka_etal_2021_final_A3a.pdf",
+    "size": 552371,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "668",
+    "galley_id": "634",
+    "label": "PDF",
+    "path": "articles/jfr-668/files/edoff_2_schmidt_2022_final_A3a.pdf",
+    "size": 374725,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "668",
+    "galley_id": "633",
+    "label": "Online Appendix",
+    "path": "articles/jfr-668/files/schulz_Schmidt_jfr_2021_online_appendix.pdf",
+    "size": 785120,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "670",
+    "galley_id": "648",
+    "label": "PDF",
+    "path": "articles/jfr-670/files/edoff_5_fang_et_al__jfr_2022_final_A3a.pdf",
+    "size": 343948,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "670",
+    "galley_id": "647",
+    "label": "Online Appendix",
+    "path": "articles/jfr-670/files/schulz_Fang_et_al_jfr_2022_supplement.pdf",
+    "size": 275848,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "688",
+    "galley_id": "690",
+    "label": "PDF",
+    "path": "articles/jfr-688/files/4_Rodr_guez_S_nchez_jfr_2023_final_A3a.pdf",
+    "size": 828643,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "688",
+    "galley_id": "686",
+    "label": "Appendix",
+    "path": "articles/jfr-688/files/schulz_Rodr_guez_S_nchez_jfr_2022_appendix.pdf",
+    "size": 314660,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "689",
+    "galley_id": "644",
+    "label": "PDF",
+    "path": "articles/jfr-689/files/8_Latshaw_Yucel_jfr_2022_final_A3a.pdf",
+    "size": 612320,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "689",
+    "galley_id": "642",
+    "label": "Online Appendix",
+    "path": "articles/jfr-689/files/schulz_Latshaw_Yucel_jfr_2022_online_appendix.pdf",
+    "size": 148069,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "689",
+    "galley_id": "643",
+    "label": "Replication code",
+    "path": "articles/jfr-689/files/schulz_jfr_2022_latshaw_yucel_replication_code.zip",
+    "size": 7155,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "695",
+    "galley_id": "616",
+    "label": "PDF",
+    "path": "articles/jfr-695/files/edoff_19_Vergauwen_etal_2022_final_A3a.pdf",
+    "size": 397328,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "696",
+    "galley_id": "610",
+    "label": "PDF",
+    "path": "articles/jfr-696/files/edoff_17_sanchez_etal_2022_final_A3a.pdf",
+    "size": 406476,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "697",
+    "galley_id": "618",
+    "label": "PDF",
+    "path": "articles/jfr-697/files/edoff_06_hipp_konrad_2022_final_A3a.pdf",
+    "size": 804732,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "700",
+    "galley_id": "603",
+    "label": "PDF",
+    "path": "articles/jfr-700/files/schulz_1_kreyenfeld_2021_final_A3a.pdf",
+    "size": 440362,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "701",
+    "galley_id": "632",
+    "label": "PDF",
+    "path": "articles/jfr-701/files/edoff_05_berghammer_2022_final_A3a.pdf",
+    "size": 554742,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "701",
+    "galley_id": "631",
+    "label": "Replication code",
+    "path": "articles/jfr-701/files/schulz_jfr_701_berghammer_2021_replication_file.do",
+    "size": 21990,
+    "content_type": "text/plain"
+  },
+  {
+    "article": "702",
+    "galley_id": "615",
+    "label": "PDF",
+    "path": "articles/jfr-702/files/edoff_20_elden_2022_final_A3a.pdf",
+    "size": 348420,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "703",
+    "galley_id": "705",
+    "label": "PDF",
+    "path": "articles/jfr-703/files/Turunen_Hagquist_jfr_2023_final_A3.pdf",
+    "size": 446210,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "704",
+    "galley_id": "621",
+    "label": "PDF",
+    "path": "articles/jfr-704/files/edoff_11_li_et_al_2022_final_A3a.pdf",
+    "size": 446065,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "704",
+    "galley_id": "623",
+    "label": "Online Appendix",
+    "path": "articles/jfr-704/files/schulz_Li_etal_jfr_2021_supplement.pdf",
+    "size": 226623,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "705",
+    "galley_id": "612",
+    "label": "PDF",
+    "path": "articles/jfr-705/files/edoff_02_pustulka_buler_2022_final_A3a.pdf",
+    "size": 428346,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "706",
+    "galley_id": "611",
+    "label": "PDF",
+    "path": "articles/jfr-706/files/edoff_03_sponton_2022_final_A3a.pdf",
+    "size": 471369,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "707",
+    "galley_id": "639",
+    "label": "PDF",
+    "path": "articles/jfr-707/files/edoff_12_vicari_et_al_2022_final_A3a.pdf",
+    "size": 503582,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "707",
+    "galley_id": "638",
+    "label": "Replication code",
+    "path": "articles/jfr-707/files/schulz_jfr_707_vicari_etal_replication_files.zip",
+    "size": 28941,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "708",
+    "galley_id": "641",
+    "label": "PDF",
+    "path": "articles/jfr-708/files/edoff_13_Langmeyer_et_al_2022_final_A3a.pdf",
+    "size": 472964,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "709",
+    "galley_id": "667",
+    "label": "PDF",
+    "path": "articles/jfr-709/files/5_Bernhardt_Recksiedler_jfr_2022_A3a.pdf",
+    "size": 674942,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "709",
+    "galley_id": "665",
+    "label": "Appendix",
+    "path": "articles/jfr-709/files/schulz_Bernhardt_Recksiedler_jfr_2022_appendix.pdf",
+    "size": 583456,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "709",
+    "galley_id": "666",
+    "label": "Replication files",
+    "path": "articles/jfr-709/files/schulz_jfr_2022_bernhardt_recksiedler_replication_code.zip",
+    "size": 15356,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "712",
+    "galley_id": "658",
+    "label": "PDF",
+    "path": "articles/jfr-712/files/6_Adams_Golsch_jfr_2022_final_A3a.pdf",
+    "size": 1106281,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "712",
+    "galley_id": "691",
+    "label": "Replication files",
+    "path": "articles/jfr-712/files/schulz_jfr_2022_adams_golsch_replication_code.zip",
+    "size": 4003,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "713",
+    "galley_id": "609",
+    "label": "PDF",
+    "path": "articles/jfr-713/files/edoff_14_zartler_etal_2022_final_A3a.pdf",
+    "size": 471206,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "714",
+    "galley_id": "607",
+    "label": "PDF",
+    "path": "articles/jfr-714/files/edoff_07_knize_etal_2022_final_A3a.pdf",
+    "size": 508178,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "714",
+    "galley_id": "608",
+    "label": "Replication code",
+    "path": "articles/jfr-714/files/schulz_jacob_etal_2021_replication_files.zip",
+    "size": 9287,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "715",
+    "galley_id": "617",
+    "label": "PDF",
+    "path": "articles/jfr-715/files/edoff_15_Witte_Kindler_2022_final_A3a.pdf",
+    "size": 371623,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "717",
+    "galley_id": "613",
+    "label": "PDF",
+    "path": "articles/jfr-717/files/edoff_04_naujoks_etal_2022_final_A3a.pdf",
+    "size": 479205,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "717",
+    "galley_id": "614",
+    "label": "Online Appendix",
+    "path": "articles/jfr-717/files/schulz_naujoks_etal_2021_jfr_appendix.pdf",
+    "size": 388612,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "718",
+    "galley_id": "620",
+    "label": "PDF",
+    "path": "articles/jfr-718/files/edoff_10_Pailhe_et_al_2022_final_A3a.pdf",
+    "size": 579993,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "720",
+    "galley_id": "645",
+    "label": "PDF",
+    "path": "articles/jfr-720/files/edoff_18_Pasteels_2022_final_A3a.pdf",
+    "size": 287494,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "721",
+    "galley_id": "625",
+    "label": "PDF",
+    "path": "articles/jfr-721/files/edoff_08_steiber_et_al_2022_final_A3a.pdf",
+    "size": 640005,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "721",
+    "galley_id": "624",
+    "label": "Online Appendix",
+    "path": "articles/jfr-721/files/schulz_steiber_et_al_jfr_2021_supplement.pdf",
+    "size": 350700,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "722",
+    "galley_id": "664",
+    "label": "PDF",
+    "path": "articles/jfr-722/files/3_Suwada_jfr_2022_final_A3a.pdf",
+    "size": 269131,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "723",
+    "galley_id": "660",
+    "label": "PDF",
+    "path": "articles/jfr-723/files/Eerola_et_al_jfr_2022_final_A3a.pdf",
+    "size": 457230,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "724",
+    "galley_id": "619",
+    "label": "PDF",
+    "path": "articles/jfr-724/files/edoff_16_murru_merla_2022_final_A3a.pdf",
+    "size": 355133,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "725",
+    "galley_id": "630",
+    "label": "PDF",
+    "path": "articles/jfr-725/files/edoff_09_Cameron_et_al_2022_final_A3a.pdf",
+    "size": 395843,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "726",
+    "galley_id": "653",
+    "label": "PDF",
+    "path": "articles/jfr-726/files/7_Reimann_Diewald_jfr_2022_final_A3a.pdf",
+    "size": 811563,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "726",
+    "galley_id": "651",
+    "label": "Online Appendix",
+    "path": "articles/jfr-726/files/schulz_Reimann_Diewald_jfr_2022_appendix.pdf",
+    "size": 531206,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "726",
+    "galley_id": "652",
+    "label": "Replication code",
+    "path": "articles/jfr-726/files/schulz_jfr_2022_reimann_diewald_replication_code.zip",
+    "size": 5968,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "727",
+    "galley_id": "637",
+    "label": "PDF",
+    "path": "articles/jfr-727/files/edoff_21_hoeppner_et_al_2022_final_A3a.pdf",
+    "size": 289040,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "729",
+    "galley_id": "650",
+    "label": "PDF",
+    "path": "articles/jfr-729/files/edoff_6_canto_et_al_2022_final_A3a.pdf",
+    "size": 945671,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "729",
+    "galley_id": "649",
+    "label": "Replication code",
+    "path": "articles/jfr-729/files/schulz_jfr-2022_canto_etal_replication_code.zip",
+    "size": 3833,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "730",
+    "galley_id": "663",
+    "label": "PDF",
+    "path": "articles/jfr-730/files/3_Abendroth_jfr_2022_final_A3a.pdf",
+    "size": 536315,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "730",
+    "galley_id": "661",
+    "label": "Appendix",
+    "path": "articles/jfr-730/files/schulz_Abendroth_jfr_2022_appendix.pdf",
+    "size": 565586,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "730",
+    "galley_id": "662",
+    "label": "Replication files",
+    "path": "articles/jfr-730/files/schulz_jfr_2022_abendroth_replication_code.zip",
+    "size": 5142,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "732",
+    "galley_id": "712",
+    "label": "PDF",
+    "path": "articles/jfr-732/files/Schmid_Wagner_jfr_2023_final_A3.pdf",
+    "size": 692272,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "732",
+    "galley_id": "709",
+    "label": "Appendix",
+    "path": "articles/jfr-732/files/Schmid_Wagner_jfr_2023_appendix.pdf",
+    "size": 267737,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "743",
+    "galley_id": "640",
+    "label": "PDF",
+    "path": "articles/jfr-743/files/edoff_4_luthra_haux__2022_final_A3a.pdf",
+    "size": 343208,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "745",
+    "galley_id": "654",
+    "label": "PDF",
+    "path": "articles/jfr-745/files/7_Romero-Balsas_et_al_jfr_2022_final_A3a.pdf",
+    "size": 295388,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "751",
+    "galley_id": "668",
+    "label": "PDF",
+    "path": "articles/jfr-751/files/5_Halrynjo_et_al_jfr_2022_final_A3a.pdf",
+    "size": 316827,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "753",
+    "galley_id": "659",
+    "label": "PDF",
+    "path": "articles/jfr-753/files/4_Bungum_Kvande_jfr_2022_final_A3a.pdf",
+    "size": 261611,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "765",
+    "galley_id": "655",
+    "label": "PDF",
+    "path": "articles/jfr-765/files/2_Moreno_Perez_jfr_2022_final_A3a.pdf",
+    "size": 394411,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "767",
+    "galley_id": "684",
+    "label": "PDF",
+    "path": "articles/jfr-767/files/edoff_10_Kuhlemann_Krapf_jfr_2022_final_A3a.pdf",
+    "size": 454223,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "767",
+    "galley_id": "681",
+    "label": "Appendix",
+    "path": "articles/jfr-767/files/schulz_Kuhlemann_Krapf_jfr_2022_appendix.pdf",
+    "size": 775710,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "767",
+    "galley_id": "682",
+    "label": "Replication files",
+    "path": "articles/jfr-767/files/schulz_jfr-767_2022_kuhlemann_krapf_replication_code.zip",
+    "size": 24858,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "774",
+    "galley_id": "680",
+    "label": "PDF",
+    "path": "articles/jfr-774/files/edoff_7_Uccheddu_vanGaalen_jfr_2022_final_A3a.pdf",
+    "size": 525802,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "774",
+    "galley_id": "679",
+    "label": "Appendix",
+    "path": "articles/jfr-774/files/schulz_Uccheddu_vanGaalen_jfr_2022_appendix.pdf",
+    "size": 675597,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "774",
+    "galley_id": "678",
+    "label": "Replication files",
+    "path": "articles/jfr-774/files/schulz_jfr-774_uccheddu_vangaalen_replication_code.zip",
+    "size": 889772,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "776",
+    "galley_id": "676",
+    "label": "PDF",
+    "path": "articles/jfr-776/files/edoff_8_Li_et_al_jfr_2022_final_A3a.pdf",
+    "size": 406358,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "776",
+    "galley_id": "674",
+    "label": "Appendix",
+    "path": "articles/jfr-776/files/schulz_Li_et_al_jfr_2022_appendix.pdf",
+    "size": 406888,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "776",
+    "galley_id": "675",
+    "label": "Replication files",
+    "path": "articles/jfr-776/files/schulz_jfr-776_li_etal_replication_code.zip",
+    "size": 56547,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "780",
+    "galley_id": "670",
+    "label": "PDF",
+    "path": "articles/jfr-780/files/4_schulz_reimann_jfr_2022_final_A3a.pdf",
+    "size": 688815,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "780",
+    "galley_id": "669",
+    "label": "Replication files",
+    "path": "articles/jfr-780/files/edoff_jfr_2022_schulz_reimann_replication_code.zip",
+    "size": 16206,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "783",
+    "galley_id": "673",
+    "label": "PDF",
+    "path": "articles/jfr-783/files/edoff_9_Kosyakova_Kulic_2022_final_A3a.pdf",
+    "size": 460822,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "783",
+    "galley_id": "671",
+    "label": "Appendix",
+    "path": "articles/jfr-783/files/schulz_Kulic_Kosyakova_jfr_2022_appendix.pdf",
+    "size": 620606,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "783",
+    "galley_id": "672",
+    "label": "Replication files",
+    "path": "articles/jfr-783/files/schulz_jfr-783_kulic_kosyakova_replication_code.zip",
+    "size": 69863,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "792",
+    "galley_id": "700",
+    "label": "PDF",
+    "path": "articles/jfr-792/files/jfr-972_Li_Zerle_A3.pdf",
+    "size": 453162,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "792",
+    "galley_id": "697",
+    "label": "Replication files",
+    "path": "articles/jfr-792/files/jfr_2023_Li_Zerle_replication_code.sps",
+    "size": 4165,
+    "content_type": "text/plain"
+  },
+  {
+    "article": "795",
+    "galley_id": "687",
+    "label": "PDF",
+    "path": "articles/jfr-795/files/2_Mart_n-Garc_a_et_al_jfr_2023_final_A3a.pdf",
+    "size": 544138,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "795",
+    "galley_id": "685",
+    "label": "Appendix",
+    "path": "articles/jfr-795/files/schulz_Martin_et_al_jfr_2022_appendix.pdf",
+    "size": 309055,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "796",
+    "galley_id": "696",
+    "label": "PDF",
+    "path": "articles/jfr-796/files/5_Grundelova_jfr_2023_final_A3a.pdf",
+    "size": 359500,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "808",
+    "galley_id": "646",
+    "label": "PDF",
+    "path": "articles/jfr-808/files/edoff_01_zartler_et_al_intro_2022_final_A3a.pdf",
+    "size": 246134,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "809",
+    "galley_id": "701",
+    "label": "PDF",
+    "path": "articles/jfr-809/files/Manzoni_Vidal_jfr_2023_final_A3.pdf",
+    "size": 458163,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "809",
+    "galley_id": "699",
+    "label": "Appendix",
+    "path": "articles/jfr-809/files/Manzoni_Vidal_jfr_2023_appendix.pdf",
+    "size": 1344125,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "809",
+    "galley_id": "698",
+    "label": "Replication files",
+    "path": "articles/jfr-809/files/jfr-809_replication.zip",
+    "size": 21621,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "819",
+    "galley_id": "689",
+    "label": "PDF",
+    "path": "articles/jfr-819/files/3_Meil_et_al_jfr_2023_final_A3a.pdf",
+    "size": 387389,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "819",
+    "galley_id": "688",
+    "label": "Replication files",
+    "path": "articles/jfr-819/files/schulz_jfr_2022_meil_etal_replication_code.rar",
+    "size": 49935,
+    "content_type": "application/x-rar"
+  },
+  {
+    "article": "820",
+    "galley_id": "683",
+    "label": "PDF",
+    "path": "articles/jfr-820/files/1_Koslowski_jfr_2023_final_A3a.pdf",
+    "size": 399850,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "821",
+    "galley_id": "706",
+    "label": "PDF",
+    "path": "articles/jfr-821/files/Panova_et_al_jfr_2023_final_A3.pdf",
+    "size": 498515,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "821",
+    "galley_id": "702",
+    "label": "Appendix",
+    "path": "articles/jfr-821/files/Panova_et_al_jfr_2023_appendix.pdf",
+    "size": 498792,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "823",
+    "galley_id": "724",
+    "label": "PDF",
+    "path": "articles/jfr-823/files/jfr-823_westerling_A3_final.pdf",
+    "size": 289253,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "837",
+    "galley_id": "713",
+    "label": "PDF",
+    "path": "articles/jfr-837/files/Deimantas_jfr_2023_final_A3.pdf",
+    "size": 474848,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "837",
+    "galley_id": "711",
+    "label": "Appendix",
+    "path": "articles/jfr-837/files/Deimantas_jfr_2023_appendix.pdf",
+    "size": 222584,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "837",
+    "galley_id": "710",
+    "label": "Replication files",
+    "path": "articles/jfr-837/files/jfr-837_replication_code.zip",
+    "size": 2019,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "842",
+    "galley_id": "677",
+    "label": "PDF",
+    "path": "articles/jfr-842/files/1_Moreno_et_al_jfr_2022_final_A3a.pdf",
+    "size": 441023,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "852",
+    "galley_id": "727",
+    "label": "PDF",
+    "path": "articles/jfr-852/files/jfr-852_lott_A3.pdf",
+    "size": 689653,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "852",
+    "galley_id": "726",
+    "label": "Appendix",
+    "path": "articles/jfr-852/files/jfr-852_appendix_A3.pdf",
+    "size": 638290,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "852",
+    "galley_id": "725",
+    "label": "Replication files",
+    "path": "articles/jfr-852/files/jfr-852_replication_code.zip",
+    "size": 23512,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "854",
+    "galley_id": "708",
+    "label": "PDF",
+    "path": "articles/jfr-854/files/Hess_et_al_jfr_2023_A3.pdf",
+    "size": 477002,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "854",
+    "galley_id": "704",
+    "label": "Replication files",
+    "path": "articles/jfr-854/files/jfr-854_hess_etal_replication_code.txt",
+    "size": 5175,
+    "content_type": "text/plain"
+  },
+  {
+    "article": "858",
+    "galley_id": "718",
+    "label": "PDF",
+    "path": "articles/jfr-858/files/Liversage_jfr_2023_final_A3.pdf",
+    "size": 470648,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "859",
+    "galley_id": "694",
+    "label": "PDF",
+    "path": "articles/jfr-859/files/2_Reimann_et_al_jfr_2022_final_A3a.pdf",
+    "size": 547945,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "859",
+    "galley_id": "693",
+    "label": "Appendix",
+    "path": "articles/jfr-859/files/edoff_Reimann_etal_jfr_2022_appendix.pdf",
+    "size": 242169,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "859",
+    "galley_id": "692",
+    "label": "List of references (ris)",
+    "path": "articles/jfr-859/files/edoff_literature.ris",
+    "size": 79344,
+    "content_type": "text/plain"
+  },
+  {
+    "article": "861",
+    "galley_id": "707",
+    "label": "PDF",
+    "path": "articles/jfr-861/files/Brandt_et_al_jfr_2023_final_A3.pdf",
+    "size": 817604,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "861",
+    "galley_id": "703",
+    "label": "Appendix",
+    "path": "articles/jfr-861/files/Brandt_et_al_2023_jfr_appendix.pdf",
+    "size": 242214,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "862",
+    "galley_id": "736",
+    "label": "PDF",
+    "path": "articles/jfr-862/files/jfr-862_morbech_etal_A3.pdf",
+    "size": 638038,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "862",
+    "galley_id": "735",
+    "label": "Replication files",
+    "path": "articles/jfr-862/files/jfr-862_morbech_etal_replication_files.zip",
+    "size": 2013,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "865",
+    "galley_id": "716",
+    "label": "PDF",
+    "path": "articles/jfr-865/files/Frericks_jfr_2023_final_PDFA.pdf",
+    "size": 384287,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "881",
+    "galley_id": "787",
+    "label": "PDF",
+    "path": "articles/jfr-881/files/jfr-881_Poortman_A3.pdf",
+    "size": 453413,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "881",
+    "galley_id": "785",
+    "label": "Appendix",
+    "path": "articles/jfr-881/files/jfr-881_Poortman_Appendix_A3.pdf",
+    "size": 173346,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "881",
+    "galley_id": "786",
+    "label": "Replication files",
+    "path": "articles/jfr-881/files/jfr-881_Poortman_Replication_files.zip",
+    "size": 30390,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "884",
+    "galley_id": "717",
+    "label": "PDF",
+    "path": "articles/jfr-884/files/Schumann_et_al_jfr_2023_final_A3.pdf",
+    "size": 475735,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "884",
+    "galley_id": "714",
+    "label": "Appendix",
+    "path": "articles/jfr-884/files/Schumann_et_al_jfr_2023_appendix.pdf",
+    "size": 529437,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "884",
+    "galley_id": "715",
+    "label": "Replication files",
+    "path": "articles/jfr-884/files/jfr-884_replication_code.zip",
+    "size": 19543,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "886",
+    "galley_id": "695",
+    "label": "PDF",
+    "path": "articles/jfr-886/files/1_Schulz_Reimann_jfr_intro_2022_final_A3a.pdf",
+    "size": 291559,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "890",
+    "galley_id": "719",
+    "label": "PDF",
+    "path": "articles/jfr-890/files/Eggers_Grages_jfr_2023_final_A3.pdf",
+    "size": 1070066,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "892",
+    "galley_id": "722",
+    "label": "PDF",
+    "path": "articles/jfr-892/files/jfr-892_jolanki_etal_A3.pdf",
+    "size": 313387,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "896",
+    "galley_id": "742",
+    "label": "PDF",
+    "path": "articles/jfr-896/files/jfr-896_Arnalds_Duvander_A3.pdf",
+    "size": 424122,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "896",
+    "galley_id": "743",
+    "label": "Replication files",
+    "path": "articles/jfr-896/files/jfr-896_arnalds_duvander_replication_files.zip",
+    "size": 6721,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "904",
+    "galley_id": "745",
+    "label": "PDF",
+    "path": "articles/jfr-904/files/jfr-904_Mauritz_Bischoff_A3.pdf",
+    "size": 996329,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "904",
+    "galley_id": "741",
+    "label": "Appendix",
+    "path": "articles/jfr-904/files/jfr-904_Mauritz_Bischoff_appendix.pdf",
+    "size": 612678,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "904",
+    "galley_id": "744",
+    "label": "Replication files",
+    "path": "articles/jfr-904/files/jfr-904_Mauritz_Bischoff_replication_files_2023.zip",
+    "size": 37793,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "907",
+    "galley_id": "731",
+    "label": "PDF",
+    "path": "articles/jfr-907/files/jfr-907_friedrich_A3.pdf",
+    "size": 479885,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "907",
+    "galley_id": "729",
+    "label": "Appendix",
+    "path": "articles/jfr-907/files/jfr-907_friedrich_appendix_A3.pdf",
+    "size": 245581,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "907",
+    "galley_id": "730",
+    "label": "Replication files",
+    "path": "articles/jfr-907/files/jfr-907_replication_files.zip",
+    "size": 11903,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "910",
+    "galley_id": "723",
+    "label": "PDF",
+    "path": "articles/jfr-910/files/jfr-910_struffolino_vanwinkle_A3.pdf",
+    "size": 522667,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "910",
+    "galley_id": "721",
+    "label": "Appendix",
+    "path": "articles/jfr-910/files/jfr-910_appendix.pdf",
+    "size": 216692,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "910",
+    "galley_id": "720",
+    "label": "Replication files",
+    "path": "articles/jfr-910/files/jfr-910_replication_package.zip",
+    "size": 12597,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "911",
+    "galley_id": "739",
+    "label": "PDF",
+    "path": "articles/jfr-911/files/jfr-911_kiesswetter_etal_A3.pdf",
+    "size": 602216,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "911",
+    "galley_id": "738",
+    "label": "Appendix",
+    "path": "articles/jfr-911/files/jfr-911_kiesswetter_etal_appendix.pdf",
+    "size": 1079319,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "911",
+    "galley_id": "740",
+    "label": "Replication files",
+    "path": "articles/jfr-911/files/jfr-911_kieswetter_etal_replication_files.zip",
+    "size": 40197,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "919",
+    "galley_id": "734",
+    "label": "PDF",
+    "path": "articles/jfr-919/files/jfr-919_Fucik_A3.pdf",
+    "size": 439322,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "919",
+    "galley_id": "733",
+    "label": "Replication files",
+    "path": "articles/jfr-919/files/jfr-919_replication_files.zip",
+    "size": 28297,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "926",
+    "galley_id": "747",
+    "label": "PDF",
+    "path": "articles/jfr-926/files/jfr_926_Chaloupkova_Pospisilova_A3.pdf",
+    "size": 561116,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "926",
+    "galley_id": "746",
+    "label": "Replication files",
+    "path": "articles/jfr-926/files/jfr-926_Chaloupkova_Pospisilova_replication_files.zip",
+    "size": 46222,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "934",
+    "galley_id": "753",
+    "label": "PDF",
+    "path": "articles/jfr-934/files/jfr-934_Lambert_etal_A3.pdf",
+    "size": 500685,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "934",
+    "galley_id": "752",
+    "label": "Appendix",
+    "path": "articles/jfr-934/files/jfr-934_Lambert_etal_Appendix_A3.pdf",
+    "size": 236984,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "934",
+    "galley_id": "751",
+    "label": "Replication files",
+    "path": "articles/jfr-934/files/jfr-934_Lambert_etal_replication_files.zip",
+    "size": 9501,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "938",
+    "galley_id": "763",
+    "label": "PDF",
+    "path": "articles/jfr-938/files/jfr-938_Eggers_etal_A3.pdf",
+    "size": 411422,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "942",
+    "galley_id": "758",
+    "label": "PDF",
+    "path": "articles/jfr-942/files/jfr-942_schmidt_A3.pdf",
+    "size": 447499,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "946",
+    "galley_id": "750",
+    "label": "PDF",
+    "path": "articles/jfr-946/files/jfr-946_Aabendroth_Luekemann_A3.pdf",
+    "size": 565904,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "946",
+    "galley_id": "748",
+    "label": "Appendix",
+    "path": "articles/jfr-946/files/jfr-946_Abendroth_Luekemann_appendix_A3.pdf",
+    "size": 277993,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "946",
+    "galley_id": "749",
+    "label": "Replication files",
+    "path": "articles/jfr-946/files/jfr-946_Abendroth_Luekemann_replication_files.zip",
+    "size": 3413,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "949",
+    "galley_id": "817",
+    "label": "PDF",
+    "path": "articles/jfr-949/files/jfr-949_Cohen_etal_A3.pdf",
+    "size": 452351,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "949",
+    "galley_id": "816",
+    "label": "Replication files",
+    "path": "articles/jfr-949/files/jfr-949_Cohen_etal_Replication_files.zip",
+    "size": 4536,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "950",
+    "galley_id": "728",
+    "label": "PDF",
+    "path": "articles/jfr-950/files/jfr-950_adler_etal_2023_final_A3.pdf",
+    "size": 196666,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "953",
+    "galley_id": "780",
+    "label": "PDF",
+    "path": "articles/jfr-953/files/jfr-953_Mogi_etal_A3.pdf",
+    "size": 446254,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "953",
+    "galley_id": "777",
+    "label": "Appendix",
+    "path": "articles/jfr-953/files/jfr-953_Mogi_etal_appendix.pdf",
+    "size": 340867,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "953",
+    "galley_id": "781",
+    "label": "Replication files",
+    "path": "articles/jfr-953/files/jfr-953_Mogi_etal_replication_files.zip",
+    "size": 11055,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "960",
+    "galley_id": "766",
+    "label": "PDF",
+    "path": "articles/jfr-960/files/jfr-960_stueckradt_etal_A3.pdf",
+    "size": 458088,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "960",
+    "galley_id": "765",
+    "label": "Appendix",
+    "path": "articles/jfr-960/files/jfr-960_stueckradt_etal_appendix.pdf",
+    "size": 310635,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "960",
+    "galley_id": "767",
+    "label": "Replication files",
+    "path": "articles/jfr-960/files/jfr-960_replication_code.zip",
+    "size": 15295,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "962",
+    "galley_id": "754",
+    "label": "PDF",
+    "path": "articles/jfr-962/files/jfr-962_hautsalo_etal_A3.pdf",
+    "size": 438504,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "968",
+    "galley_id": "772",
+    "label": "PDF",
+    "path": "articles/jfr-968/files/jfr-968_Moilanen_etal_A3.pdf",
+    "size": 510714,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "968",
+    "galley_id": "770",
+    "label": "Appendix",
+    "path": "articles/jfr-968/files/jfr-968_Moilanen_etal_appendix_A3.pdf",
+    "size": 280716,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "968",
+    "galley_id": "771",
+    "label": "Replication files",
+    "path": "articles/jfr-968/files/jfr-968_Moilanen_etal_replication_code.zip",
+    "size": 65228,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "972",
+    "galley_id": "784",
+    "label": "PDF",
+    "path": "articles/jfr-972/files/jfr-972_Haemaelaeinen_etal_A3.pdf",
+    "size": 359055,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "972",
+    "galley_id": "782",
+    "label": "Appendix",
+    "path": "articles/jfr-972/files/jfr-972_Haemaelaeinen_etal_appendix_A3.pdf",
+    "size": 213460,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "972",
+    "galley_id": "783",
+    "label": "Replication files",
+    "path": "articles/jfr-972/files/jfr-972_Haemaelaeinen_etal_replication_files.zip",
+    "size": 4149,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "982",
+    "galley_id": "760",
+    "label": "PDF",
+    "path": "articles/jfr-982/files/jfr-982_Tosi_Guetto_A3.pdf",
+    "size": 534937,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "982",
+    "galley_id": "761",
+    "label": "Appendix",
+    "path": "articles/jfr-982/files/jfr-982_Tosi_Guetto_Appendix_A3.pdf",
+    "size": 228864,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "982",
+    "galley_id": "762",
+    "label": "Replication Files",
+    "path": "articles/jfr-982/files/jfr-982_tosi_guetto_replication_code.zip",
+    "size": 6237,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "987",
+    "galley_id": "804",
+    "label": "PDF",
+    "path": "articles/jfr-987/files/jfr-987_Ezdi_etal_A3.pdf",
+    "size": 504420,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "987",
+    "galley_id": "798",
+    "label": "Appendix",
+    "path": "articles/jfr-987/files/jfr-987_Ezdi_etal_Appendix_A3.pdf",
+    "size": 435873,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "987",
+    "galley_id": "799",
+    "label": "Replication files",
+    "path": "articles/jfr-987/files/jfr-987_Ezdi_etal_replication_files.zip",
+    "size": 38857,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "988",
+    "galley_id": "807",
+    "label": "PDF",
+    "path": "articles/jfr-988/files/jfr-988_eichhorn_moenkediek_A3.pdf",
+    "size": 446791,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "988",
+    "galley_id": "800",
+    "label": "Appendix",
+    "path": "articles/jfr-988/files/jfr-988_eichhorn_moenkediek_Appendix_A3.pdf",
+    "size": 260054,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "988",
+    "galley_id": "805",
+    "label": "Replication files",
+    "path": "articles/jfr-988/files/jfr-988_Eichhorn_Moenkediek_Replication_files.zip",
+    "size": 8000,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "992",
+    "galley_id": "768",
+    "label": "PDF",
+    "path": "articles/jfr-992/files/jfr-992_recksiedler_etal_A3.pdf",
+    "size": 420509,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "992",
+    "galley_id": "769",
+    "label": "Replication files",
+    "path": "articles/jfr-992/files/jfr-992_Recksiedler_etal_replication_code.zip",
+    "size": 3522,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "993",
+    "galley_id": "832",
+    "label": "PDF",
+    "path": "articles/jfr-993/files/jfr-993_Brini_etal_A3.pdf",
+    "size": 470485,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "993",
+    "galley_id": "831",
+    "label": "Appendix",
+    "path": "articles/jfr-993/files/jfr-993_Brini_etal_Appendix_A3.pdf",
+    "size": 489061,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "993",
+    "galley_id": "833",
+    "label": "Replication files",
+    "path": "articles/jfr-993/files/jfr-993_Brini_etal_replication_files.zip",
+    "size": 19268,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "996",
+    "galley_id": "803",
+    "label": "PDF",
+    "path": "articles/jfr-996/files/jfr-996_Fischer_etal_jfr_A3.pdf",
+    "size": 713360,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "996",
+    "galley_id": "797",
+    "label": "Appendix",
+    "path": "articles/jfr-996/files/jfr-996_Fischer_etal_Appendix_A3.pdf",
+    "size": 528048,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "996",
+    "galley_id": "802",
+    "label": "Replication files",
+    "path": "articles/jfr-996/files/jfr-996_Fischer_etal_replication_files.zip",
+    "size": 15633,
+    "content_type": "application/zip"
+  },
+  {
+    "article": "997",
+    "galley_id": "818",
+    "label": "PDF",
+    "path": "articles/jfr-997/files/jfr-997_Stein_A3.pdf",
+    "size": 748306,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "997",
+    "galley_id": "809",
+    "label": "Appendix",
+    "path": "articles/jfr-997/files/jfr-997_Stein_Appendix_A3.pdf",
+    "size": 1143260,
+    "content_type": "application/pdf"
+  },
+  {
+    "article": "997",
+    "galley_id": "814",
+    "label": "Replication files",
+    "path": "articles/jfr-997/files/jfr-997_Stein_Replication_files.zip",
+    "size": 7478,
+    "content_type": "application/zip"
+  }
+]

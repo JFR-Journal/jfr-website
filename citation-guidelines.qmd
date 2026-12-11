@@ -1,0 +1,52 @@
+---
+pagetitle: "Citation and reference guidelines"
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span>Citation and reference guidelines</nav>
+<h1 class="jfr-page-title">Citation and reference guidelines</h1>
+<p>Authors need to provide citations and references according to the following guidelines. Please contact the Editorial Office in case of questions: <a href="mailto:jfr@ifb.uni-bamberg.de">jfr@ifb.uni-bamberg.de</a>.</p>
+<h2>1. In-text citations</h2>
+<p>Please list in-text citations in alphabetical, not temporal, order, for example: (Engelhardt, 2016; Fasang, 2012; Pfau-Effinger, 2017; Pollmann-Schult, 2018; Zartler, 2020).</p>
+<p>Please use '&amp;' in case of two authors, for example: (Leopold &amp; Skopek, 2015).</p>
+<p>Please use 'et al.' in case of three or more authors, for example: (Engelhardt et al., 2020).</p>
+<h2>2. List of references</h2>
+<p>Please use the citation <a href="https://apastyle.apa.org/">style of the American Psychological Association (APA)</a>, 7th edition. This style is included in all standard citation managing software (such as Endnote, Mendeley, Zotero, and others).</p>
+<p>All English titles of books and articles start with a capital letter, all following words are to be written in lower case, except for proper names, all words for which upper case is mandatory, names of institutions and studies/programs.</p>
+<p>If possible, diacritical signs in proper names (mostly family names) should be employed, e.g. Krämer, Kağıcıbaşı, Forêt, Ásvány, Gałęwewski.</p>
+<h3>2.1 Examples</h3>
+<p>2.1.1 Books</p>
+<p>Pfau-Effinger, B. (2004). <em>Development of culture, welfare states and women's employment in Europe.</em> Ashgate.</p>
+<p>Schneider, N.F., &amp; Kreyenfeld, M. (Eds.) (2021). <em>Research handbook on the sociology of the family.</em> ElgarOnline. <a href="https://doi.org/10.4337/9781788975544">https://doi.org/10.4337/9781788975544</a></p>
+<p>2.1.2 Book chapters</p>
+<p>Legewie, N.L., &amp; Fasang, A.E. (2021). Digital family research. In N.F. Schneider &amp; M. Kreyenfeld (Eds.), <em>Research handbook on the sociology of the family</em> (pp. 89-106). ElgarOnline. <a href="https://doi.org/10.4337/9781788975544.00014">https://doi.org/10.4337/9781788975544.00014</a></p>
+<p>2.1.3 Journal articles</p>
+<p>Engelhardt, H. (2012). Late careers in Europe: Effects of individual and institutional factors. <em>European Sociological Review, 28</em>(4), 550-563. <a href="https://doi.org/10.1093/esr/jcr024">https://doi.org/10.1093/esr/jcr024</a></p>
+<p>Leopold, T., Raab, M., &amp; Engelhardt, H. (2014). The transition to parent care: Costs, commitments, and caregiver choice among children. <em>Journal of Marriage and Family, 76</em>(2), 300-318. <a href="https://doi.org/10.1111/jomf.12099">https://doi.org/10.1111/jomf.12099</a></p>
+<p>2.1.4 Other work (Preprints, working or conference papers, theses, etc.)</p>
+<p>Betthäuser, B., Trinh, N.A., &amp; Fasang, A.E. (2021). The temporal dimension of parental employment: Fixed-term contracts, non-standard work schedules and children’s education in Germany. SocArXiv Preprint, <a href="https://doi.org/10.31235/osf.io/zu2ka">https://doi.org/10.31235/osf.io/zu2ka</a></p>
+<p>2.1.5 Online resources</p>
+<p>European Institute for Gender Equality (2017). Gender Equality Index 2017. Measuring gender equality in the European Union 2005–2015. <a href="http://eige.europa.eu/sites/default/files/documents/20177277_mh0517208enn_pdf.pdf">http://eige.europa.eu/sites/default/files/documents/20177277_mh0517208enn_pdf.pdf</a> [retrieved July 5, 2019]</p>
+<h3>2.2 Further notes</h3>
+<p>The list of references at the end of the article should be double spaced, with hanging indents, in APA style, and alphabetized. Include only references that are cited in the text.</p>
+<p>Please supply a Digital Object Identifier (DOI) for all pertinent entries in the following format: <a href="https://doi.org/">https://doi.org/</a>...</p>
+<p>Please note that page numbers are required for all articles and book chapters.</p>
+<p>Entries with eight or more authors should include the names of the first six authors, an ellipsis (i.e., "..."), and the name of the final author.</p>
+<p>If a source is available most readily online, provide the URL.</p>
+<p>Give publishers as brief as possible; remove <em>The</em>, <em>Publishers</em>, <em>Co.</em>, and <em>Inc.</em>, but retain terms such as <em>Books</em> and <em>Press</em> (e.g., Basic Books, Blackwell, Erlbaum, Macmillan, Sage, Wiley).</p>
+<p>The title of the journal prior to 2020 was <em>Zeitschrift für Familienforschung | Journal of Family Research</em>, and prior to 2003 <em>Zeitschrift für Familienforschung</em>; from 2020 onward it has been <em>Journal of Family Research</em>.</p>
+<hr>
+<p><strong>Transparency note:</strong> These citation and reference guidelines are pretty much identical to those of our esteemed fellow journal, the "Journal of Marriage and Family" (verision of July 2020; <a href="https://www.ncfr.org/jmf/submit-jmf/jmf-style-guide">https://www.ncfr.org/jmf/submit-jmf/jmf-style-guide</a>).</p>
+```
+

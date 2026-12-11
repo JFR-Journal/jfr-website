@@ -1,0 +1,53 @@
+---
+pagetitle: "The mental load in separated families"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/743">
+      <meta name="citation_title" content="The mental load in separated families">
+      <meta name="citation_author" content="Renee Luthra">
+      <meta name="citation_author" content="Tina Haux">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="34">
+      <meta name="citation_issue" content="2">
+      <meta name="citation_firstpage" content="669">
+      <meta name="citation_lastpage" content="696">
+      <meta name="citation_publication_date" content="2022/09/14">
+      <meta name="citation_doi" content="10.20377/jfr-743">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-743/files/edoff_4_luthra_haux__2022_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-34-no-2-2022.html">Vol. 34 No. 2 (2022)</a><span class="sep">/</span>Articles</nav>
+<h1>The mental load in separated families</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Renee Luthra</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-8502-2895">https://orcid.org/0000-0002-8502-2895</a></div></div><div class="jfr-author"><div class="name">Tina Haux</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-7140-019X">https://orcid.org/0000-0001-7140-019X</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-743">https://doi.org/10.20377/jfr-743</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> shared care, cognitive labour, separation, childcare, contact</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>This paper asks how evolving contact and gendered working lives, gendered identities, and conflict and parental relationships influence cognitive labour in separated families.</p><p><strong>Background: </strong>The fact that the often-invisible work of planning, researching, and executing decisions concerning children and household maintenance is borne by women/mothers, receives growing research attention, yet, the bulk of this research focuses on the gendered division of the mental load in intact families. Given the high prevalence of separated families with high levels of father contact, more work is needed to understand how cognitive labour is divided by parents residing in separate households.</p><p><strong>Method: </strong>This paper draws on 31 semi-structured interviews of separated parents, including 7 former couples. Interviews were sampled from a nationally representative longitudinal survey, <em>Understanding Society</em>, professionally transcribed and thematically analysed with Nvivo.</p><p><strong>Results: </strong>Analysing the interviews reveals both continuity and change in the division of the mental load following separation. For some families, gendered identities and working lives continue to justify an unequal division of the mental load, even when children spend large amounts of time solely with fathers. In others, conflict can reduce communication between parents, either increasing fathers cognitive labour through parallel parenting or decreasing it when fathers are excluded from decision-making altogether. Finally, separation can present a turning point where working lives and identities are re-evaluated, and the mental load can be negotiated anew.</p><p><strong>Conclusion: </strong>We provide new evidence that the mental load remains gendered even among those practicing a relatively "modern" family form of shared care post-separation, while highlighting possibilities for variation and change.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/edoff_4_luthra_haux__2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2022-09-14</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Luthra, R., &amp; Haux, T. (2022). The mental load in separated families. <i>Journal of Family Research</i>, <i>34</i>(2), 669–696. https://doi.org/10.20377/jfr-743</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-34-no-2-2022.html">Vol. 34 No. 2 (2022)</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

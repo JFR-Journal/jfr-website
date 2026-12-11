@@ -1,0 +1,57 @@
+---
+pagetitle: "Unemployment and separation: Evidence from five European countries"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/368">
+      <meta name="citation_title" content="Unemployment and separation: Evidence from five European countries">
+      <meta name="citation_author" content="Anne Solaz">
+      <meta name="citation_author" content="Marika Jalovaara">
+      <meta name="citation_author" content="Michaela Kreyenfeld">
+      <meta name="citation_author" content="Silvia Meggiolaro">
+      <meta name="citation_author" content="Dimitri Mortelmans">
+      <meta name="citation_author" content="Inge Pasteels">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="32">
+      <meta name="citation_issue" content="1">
+      <meta name="citation_firstpage" content="145">
+      <meta name="citation_lastpage" content="176">
+      <meta name="citation_publication_date" content="2020/04/01">
+      <meta name="citation_doi" content="10.20377/jfr-368">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-368/files/schulz_solaz_2020_final_A3a.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-32-no-1-2020.html">Vol. 32 No. 1 (2020)</a><span class="sep">/</span>Articles</nav>
+<h1>Unemployment and separation: Evidence from five European countries</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Anne Solaz</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-6421-9093">https://orcid.org/0000-0001-6421-9093</a></div></div><div class="jfr-author"><div class="name">Marika Jalovaara</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0003-1501-7078">https://orcid.org/0000-0003-1501-7078</a></div></div><div class="jfr-author"><div class="name">Michaela Kreyenfeld</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-9420-3818">https://orcid.org/0000-0001-9420-3818</a></div></div><div class="jfr-author"><div class="name">Silvia Meggiolaro</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-2515-9208">https://orcid.org/0000-0002-2515-9208</a></div></div><div class="jfr-author"><div class="name">Dimitri Mortelmans</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0003-3285-8223">https://orcid.org/0000-0003-3285-8223</a></div></div><div class="jfr-author"><div class="name">Inge Pasteels</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-6298-432X">https://orcid.org/0000-0002-6298-432X</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-368">https://doi.org/10.20377/jfr-368</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> Unemployment, divorce, separation, contextual effect, gender, couple, crisis</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p>Since the 1970s, several European countries have experienced high union dissolution risk as well as high unemployment rates. The extent to which adverse economic conditions are associated with union instability is still unknown. This study explores the relationship between both individual and aggregate unemployment and union dissolution risk in five European countries before the recent economic crisis. Using rich longitudinal data from Belgium, Finland, France, Germany, and Italy, the empirical analysis, based on discrete-time event history models, shows that male unemployment consistently increases the risk of union dissolution. While a strong association is observed between male unemployment and separation at the micro level, no association is found between male unemployment and union dissolution at the macro level. The results for female unemployment are mixed, and the size of the impact of female unemployment is smaller in magnitude than that of male unemployment. In Germany and Italy, where until very recently work is less compatible with family life than in other countries, female unemployment is not significantly associated with union dissolution.</p></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/schulz_solaz_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2020-04-01</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Solaz, A., Jalovaara, M., Kreyenfeld, M., Meggiolaro, S., Mortelmans, D., &amp; Pasteels, I. (2020). Unemployment and separation: Evidence from five European countries. <i>Journal of Family Research</i>, <i>32</i>(1), 145–176. https://doi.org/10.20377/jfr-368</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-32-no-1-2020.html">Vol. 32 No. 1 (2020)</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+

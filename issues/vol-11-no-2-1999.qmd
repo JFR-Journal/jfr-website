@@ -1,0 +1,32 @@
+---
+pagetitle: "Vol. 11 No. 2 (1999)"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/issue/view/67">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 11 No. 2 (1999)</nav>
+<h1>Vol. 11 No. 2 (1999)</h1>
+<div class="jfr-issue-meta">
+<p><strong>Published:</strong> 1999-09-01</p>
+</div>
+<div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
+<h2 class="jfr-section-heading">Articles</h2>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Scheidung%3A%20was%20wissen%20wir%20heute%20zu%20ihren%20Ursachen%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Scheidung: was wissen wir heute zu ihren Ursachen?</a></p><div class="authors">Guy Bodenmann <span class="pages">p. 5-27</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Scheidung%3A%20was%20wissen%20wir%20heute%20zu%20ihren%20Ursachen%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Bildungshomogamie%20im%20internationalen%20Vergleich%3A%20empirische%20Untersuchungen%20f%C3%BCr%20die%20USA%2C%20%C3%96sterreich%2C%20Ungarn%20und%20Deutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Bildungshomogamie im internationalen Vergleich: empirische Untersuchungen für die USA, Österreich, Ungarn und Deutschland: An international comparison of education homogamy: empirical studies for the U.S.A., Austria, Hungary and Germany</a></p><div class="authors">Klein Thomas, Wolfgang Rueffer <span class="pages">p. 28-58</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Bildungshomogamie%20im%20internationalen%20Vergleich%3A%20empirische%20Untersuchungen%20f%C3%BCr%20die%20USA%2C%20%C3%96sterreich%2C%20Ungarn%20und%20Deutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Scham%2C%20k%C3%B6rperliche%20Intimit%C3%A4t%20und%20Familie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Scham, körperliche Intimität und Familie</a></p><div class="authors">Bettina Schuhrke <span class="pages">p. 59-83</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Scham%2C%20k%C3%B6rperliche%20Intimit%C3%A4t%20und%20Familie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Zukunftsperspektiven%20der%20Familienpolitik%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Zukunftsperspektiven der Familienpolitik: Future prospects for family policy</a></p><div class="authors">Max Wingen <span class="pages">p. 88-107</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Zukunftsperspektiven%20der%20Familienpolitik%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+```
+

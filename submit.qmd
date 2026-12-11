@@ -1,0 +1,99 @@
+---
+pagetitle: "Submit"
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span>Submit</nav>
+<h1 class="jfr-page-title">Submit</h1>
+<div class="jfr-notice"><p class="k">Submissions paused</p><h2>New submissions will be possible again from January 7, 2027.</h2><p>Because of the current IT security situation, the online submission system of the Journal of Family Research is offline from December 18, 2026 to January 6, 2027 (Berlin time). Please hold new submissions and resubmissions until January 7, 2027. All deadlines will, of course, be extended by the length of the shutdown.</p><p><strong>Reviewers:</strong> You may send your reports by e-mail to <a href="mailto:jfr@ifb.uni-bamberg.de">jfr@ifb.uni-bamberg.de</a>. We will enter them into the system for you.</p><p><a href="/notice.html">Read the full statement from the editor →</a></p></div>
+<h2 id="fit" style="margin: 40px 0 16px; padding: 0 0 8px; border-bottom: 1px solid #dde3ea; font-size: 24px; color: #00457d;">Is your manuscript a good fit?</h2>
+<p style="margin: 0 0 16px; font-size: 15px; line-height: 1.6;">Many submissions are returned without review because they fall outside the journal's scope. Please check your manuscript against the criteria below before you submit.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin: 0 0 16px;">
+<div style="flex: 1 1 300px; padding: 18px 20px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<p style="margin: 0 0 10px; font-size: 16px; font-weight: bold; color: #00457d;"><span class="fa fa-check" aria-hidden="true"> </span> A good fit</p>
+<ul style="margin: 0; padding: 0 0 0 20px;">
+<li style="margin: 0 0 6px; font-size: 15px; line-height: 1.5;">Families and intimate relationships, with or without children, are the theoretical focus</li>
+<li style="margin: 0 0 6px; font-size: 15px; line-height: 1.5;">The study is rooted in sociology, demography or population studies, or in another field in which family and population are central topics</li>
+<li style="margin: 0 0 6px; font-size: 15px; line-height: 1.5;">The study is on European or other Western societies, or it is internationally comparative</li>
+<li style="margin: 0 0 6px; font-size: 15px; line-height: 1.5;">The manuscript addresses a significant research question in family research, uses appropriate state-of-the-art methods and describes data and sampling in enough detail to assess its quality</li>
+</ul>
+</div>
+<div style="flex: 1 1 300px; padding: 18px 20px; background: #fdf6ee; border-top: 3px solid #f2b872; border-radius: 6px;">
+<p style="margin: 0 0 10px; font-size: 16px; font-weight: bold; color: #00457d;"><span class="fa fa-times" aria-hidden="true"> </span> Not reviewed</p>
+<ul style="margin: 0; padding: 0 0 0 20px;">
+<li style="margin: 0 0 6px; font-size: 15px; line-height: 1.5;">Family characteristics only appear as secondary aspects or control variables, without theoretical engagement</li>
+<li style="margin: 0 0 6px; font-size: 15px; line-height: 1.5;">Single-country studies on societies outside Europe and other Western countries, for example in Asia, Africa or the Middle East, that are not part of an internationally comparative design</li>
+<li style="margin: 0 0 6px; font-size: 15px; line-height: 1.5;">The design is primarily psychometric, such as correlating scales, without discussing what the results mean for family research</li>
+<li style="margin: 0 0 6px; font-size: 15px; line-height: 1.5;">There is not enough information on data and sampling to assess the quality of the study</li>
+<li style="margin: 0 0 6px; font-size: 15px; line-height: 1.5;">The manuscript does not meet standard requirements for academic writing in structure, clarity and anonymization</li>
+</ul>
+</div>
+</div>
+<p style="margin: 0 0 0px; font-size: 15px; line-height: 1.6;">With your submission, please explain in three to five sentences in the “Comments for the Editor” field why the Journal of Family Research is the right outlet for your manuscript (see <a href="/author-guidelines.html#fit">statement of fit</a>). More on the journal's profile: <a href="/about.html">About the journal</a>.</p>
+<h2 id="checklist" style="margin: 40px 0 16px; padding: 0 0 8px; border-bottom: 1px solid #dde3ea; font-size: 24px; color: #00457d;">Submission preparation checklist</h2>
+<p style="margin: 0 0 16px; font-size: 15px; line-height: 1.6;">As part of the submission process, authors are required to check off their submission's compliance with all of the following items, and submissions may be returned to authors that do not adhere to these guidelines.</p>
+<div style="padding: 6px 20px; background: #f4f7fa; border-top: 3px solid #00457d; border-radius: 6px;">
+<div style="display: flex; gap: 14px; padding: 12px 0;">
+<p style="flex: 0 0 26px; margin: 0; font-size: 18px; line-height: 1.3; color: #00457d;"><span class="fa fa-check-square-o" aria-hidden="true"> </span></p>
+<p style="flex: 1 1 auto; margin: 0; font-size: 15px; line-height: 1.55;">The manuscript has been submitted solely to this journal and is not published, in press, or submitted elsewhere. Authors should disclose any prior posting, publication or distribution of all or part of the manuscript in an acknowledgement section on the separate title page.</p>
+</div>
+<div style="display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid #dde3ea;">
+<p style="flex: 0 0 26px; margin: 0; font-size: 18px; line-height: 1.3; color: #00457d;"><span class="fa fa-check-square-o" aria-hidden="true"> </span></p>
+<p style="flex: 1 1 auto; margin: 0; font-size: 15px; line-height: 1.55;">The corresponding author certifies to be authorized by all of the co-authors to submit the manuscript in its presented form.</p>
+</div>
+<div style="display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid #dde3ea;">
+<p style="flex: 0 0 26px; margin: 0; font-size: 18px; line-height: 1.3; color: #00457d;"><span class="fa fa-check-square-o" aria-hidden="true"> </span></p>
+<p style="flex: 1 1 auto; margin: 0; font-size: 15px; line-height: 1.55;">The article, or any part thereof, does not violate any existing original or derivative copyright.</p>
+</div>
+<div style="display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid #dde3ea;">
+<p style="flex: 0 0 26px; margin: 0; font-size: 18px; line-height: 1.3; color: #00457d;"><span class="fa fa-check-square-o" aria-hidden="true"> </span></p>
+<p style="flex: 1 1 auto; margin: 0; font-size: 15px; line-height: 1.55;">All personal identifiers are removed from the text and the properties to ensure the integrity of the <a href="/author-guidelines.html#anonymization">blind peer-review</a>.</p>
+</div>
+<div style="display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid #dde3ea;">
+<p style="flex: 0 0 26px; margin: 0; font-size: 18px; line-height: 1.3; color: #00457d;"><span class="fa fa-check-square-o" aria-hidden="true"> </span></p>
+<p style="flex: 1 1 auto; margin: 0; font-size: 15px; line-height: 1.55;">Authors do include a statement about any potential or perceived conflicts of interest in an acknowledgement section on the separate title page.</p>
+</div>
+<div style="display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid #dde3ea;">
+<p style="flex: 0 0 26px; margin: 0; font-size: 18px; line-height: 1.3; color: #00457d;"><span class="fa fa-check-square-o" aria-hidden="true"> </span></p>
+<p style="flex: 1 1 auto; margin: 0; font-size: 15px; line-height: 1.55;">Authors of empirical articles do understand and agree to give a mandatory data availability statement and to obligatory share replication code upon acceptance of the article (see our <a href="/publication-policy.html#openscience">open science policy</a>).</p>
+</div>
+<div style="display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid #dde3ea;">
+<p style="flex: 0 0 26px; margin: 0; font-size: 18px; line-height: 1.3; color: #00457d;"><span class="fa fa-check-square-o" aria-hidden="true"> </span></p>
+<p style="flex: 1 1 auto; margin: 0; font-size: 15px; line-height: 1.55;">Authors confirm that their use of artificial intelligence tools complies with the journal's <a href="/publication-policy.html#ai">policy on AI use</a>.</p>
+</div>
+<div style="display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid #dde3ea;">
+<p style="flex: 0 0 26px; margin: 0; font-size: 18px; line-height: 1.3; color: #00457d;"><span class="fa fa-check-square-o" aria-hidden="true"> </span></p>
+<p style="flex: 1 1 auto; margin: 0; font-size: 15px; line-height: 1.55;">Authors agree that, in case of acceptance, AI-assisted tools will be used for typesetting, minor language corrections and drafting alt text for figures as described in the journal's <a href="/publication-policy.html#ai-production">policy on AI use</a>.</p>
+</div>
+<div style="display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid #dde3ea;">
+<p style="flex: 0 0 26px; margin: 0; font-size: 18px; line-height: 1.3; color: #00457d;"><span class="fa fa-check-square-o" aria-hidden="true"> </span></p>
+<p style="flex: 1 1 auto; margin: 0; font-size: 15px; line-height: 1.55;">Authors confirm that they have included a statement of three to five sentences in the “Comments for the Editor” field explaining why the Journal of Family Research is the appropriate outlet for this manuscript (see <a href="/author-guidelines.html#fit">statement of fit</a>).</p>
+</div>
+</div>
+<h2 id="guidelines" style="margin: 40px 0 16px; padding: 0 0 8px; border-bottom: 1px solid #dde3ea; font-size: 24px; color: #00457d;">Author guidelines</h2>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px;">
+<p style="flex: 1 1 320px; margin: 0; font-size: 15px; line-height: 1.6;">Our author guidelines explain the article types, how to prepare and anonymize your manuscript, the required structure, and what we need from you after acceptance.</p>
+<p style="flex: 0 0 auto; margin: 0;"><a style="display: inline-block; padding: 9px 16px; background: #00457d; color: #ffffff; border-radius: 4px; font-size: 15px; font-weight: bold; text-decoration: none;" href="/author-guidelines.html">Read the author guidelines →</a></p>
+</div>
+<h2 id="privacy" style="margin: 40px 0 16px; padding: 0 0 8px; border-bottom: 1px solid #dde3ea; font-size: 24px; color: #00457d;">Privacy statement</h2>
+<details style="border: 1px solid #dde3ea; border-radius: 6px;"><summary style="cursor: pointer; padding: 12px 18px; background: #f4f7fa; border-radius: 6px; font-size: 16px; font-weight: bold; color: #00457d;">How we handle your data</summary><div style="padding: 16px 18px 4px;">
+<p style="margin: 0 0 12px; font-size: 15px; line-height: 1.6;">The data collected from registered and non-registered users of this journal falls within the scope of the standard functioning of peer-reviewed journals. It includes information that makes communication possible for the editorial process; it is used to inform readers about the authorship and editing of content; it enables collecting aggregated data on readership behaviors, as well as tracking geopolitical and social elements of scholarly communication.</p>
+<p style="margin: 0 0 12px; font-size: 15px; line-height: 1.6;">This journal’s editorial team uses this data to guide its work in publishing and improving this journal. Data that will assist in developing this publishing platform may be shared with its developer Public Knowledge Project (PKP) in an anonymized and aggregated form, with appropriate exceptions such as article metrics. The data will not be sold by this journal or PKP nor will it be used for purposes other than those stated here. The authors are responsible for the human subject data of all figures that are reported in the article published in this journal.</p>
+<p style="margin: 0 0 12px; font-size: 15px; line-height: 1.6;">In case of acceptance, manuscripts, including the personal data they contain (such as author names and affiliations), may be processed with AI-assisted tools provided by third parties for typesetting, language correction and drafting alt text for figures. This takes place only after acceptance and never during peer review (see our <a href="/publication-policy.html#ai-production">policy on AI use in production</a>).</p>
+<p style="margin: 0 0 12px; font-size: 15px; line-height: 1.6;">Those involved in editing this journal seek to be compliant with industry standards for data privacy, including the European Union’s General Data Protection Regulation (GDPR) provision for "data subject rights" that include (a) breach notification; (b) right of access; (c) the right to be forgotten; (d) data portability; and (e) privacy by design. The GDPR also allows for the recognition of “the public interest in the availability of the data,” which has a particular salience for those involved in maintaining, with the greatest integrity possible, the public record of scholarly publishing.</p>
+<p style="margin: 0 0 12px; font-size: 15px; line-height: 1.6;"><a href="https://www.uni-bamberg.de/rz/verfahrensweisen/datenschutz/datenschutzerklaerungen/allgemeine-datenschutzerklaerung/" target="_blank" rel="noopener">Data Privacy Statement</a>, University of Bamberg</p>
+</div>
+</details>
+```
+

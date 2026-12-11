@@ -1,0 +1,57 @@
+---
+pagetitle: "Fathers in Europe: Policies, constructions and practices. Introduction to the Special Collection"
+include-in-header:
+  - text: |
+      <link rel="canonical" href="https://ubp.uni-bamberg.de/jfr/index.php/jfr/article/view/950">
+      <meta name="citation_title" content="Fathers in Europe: Policies, constructions and practices. Introduction to the Special Collection">
+      <meta name="citation_author" content="Marina Adler">
+      <meta name="citation_author" content="Karl Lenz">
+      <meta name="citation_author" content="Kathrin Peltz">
+      <meta name="citation_author" content="Tino Schlinzig">
+      <meta name="citation_author" content="Barbara Thiessen">
+      <meta name="citation_author" content="Claudia Zerle-Elsässer">
+      <meta name="citation_journal_title" content="Journal of Family Research">
+      <meta name="citation_issn" content="2699-2337">
+      <meta name="citation_volume" content="35">
+      <meta name="citation_firstpage" content="393">
+      <meta name="citation_lastpage" content="399">
+      <meta name="citation_publication_date" content="2023/05/16">
+      <meta name="citation_doi" content="10.20377/jfr-950">
+      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-950/files/jfr-950_adler_etal_2023_final_A3.pdf">
+---
+
+```{=html}
+<div class="column-margin"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<a class="ql-button" href="/submit.html">Submit a manuscript</a>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+<div class="jfr-article">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span><a href="/issues/vol-35-2023.html">Vol. 35 (2023)</a><span class="sep">/</span>Articles</nav>
+<h1>Fathers in Europe: Policies, constructions and practices. Introduction to the Special Collection</h1>
+<div class="jfr-article-grid"><div class="jfr-main-col">
+<div class="jfr-block"><div class="jfr-author"><div class="name">Marina Adler</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0003-1822-3256">https://orcid.org/0000-0003-1822-3256</a></div></div><div class="jfr-author"><div class="name">Karl Lenz</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0002-7466-4163">https://orcid.org/0000-0002-7466-4163</a></div></div><div class="jfr-author"><div class="name">Kathrin Peltz</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0001-7460-549X">https://orcid.org/0000-0001-7460-549X</a></div></div><div class="jfr-author"><div class="name">Tino Schlinzig</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0009-0008-9534-9657">https://orcid.org/0009-0008-9534-9657</a></div></div><div class="jfr-author"><div class="name">Barbara Thiessen</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0003-3647-6521">https://orcid.org/0000-0003-3647-6521</a></div></div><div class="jfr-author"><div class="name">Claudia Zerle-Elsässer</div><div class="orcid"><svg width="14" height="14" viewBox="0 0 256 256" style="vertical-align:-2px;margin-right:4px"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="80" width="18" height="100"/><circle cx="79" cy="60" r="11"/><path d="M108 80h40c38 0 56 24 56 50s-20 50-56 50h-40zm18 16v68h22c26 0 38-16 38-34 0-17-11-34-38-34z"/></g></svg><a href="https://orcid.org/0000-0003-1892-4538">https://orcid.org/0000-0003-1892-4538</a></div></div></div>
+<div class="jfr-block"><strong>DOI:</strong> <a href="https://doi.org/10.20377/jfr-950">https://doi.org/10.20377/jfr-950</a></div>
+<div class="jfr-block"><strong>Keywords:</strong> fatherhood, gender, family policies, paternal care practices</div>
+<div class="jfr-block jfr-abstract"><h2 style="font-size:1.14rem">Abstract</h2><p><strong>Objective: </strong>To introduce the readers to the Journal of Family Research’s Special Collection about fatherhood-related political frameworks, social constructions of fatherhood and masculinity, and practices of fathers in Europe.</p><p><strong>Background: </strong>Fatherhood research has proliferated in recent decades and reflects that paternal involvement is closely linked to national policies, to prevailing social normative understandings of fatherhood, and also varies in practice.</p><p><strong>Method: </strong>Except for the review article, the contributions of this Special Collection draw on empirical data, including quantitative analyses of large-scale data, such as the European Social Survey, the QUIDAN-Survey, and the DJI “Growing up in Germany” survey, and qualitative analyses of in-depth interviews.</p><p><strong>Results: </strong>The six contributions vary in focus and illustrate a wide range of approaches to the understanding of fatherhood constructions and practices as well as the political frameworks that shape contemporary fatherhood in Europe. The contributions study fatherhood in the context of the transition to parenthood, parenting practices, the composition of working environments as well as in social work practice.</p><p><strong>Conclusion: </strong>The discussion of fatherhood constructions and practices as well as related political frameworks is crucial to understanding which social conditions facilitate and hinder father involvement in Europe.</p></div>
+<div class="jfr-block"><details class="jfr-references"><summary>References</summary><p>Adler, M., &amp; Lenz, K. (2016). Comparative father involvement: the dynamics of gender, culture, policy and practice. In M. Adler &amp; K. Lenz (eds.) Father involvement in the early years. An international comparison of policy and practice (pp. 231–252). Bristol: Policy Press. DOI: https://doi.org/10.51952/9781447319023.con001</p><p>Esping-Anderson, G. (2009). The incomplete revolution. Adapting welfare states to womens’s new roles. Cambridge: Polity Press.</p><p>Eurofound (2019): Parental and paternity leave – Uptake by fathers. Publications Office of the European Union. Luxembourg. https://www.eurofound.europa.eu/sites/default/files/ef_publication/field_ef_document/ef18087en.pdf [retrieved May 2, 2023]</p><p>European Commission (2023): The gender pay gap situation in the EU. Women in the EU earned on average 13% less per hour than men in 2020. Still, there are huge differences between the EU countries. https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/gender-equality/equal-pay/gender-pay-gap-situation-eu_en [retrieved May 2, 2023]</p><p>Henz, U. (2019): Fathers’ involvement with their children in the United Kingdom: Recent trends and class differences. Demographic Research (40): 865–896. DOI: https://doi.org/10.4054/DemRes.2019.40.30</p><p>Hobson, B., &amp; Fahlén, S. (2012). Father’s capabilities for care: a European perspective. Family, ties and care. In: H. Bertram &amp; N. Ehlert (eds.) Family transformation in a plural modernity. The Freibuger survey about family transformation in an international comparison (pp. 99–116). Opladen: Budrich.</p><p>Hobson, B., &amp; Fahlén, S. (2009). Competing Scenarios for European Fathers: Applying Sen’s Capabilities and Agency Framework to Work - Family Balance. In: The ANNALS of the American Academy of Political and Social Science, 624(1): 214–233. DOI: https://doi.org/10.1177/0002716209334435</p><p>Hochschild, A., &amp; Ehrenreich, B. (2002). Global Woman: Nannies, Maids and Sex Workers in the New Economy. New York: Metropolitan Press.</p><p>Koslowski, A., Blum, S., Dobrotić, I., Kaufman, G., &amp; Moss, P. (2022). 18th International Review of Leave Policies and Related Research 2022. Available at: https://www.leavenetwork.org/annual-review-reports/review-2022/ [retrieved May 2, 2023]</p><p>Wall, G., &amp; Arnold, S. (2007). How Involved Is Involved Fathering? An Exploration of the Contemporary Culture of Fatherhood. Gender &amp; Society, 21(4): 508–527. DOI: https://doi.org/10.1177/0891243207304973</p></details></div>
+</div><div class="jfr-side-col">
+<div class="jfr-block">
+<a class="jfr-galley" href="files/jfr-950_adler_etal_2023_final_A3.pdf"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
+</div>
+<div class="jfr-block"><p class="jfr-label">Published</p>2023-05-16</div>
+<div class="jfr-block jfr-citation"><p class="jfr-label">How to Cite</p><div class="csl-bib-body">
+<div class="csl-entry">Adler, M., Lenz, K., Peltz, K., Schlinzig, T., Thiessen, B., &amp; Zerle-Elsässer, C. (2023). Fathers in Europe: Policies, constructions and practices. Introduction to the Special Collection. <i>Journal of Family Research</i>, <i>35</i>, 393–399. https://doi.org/10.20377/jfr-950</div>
+</div></div>
+<div class="jfr-block"><p class="jfr-label">Issue</p><a href="/issues/vol-35-2023.html">Vol. 35 (2023)</a></div>
+<div class="jfr-block"><p class="jfr-label">Section</p>Articles</div>
+<div class="jfr-block"><p class="jfr-label">License</p><a href="https://creativecommons.org/licenses/by/4.0"><img src="https://i.creativecommons.org/l/by/4.0/88x31.png" alt="CC BY 4.0" style="margin-bottom:.4rem"></a><br>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0">Creative Commons Attribution 4.0 International License</a>.</div>
+</div></div></div>
+```
+
