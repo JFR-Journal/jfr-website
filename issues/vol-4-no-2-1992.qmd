@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 4 No. 2 (1992)</nav>
 <h1>Vol. 4 No. 2 (1992)</h1>
 <div class="jfr-issue-meta">
@@ -27,5 +17,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Emotionen%20in%20engen%20Beziehungen%3A%20zum%20Verh%C3%A4ltnis%20von%20%22Commitment%22%2C%20%22Liebe%22%20und%20%22Rational-Choice%22%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Emotionen in engen Beziehungen: zum Verhältnis von &quot;Commitment&quot;, &quot;Liebe&quot; und &quot;Rational-Choice&quot;</a></p><div class="authors">Paul B. Hill <span class="pages">p. 125-146</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Emotionen%20in%20engen%20Beziehungen%3A%20zum%20Verh%C3%A4ltnis%20von%20%22Commitment%22%2C%20%22Liebe%22%20und%20%22Rational-Choice%22%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20demographische%20Entwicklung%20als%20Ausl%C3%B6ser%20von%20zuk%C3%BCnftigen%20Gleichgewichten%20bei%20der%20Familienbildung%20in%20der%20Bundesrepublik%20Deutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die demographische Entwicklung als Auslöser von zukünftigen Gleichgewichten bei der Familienbildung in der Bundesrepublik Deutschland: Demographic development as a trigger of future balances in family formation in the Federal Republic of Germany</a></p><div class="authors">Reiner H. Dinkel, Erich Meinl, Ina Milenovic <span class="pages">p. 147-159</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20demographische%20Entwicklung%20als%20Ausl%C3%B6ser%20von%20zuk%C3%BCnftigen%20Gleichgewichten%20bei%20der%20Familienbildung%20in%20der%20Bundesrepublik%20Deutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Einschulung%20des%20ersten%20Kindes%20und%20die%20Erwartungen%20der%20Eltern%20-%20eine%20kleine%20Pilotstudie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die Einschulung des ersten Kindes und die Erwartungen der Eltern - eine kleine Pilotstudie</a></p><div class="authors">Matthias Petzold <span class="pages">p. 160-170</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Einschulung%20des%20ersten%20Kindes%20und%20die%20Erwartungen%20der%20Eltern%20-%20eine%20kleine%20Pilotstudie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

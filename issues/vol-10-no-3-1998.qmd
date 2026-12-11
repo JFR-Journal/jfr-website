@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 10 No. 3 (1998)</nav>
 <h1>Vol. 10 No. 3 (1998)</h1>
 <div class="jfr-issue-meta">
@@ -29,5 +19,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Familienpolitik%20und%20familienvertr%C3%A4gliche%20Gesellschaft%3A%20zur%20Effizienz%20familienpolitischer%20Ma%C3%9Fnahmen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Familienpolitik und familienverträgliche Gesellschaft: zur Effizienz familienpolitischer Maßnahmen: Family policy and family-compatible society: efficiency of family policy measures</a></p><div class="authors">Monika Thenner <span class="pages">p. 49-61</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Familienpolitik%20und%20familienvertr%C3%A4gliche%20Gesellschaft%3A%20zur%20Effizienz%20familienpolitischer%20Ma%C3%9Fnahmen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Erziehungsgehalt%20-%20Scheinl%C3%B6sung%20oder%20Chance%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Erziehungsgehalt - Scheinlösung oder Chance?: Education salary - apparent solution or opportunity?</a></p><div class="authors">Gisela Notz <span class="pages">p. 64-80</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Erziehungsgehalt%20-%20Scheinl%C3%B6sung%20oder%20Chance%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Vaterfamilie%3A%20eine%20bislang%20weitgehend%20%27unentdeckte%27%20Familienform%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die Vaterfamilie: eine bislang weitgehend 'unentdeckte' Familienform: The father family: a hitherto 'undiscovered' type of family</a></p><div class="authors">Michael Matzner <span class="pages">p. 81-91</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Vaterfamilie%3A%20eine%20bislang%20weitgehend%20%27unentdeckte%27%20Familienform%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

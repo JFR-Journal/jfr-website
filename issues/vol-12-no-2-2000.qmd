@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 12 No. 2 (2000)</nav>
 <h1>Vol. 12 No. 2 (2000)</h1>
 <div class="jfr-issue-meta">
@@ -29,5 +19,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Wohlfahrt%20von%20Kindern%20-%20ein%20Ansatzpunkt%20zur%20Evaluierung%20der%20Lage%20von%20Kindern%20und%20zur%20Entwicklung%20einer%20kindbezogenen%20Sozialberichterstattung%20f%C3%BCr%20Deutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Wohlfahrt von Kindern - ein Ansatzpunkt zur Evaluierung der Lage von Kindern und zur Entwicklung einer kindbezogenen Sozialberichterstattung für Deutschland: Welfare of children - a starting point for evaluating the situation of children and the development of child-related social reporting for Germany</a></p><div class="authors">Magdalena Joos <span class="pages">p. 54-70</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Wohlfahrt%20von%20Kindern%20-%20ein%20Ansatzpunkt%20zur%20Evaluierung%20der%20Lage%20von%20Kindern%20und%20zur%20Entwicklung%20einer%20kindbezogenen%20Sozialberichterstattung%20f%C3%BCr%20Deutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Divergierende%20Wahrnehmungen%20der%20eigenen%20und%20der%20allgemeinen%20wirtschaftlichen%20Lage%20privater%20Haushalte%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Divergierende Wahrnehmungen der eigenen und der allgemeinen wirtschaftlichen Lage privater Haushalte: Diverging perceptions of the personal and general economic situation of private households</a></p><div class="authors">Ralf Mielke <span class="pages">p. 71-89</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Divergierende%20Wahrnehmungen%20der%20eigenen%20und%20der%20allgemeinen%20wirtschaftlichen%20Lage%20privater%20Haushalte%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22The%20dissolution%20of%20first-birth%20unions%20in%20Sweden%3A%20exploring%20policy%20impacts%20and%20differences%20by%20marital%20status%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">The dissolution of first-birth unions in Sweden: exploring policy impacts and differences by marital status: Die Auflösung von Ehen/ Partnerschaften mit Kindern: Einflüsse familienpolitischer Maßnahmen und Familienstandsunterschiede</a></p><div class="authors">Livia Sz. Olàh <span class="pages">p. 90-108</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22The%20dissolution%20of%20first-birth%20unions%20in%20Sweden%3A%20exploring%20policy%20impacts%20and%20differences%20by%20marital%20status%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

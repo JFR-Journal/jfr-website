@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 6 No. 3 (1994)</nav>
 <h1>Vol. 6 No. 3 (1994)</h1>
 <div class="jfr-issue-meta">
@@ -28,5 +18,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Marriage%20Squeeze%20und%20Ehestabilit%C3%A4t%3A%20eine%20empirische%20Untersuchung%20mit%20den%20Daten%20des%20sozio-%C3%B6konomischen%20Panels%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Marriage Squeeze und Ehestabilität: eine empirische Untersuchung mit den Daten des sozio-ökonomischen Panels: Marriage squeeze and marriage stability: an empirical study using data from the Socioeconomic Panel</a></p><div class="authors">Thomas Klein <span class="pages">p. 177-196</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Marriage%20Squeeze%20und%20Ehestabilit%C3%A4t%3A%20eine%20empirische%20Untersuchung%20mit%20den%20Daten%20des%20sozio-%C3%B6konomischen%20Panels%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Der%20demographische%20Wandel%20in%20den%20neuen%20Bundesl%C3%A4ndern%3A%20Familiengr%C3%BCndung%20nach%20der%20Wende%3A%20Aufschub%20oder%20Verzicht%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Der demographische Wandel in den neuen Bundesländern: Familiengründung nach der Wende: Aufschub oder Verzicht?: Demographic change in the new Bundesländer: family formation after the political transformation: postponement or renunciation?</a></p><div class="authors">Steffen Mau <span class="pages">p. 197-220</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Der%20demographische%20Wandel%20in%20den%20neuen%20Bundesl%C3%A4ndern%3A%20Familiengr%C3%BCndung%20nach%20der%20Wende%3A%20Aufschub%20oder%20Verzicht%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Wie%20beeinflussen%20Partnerschaftsvorstellungen%20die%20Generationenbeziehungen%20nach%20einer%20Scheidung%20im%20mittleren%20Lebensalter%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Wie beeinflussen Partnerschaftsvorstellungen die Generationenbeziehungen nach einer Scheidung im mittleren Lebensalter?: How do partnership ideas affect generation relationships after a divorce during middle age?</a></p><div class="authors">Brigitte Pajung-Bilger, Kurt Lüscher <span class="pages">p. 221-250</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Wie%20beeinflussen%20Partnerschaftsvorstellungen%20die%20Generationenbeziehungen%20nach%20einer%20Scheidung%20im%20mittleren%20Lebensalter%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

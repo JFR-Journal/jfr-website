@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 5 No. 1 (1993)</nav>
 <h1>Vol. 5 No. 1 (1993)</h1>
 <div class="jfr-issue-meta">
@@ -27,5 +17,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Pflegefamilien%20im%20Netzwerk%20der%20Systeme%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Pflegefamilien im Netzwerk der Systeme: Foster families in the network of systems</a></p><div class="authors">Peter Kaiser <span class="pages">p. 5-41</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Pflegefamilien%20im%20Netzwerk%20der%20Systeme%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Beziehung%20zwischen%20Eltern%20und%20Jugendlichen%20und%20das%20Argumentieren%20in%20konflikt%C3%A4ren%20Interaktionen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die Beziehung zwischen Eltern und Jugendlichen und das Argumentieren in konfliktären Interaktionen: Relationship between parents and adolescents and arguing in conflict interactions</a></p><div class="authors">Birgit Pikowsky, Manfred Hofer, Thomas Spranz-Fogasy, Thomas Fleischmann <span class="pages">p. 42-62</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Beziehung%20zwischen%20Eltern%20und%20Jugendlichen%20und%20das%20Argumentieren%20in%20konflikt%C3%A4ren%20Interaktionen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Das%20Wissen%20von%20der%20Adoption%3A%20einige%20praxisbezogene%20Hinweise%20auf%20dem%20Hintergrund%20des%20gegenw%C3%A4rtigen%20Forschungsstandes%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Das Wissen von der Adoption: einige praxisbezogene Hinweise auf dem Hintergrund des gegenwärtigen Forschungsstandes: Knowledge of adoption: some practical references to the background of the current state of research</a></p><div class="authors">Martin R. Textor <span class="pages">p. 63-67</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Das%20Wissen%20von%20der%20Adoption%3A%20einige%20praxisbezogene%20Hinweise%20auf%20dem%20Hintergrund%20des%20gegenw%C3%A4rtigen%20Forschungsstandes%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

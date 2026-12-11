@@ -3,17 +3,7 @@ pagetitle: "Author Guidelines"
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span>Author Guidelines</nav>
 <h1 class="jfr-page-title">Author Guidelines</h1>
 <div class="jfr-notice"><p class="k">Please note</p><p>Our submission system is offline until January 6, 2027. <strong>New submissions and resubmissions will be possible again from January 7, 2027.</strong> All deadlines will be extended by the length of the shutdown.</p></div>
@@ -111,5 +101,17 @@ pagetitle: "Author Guidelines"
 <p style="margin: 0 0 0px; font-size: 15px; line-height: 1.6;">The Editors will only consider for publication papers written in advanced English. It will be the sole responsibility of the authors to ensure high linguistic quality. To that end, authors may be asked to have their papers language-edited by a professional with a sound background in the social sciences at the authors' expenses. A high-quality language editing does not guarantee that the paper will be published.</p>
 <h3 id="ai" style="margin: 22px 0 8px; font-size: 18px; color: #00457d;">Use of artificial intelligence tools</h3>
 <p style="margin: 0 0 0px; font-size: 15px; line-height: 1.6;">See our policy on the use of artificial intelligence tools in the preparation and review of submissions here: <a href="/publication-policy.html#ai">AI policy</a></p>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

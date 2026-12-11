@@ -3,17 +3,7 @@ pagetitle: "Ethics Statement"
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span>Ethics Statement</nav>
 <h1 class="jfr-page-title">Ethics Statement</h1>
 <div style="margin: 0 0 8px; padding: 12px 16px; border: 1px solid #dde3ea; border-radius: 6px;">
@@ -39,6 +29,18 @@ pagetitle: "Ethics Statement"
 <p style="margin: 0 0 0px; font-size: 15px; line-height: 1.6;">For the sake of transparency, for all externally funded research (e.g., through grants, research contracts, and similar) the source of funding needs also to be explicitly acknowledged in the final, accepted version of the paper. As is the case with disclosing potential conflict of interest, the responsibility for reporting funding sources and ethical issues related to the submitted work rests with the authors.</p>
 <div style="margin: 40px 0 0; padding: 14px 18px; background: #f4f7fa; border-radius: 6px;">
 <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #3d4752;"><span class="fa fa-info-circle" aria-hidden="true"> </span> This statement was adapted from the ethical guidelines of our esteemed colleagues at <a title="Go to the website of Demographic Research..." href="https://www.demographic-research.org/" target="_blank" rel="noopener">Demographic Research</a>, with their kind permission: <a href="https://www.demographic-research.org/info/editorial_policies.htm" target="_blank" rel="noopener">https://www.demographic-research.org/info/editorial_policies.htm</a> (accessed July 21, 2021). These rights and responsibilities were revised on May 22, 2025, and they will be reviewed annually (as needed) for accuracy and for integrity.</p>
+</div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
 </div>
 ```
 

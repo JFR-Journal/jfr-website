@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 33 No. 3 (2021)</nav>
 <h1>Vol. 33 No. 3 (2021)</h1>
 <div class="jfr-issue-meta">
@@ -31,5 +21,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-666/">Perceived consequences of the COVID-19 pandemic and childbearing intentions in Poland</a></p><div class="authors">Izabela Malicka, Monika Mynarska, Joanna Świderska <span class="pages">674-702</span></div><div><a class="jfr-galley" href="/articles/jfr-666/files/edoff_5_malicka_etal_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-379/">Parental relationship quality and children's behavioural problems: Childcare quality as a protective factor?</a></p><div class="authors">Isabelle Fischer, Pia S. Schober, Benjamin Nagengast <span class="pages">703-733</span></div><div><a class="jfr-galley" href="/articles/jfr-379/files/edoff_6_fischer_etal_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-636/">Work-to-family conflict, family-to-work conflict and their relation to perceived parenting and the parent-child relationship before and during the first Covid-19 lockdown</a></p><div class="authors">Renske Verweij, Katrien Helmerhorst, Renske Keizer <span class="pages">734-771</span></div><div><a class="jfr-galley" href="/articles/jfr-636/files/edoff_7_verweij_et_al_jfr_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

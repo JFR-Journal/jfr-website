@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 34 No. 3 (2022): Labour market, families and public policies shaping gender and parenting</nav>
 <h1>Vol. 34 No. 3 (2022): Labour market, families and public policies shaping gender and parenting</h1>
 <div class="jfr-issue-meta">
@@ -34,5 +24,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-751/">Parental leave vs. competition for clients: Motherhood penalty in competitive work environments</a></p><div class="authors">Sigtona Halrynjo, Marte Mangset <span class="pages">932-957</span></div><div><a class="jfr-galley" href="/articles/jfr-751/files/5_Halrynjo_et_al_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-723/">Can fathers' leave take-up dismantle gendered parental responsibilities? Evidence from Finland</a></p><div class="authors">Petteri Eerola, Johanna Närvi, Johanna Lammi-Taskula <span class="pages">958-982</span></div><div><a class="jfr-galley" href="/articles/jfr-723/files/Eerola_et_al_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-745/">Is Spanish parental leave 'traditionalising' the gender distribution of childcare and housework?</a></p><div class="authors">Pedro Romero-Balsas, Gerardo Meil, Jesús Rogero-García <span class="pages">983-1001</span></div><div><a class="jfr-galley" href="/articles/jfr-745/files/7_Romero-Balsas_et_al_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

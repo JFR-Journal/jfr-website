@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 32 No. 3 (2020): Transnational care: Families confronting borders</nav>
 <h1>Vol. 32 No. 3 (2020): Transnational care: Families confronting borders</h1>
 <div class="jfr-issue-meta">
@@ -34,5 +24,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-352/">Envisaging post-Brexit immobility: Polish migrants’ care intentions concerning their elderly parents</a></p><div class="authors">Agnieszka Radziwinowiczówna, Weronika Kloc-Nowak, Anna Rosińska <span class="pages">473-494</span></div><div><a class="jfr-galley" href="/articles/jfr-352/files/schulz_5_radziwinowiczowna_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-374/">A regimes-of-mobility-and-welfare approach: The impact of migration and welfare policies on transnational social support networks of older migrants in Australia</a></p><div class="authors">Rosa Brandhorst <span class="pages">495–513</span></div><div><a class="jfr-galley" href="/articles/jfr-374/files/schulz_6_brandhorst_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-351/">Examining transnational care circulation trajectories within immobilizing regimes of migration: Implications for proximate care</a></p><div class="authors">Laura Merla, Majella Kilkey, Loretta Baldassar <span class="pages">514–536</span></div><div><a class="jfr-galley" href="/articles/jfr-351/files/schulz_7_merla2_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

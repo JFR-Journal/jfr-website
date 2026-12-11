@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 33 No. 2 (2021): Employment and family behavior after migration</nav>
 <h1>Vol. 33 No. 2 (2021): Employment and family behavior after migration</h1>
 <div class="jfr-issue-meta">
@@ -37,5 +27,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-463/">Migrant-native differentials in the uptake of (in)formal childcare in Belgium: The role of mothers’ employment opportunities and care availability</a></p><div class="authors">Naomi Biegel, Jonas Wood, Karel Neels <span class="pages">467-508</span></div><div><a class="jfr-galley" href="/articles/jfr-463/files/schulz_9_biegel_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-497/">The double penalty: How female migrants manage family responsibilities in the Spanish dual labour market</a></p><div class="authors">María Sánchez-Domínguez, Luis Guirola Abenza <span class="pages">509-540</span></div><div><a class="jfr-galley" href="/articles/jfr-497/files/schulz_8_sanchez_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-484/">Network explanations of the gender gap in migrants’ employment patterns: Use of online and offline networks in the Netherlands</a></p><div class="authors">Başak Bilecen, Verena Seibel <span class="pages">541-565</span></div><div><a class="jfr-galley" href="/articles/jfr-484/files/schulz_bilecen_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

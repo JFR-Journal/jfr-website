@@ -3,17 +3,7 @@ pagetitle: "Editorial Team"
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span>Editorial Team</nav>
 <h1 class="jfr-page-title">Editorial Team</h1>
 <h2 style="margin: 8px 0 16px; padding: 0 0 8px; border-bottom: 1px solid #dde3ea; font-size: 24px; color: #00457d;">Editor-in-chief</h2>
@@ -92,5 +82,17 @@ pagetitle: "Editorial Team"
 </div>
 </div>
 <p style="margin: 0; font-size: 15px;"><a style="display: inline-block; padding: 9px 16px; background: #00457d; color: #ffffff; border-radius: 4px; font-weight: bold; text-decoration: none;" href="mailto:jfr@ifb.uni-bamberg.de"><span class="fa fa-envelope" aria-hidden="true"> </span> jfr@ifb.uni-bamberg.de</a></p>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

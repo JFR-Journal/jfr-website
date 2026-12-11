@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 38 (2026)</nav>
 <h1>Vol. 38 (2026)</h1>
 <div class="jfr-issue-meta">
@@ -57,5 +47,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-1224/">Exploring the full spectrum of reproductive experiences</a></p><div class="authors">Jitka Slabá, Jitka Jírová, Anna Šťastná, Jiřina Kocourková <span class="pages">47-60</span></div><div><a class="jfr-galley" href="/articles/jfr-1224/files/jfr-1224_Slaba_etal_A3.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <h2 class="jfr-section-heading">Data Profiles</h2>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-1216/">Enhancing potentials for research on post-separation families using the Growing Up in Germany panel study</a></p><div class="authors">Claudia Recksiedler, Diana Schacht, Simone Schüller, Christina Boll, Christine Entleitner-Phleps, Alexandra Langmeyer, Sabine Walper, Claudia Zerle-Elsäßer <span class="pages">110-129</span></div><div><a class="jfr-galley" href="/articles/jfr-1216/files/jfr-1216_Recksiedler_etal_A3.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

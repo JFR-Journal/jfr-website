@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 7 No. 1 (1995)</nav>
 <h1>Vol. 7 No. 1 (1995)</h1>
 <div class="jfr-issue-meta">
@@ -28,5 +18,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Der%20Einflu%C3%9F%20von%20Stre%C3%9F%20und%20Coping%20auf%20die%20Qualit%C3%A4t%20und%20Stabilit%C3%A4t%20von%20Partnerschaften%3A%20eine%202-Jahres%20L%C3%A4ngsschnittuntersuchung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Der Einfluß von Streß und Coping auf die Qualität und Stabilität von Partnerschaften: eine 2-Jahres Längsschnittuntersuchung: The effect of stress and coping on the quality and stability of partnerships: a 2-year longitudinal study</a></p><div class="authors">Guy Bodenmann <span class="pages">p. 27-49</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Der%20Einflu%C3%9F%20von%20Stre%C3%9F%20und%20Coping%20auf%20die%20Qualit%C3%A4t%20und%20Stabilit%C3%A4t%20von%20Partnerschaften%3A%20eine%202-Jahres%20L%C3%A4ngsschnittuntersuchung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20%27Schwieger%27%20im%20Urteil%20dreier%20Familienphasen%3A%20eine%20Fragebogen-Erkundungsstudie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die 'Schwieger' im Urteil dreier Familienphasen: eine Fragebogen-Erkundungsstudie: 'Parents-in-law' in the opinion of three family phases: a questionnaire-based investigative study</a></p><div class="authors">Ruth Brenig <span class="pages">p. 50-70</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20%27Schwieger%27%20im%20Urteil%20dreier%20Familienphasen%3A%20eine%20Fragebogen-Erkundungsstudie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Interdisziplin%C3%A4re%20Interventionen%20in%20der%20Trennungs-%20und%20Scheidungsberatung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Interdisziplinäre Interventionen in der Trennungs- und Scheidungsberatung</a></p><div class="authors">Kerime Faris <span class="pages">p. 71-83</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Interdisziplin%C3%A4re%20Interventionen%20in%20der%20Trennungs-%20und%20Scheidungsberatung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

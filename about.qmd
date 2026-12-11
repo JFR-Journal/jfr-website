@@ -3,17 +3,7 @@ pagetitle: "About the Journal"
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span>About the Journal</nav>
 <h1 class="jfr-page-title">About the Journal</h1>
 <div style="margin: 0 0 8px; padding: 12px 16px; border: 1px solid #dde3ea; border-radius: 6px;">
@@ -128,6 +118,18 @@ pagetitle: "About the Journal"
 <p style="margin: 0 0 10px;"><a style="display: inline-block; padding: 8px 16px; background: #00457d; color: #ffffff; border-radius: 4px; font-size: 15px; font-weight: bold; text-decoration: none;" href="/issues/vol-34-no-3-2022.html">Explore the issue →</a></p>
 <p style="margin: 0; font-size: 14px;"><a style="color: #00457d;" href="https://doi.org/10.20377/jfr-2022-34-3">doi.org/10.20377/jfr-2022-34-3</a></p>
 </div>
+</div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
 </div>
 ```
 

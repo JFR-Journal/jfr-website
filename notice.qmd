@@ -1,34 +1,21 @@
 ---
-title: "Statement from the Editor: Temporary Shutdown of the JFR Online System"
-subtitle: "December 18, 2026, to January 6, 2027, Berlin time"
+pagetitle: "Statement from the Editor: Temporary Shutdown of the JFR Online System"
 ---
 
-::: {.column-margin}
 ```{=html}
-<div class="jfr-quicklinks">
+<div class="jfr-layout"><div class="jfr-main">
+<nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span>Statement from the Editor</nav><h1 class="jfr-page-title">Statement from the Editor: Temporary Shutdown of the JFR Online System</h1><p class="text-muted">December 18, 2026, to January 6, 2027, Berlin time</p><div class="jfr-statement"><p>Because of the current IT security situation, University of Bamberg IT will take the JFR's online system (OJS) offline from December 18, 2026, to January 6, 2027 (Berlin time). This is a precautionary measure. No JFR data has been compromised. University IT says the current threat level leaves no alternative. In addition, reduced staffing over the holidays means the system cannot be monitored as usual during this period.</p><h3>What this means for you</h3><ul><li><strong>Readers:</strong> All journal activity through the online system is paused while it is offline. This temporary website keeps our published articles accessible throughout: all articles from 2020 on, including appendices and replication files, are available here. Articles from 1989 to 2019 are linked to their full texts at the <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Social Science Open Access Repository (SSOAR)</a>.</li><li><strong>Reviewers:</strong> You may send your reports by email to <a href="mailto:jfr@ifb.uni-bamberg.de">jfr@ifb.uni-bamberg.de</a>. We will enter them into the system for you.</li><li><strong>Authors:</strong> Please hold new submissions and resubmissions until January 7, 2027. All deadlines will, of course, be extended by the length of the shutdown.</li></ul><p>We admit this is a mixed blessing. We are glad to have a university IT team that takes security this seriously, even if the timing puts a strain on our workflows. But it is also the other side of what makes JFR possible. Our non-commercial home at the University of Bamberg is exactly what allows us to be a free, diamond open access journal, independent of large publishers. We think that is worth a few quiet weeks.</p><p>Thank you for your patience. We wish you a restful holiday season.</p><p class="jfr-signature"><strong>Henriette Engelhardt-Wölfler</strong><br>Editor-in-chief of the Journal of Family Research</p></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
 <p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
 <ul>
 <li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
 <li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
 <li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
 <li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
 </ul>
+</div></div>
 </div>
 ```
-:::
 
-Because of the current IT security situation, University of Bamberg IT will take the JFR's online system (OJS) offline from December 18, 2026, to January 6, 2027 (Berlin time). This is a precautionary measure. No JFR data has been compromised. University IT says the current threat level leaves no alternative. In addition, reduced staffing over the holidays means the system cannot be monitored as usual during this period.
-
-## What this means for you
-
-- **Readers:** All journal activity through the online system is paused while it is offline. This temporary website keeps our published articles accessible throughout: all articles from 2020 on, including appendices and replication files, are available here. Articles from 1989 to 2019 are linked to their full texts at the [Social Science Open Access Repository (SSOAR)](https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung).
-- **Reviewers:** You may send your reports by email to [jfr@ifb.uni-bamberg.de](mailto:jfr@ifb.uni-bamberg.de). We will enter them into the system for you.
-- **Authors:** Please hold new submissions and resubmissions until January 7, 2027. All deadlines will, of course, be extended by the length of the shutdown.
-
-We admit this is a mixed blessing. We are glad to have a university IT team that takes security this seriously, even if the timing puts a strain on our workflows. But it is also the other side of what makes JFR possible. Our non-commercial home at the University of Bamberg is exactly what allows us to be a free, diamond open access journal, independent of large publishers. We think that is worth a few quiet weeks.
-
-Thank you for your patience. We wish you a restful holiday season.
-
-**Henriette Engelhardt-Wölfler**\
-Editor-in-chief of the Journal of Family Research

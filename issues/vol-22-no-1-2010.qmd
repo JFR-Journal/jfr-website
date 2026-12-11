@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 22 No. 1 (2010): Minority ethnic groups' marriage patterns in Europe</nav>
 <h1>Vol. 22 No. 1 (2010): Minority ethnic groups' marriage patterns in Europe</h1>
 <div class="jfr-issue-meta">
@@ -28,7 +18,7 @@ include-in-header:
 </div>
 <div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
 <h2 class="jfr-section-heading">Articles</h2>
-<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Editorial</a></p><div class="authors">Hans-Peter Blossfeld, Kurt P. Bierschock <span class="pages">p. 2</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title">Editorial</p><div class="authors">Hans-Peter Blossfeld, Kurt P. Bierschock <span class="pages">p. 2</span></div><div><span class="jfr-galley jfr-galley-disabled"><i class="bi bi-clock"></i>Temporarily not available for download</span></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Introduction%20to%20the%20special%20issue%20on%20Minority%20ethnic%20groups%27%20marriage%20patterns%20in%20Europe%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Introduction to the special issue on Minority ethnic groups' marriage patterns in Europe</a></p><div class="authors">Irene Kogan <span class="pages">p. 3-10</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Introduction%20to%20the%20special%20issue%20on%20Minority%20ethnic%20groups%27%20marriage%20patterns%20in%20Europe%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Transnational%20marriage%20among%20former%20labour%20migrants%20in%20Germany%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Transnational marriage among former labour migrants in Germany: Transnationale Ehen von ehemaligen Arbeitsmigranten in Deutschland</a></p><div class="authors">Frank Kalter, Julia H. Schroedter <span class="pages">p. 11-36</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Transnational%20marriage%20among%20former%20labour%20migrants%20in%20Germany%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Explaining%20trends%20and%20patterns%20of%20immigrants%E2%80%99%20partner%20choice%20in%20Britain%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Explaining trends and patterns of immigrants’ partner choice in Britain: Wie sind die Trends und Verhaltensmuster der Partnerwahl von Immigrant(inn)en in Großbritannien zu erklären?</a></p><div class="authors">Raya Muttarak <span class="pages">p. 37-64</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Explaining%20trends%20and%20patterns%20of%20immigrants%E2%80%99%20partner%20choice%20in%20Britain%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
@@ -36,5 +26,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Patterns%20of%20immigrant%20intermarriage%20in%20France%3A%20Intergenerational%20marital%20assimilation%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Patterns of immigrant intermarriage in France: Intergenerational marital assimilation?: Muster interethnischer Eheschließungen von Immigranten in Frankreich: Intergenerationale Assimilation durch Eheschließungen?</a></p><div class="authors">Mirna Safi <span class="pages">p. 89-108</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Patterns%20of%20immigrant%20intermarriage%20in%20France%3A%20Intergenerational%20marital%20assimilation%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Kinderkosten%20und%20Familiengr%C3%BCndung%3A%20Erste%20Befunde%20einer%20Pr%C3%BCfung%20der%20Neuen%20Haushalts%C3%B6konomie%20unter%20Verwendung%20von%20Paardaten%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Kinderkosten und Familiengründung: Erste Befunde einer Prüfung der Neuen Haushaltsökonomie unter Verwendung von Paardaten: Child-related costs and the transition to parenthood: A preliminary test of the New Home Economics using data from German couples.</a></p><div class="authors">Daniela Klaus <span class="pages">p. 109-129</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Kinderkosten%20und%20Familiengr%C3%BCndung%3A%20Erste%20Befunde%20einer%20Pr%C3%BCfung%20der%20Neuen%20Haushalts%C3%B6konomie%20unter%20Verwendung%20von%20Paardaten%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22ifB-Mitteilungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">ifB-Mitteilungen</a></p><div class="authors">ifb-Team <span class="pages">p. 130-132</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22ifB-Mitteilungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

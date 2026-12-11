@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 18 No. 3 (2006): Generationentransfers</nav>
 <h1>Vol. 18 No. 3 (2006): Generationentransfers</h1>
 <div class="jfr-issue-meta">
@@ -28,11 +18,23 @@ include-in-header:
 </div>
 <div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
 <h2 class="jfr-section-heading">Articles</h2>
-<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Editorial</a></p><div class="authors">Marc Szydlik <span class="pages">p.267-268</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title">Editorial</p><div class="authors">Marc Szydlik <span class="pages">p.267-268</span></div><div><span class="jfr-galley jfr-galley-disabled"><i class="bi bi-clock"></i>Temporarily not available for download</span></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22%C3%96ffentliche%20und%20private%20Transfers%20und%20Unterst%C3%BCtzungsleistungen%20im%20Alter%20%E2%80%93%20%E2%80%9Ecrowding%20out%E2%80%9C%20oder%20%E2%80%9Ecrowding%20in%E2%80%9C%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Öffentliche und private Transfers und Unterstützungsleistungen im Alter – „crowding out“ oder „crowding in“?: Public and private transfers and support in old age: crowding out or crowding in?</a></p><div class="authors">Harald Künemund, Claudia Vogel <span class="pages">p. 269-289</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22%C3%96ffentliche%20und%20private%20Transfers%20und%20Unterst%C3%BCtzungsleistungen%20im%20Alter%20%E2%80%93%20%E2%80%9Ecrowding%20out%E2%80%9C%20oder%20%E2%80%9Ecrowding%20in%E2%80%9C%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Familie%20im%20Wohlfahrtsstaat%20%E2%80%93%20zwischen%20Verdr%C3%A4ngung%20und%20gemischter%20Verantwortung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Familie im Wohlfahrtsstaat – zwischen Verdrängung und gemischter Verantwortung: Families in modern welfare states – Between crowding out and mixed responsibility</a></p><div class="authors">Andreas Motel-Klingebiel, Clemens Tesch-Römer <span class="pages">p. 290-314</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Familie%20im%20Wohlfahrtsstaat%20%E2%80%93%20zwischen%20Verdr%C3%A4ngung%20und%20gemischter%20Verantwortung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Transfers%20between%20grandparents%20and%20grandchildren%3A%20The%20importance%20of%20taking%20a%20three-generation%20perspective%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Transfers between grandparents and grandchildren: The importance of taking a three-generation perspective: Transfers zwischen Großeltern und Enkelkindern – Warum es wichtig ist, eine Drei-Generationen-Perspektive einzunehmen</a></p><div class="authors">Gunhild O. Hagestad <span class="pages">p. 315-332</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Transfers%20between%20grandparents%20and%20grandchildren%3A%20The%20importance%20of%20taking%20a%20three-generation%20perspective%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22M%C3%BCttererwerbst%C3%A4tigkeit%20in%20Ost-%20und%20Westdeutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Müttererwerbstätigkeit in Ost- und Westdeutschland: Mothers’ Employment in East and West Germany</a></p><div class="authors">Michaela Kreyenfeld, Esther Geisler <span class="pages">p. 333-360</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22M%C3%BCttererwerbst%C3%A4tigkeit%20in%20Ost-%20und%20Westdeutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22ifb-Mitteilungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">ifb-Mitteilungen</a></p><div class="authors">ifb-Team <span class="pages">p. 361-363</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22ifb-Mitteilungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

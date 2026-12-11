@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 16 No. 1 (2004)</nav>
 <h1>Vol. 16 No. 1 (2004)</h1>
 <div class="jfr-issue-meta">
@@ -28,5 +18,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Beziehungsformen%20im%20Lebensverlauf%20dreier%20Generationen%3A%20Sequenzmusteranalyse%20von%20Beziehungsbiographien%2030-%2C%2045-%20und%2060-j%C3%A4hriger%20M%C3%A4nner%20und%20Frauen%20in%20Hamburg%20und%20Leipzig%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Beziehungsformen im Lebensverlauf dreier Generationen: Sequenzmusteranalyse von Beziehungsbiographien 30-, 45- und 60-jähriger Männer und Frauen in Hamburg und Leipzig: Three generations' forms of relationships: a sequential analysis of the biographies of 30-, 45 and 60-year old men and women</a></p><div class="authors">Arne Dekker, Silja Matthiesen <span class="pages">p. 38-55</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Beziehungsformen%20im%20Lebensverlauf%20dreier%20Generationen%3A%20Sequenzmusteranalyse%20von%20Beziehungsbiographien%2030-%2C%2045-%20und%2060-j%C3%A4hriger%20M%C3%A4nner%20und%20Frauen%20in%20Hamburg%20und%20Leipzig%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Alltagssituation%20von%20Kindern%20in%20Stieffamilien%20und%20Kernfamilien%20im%20Vergleich%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die Alltagssituation von Kindern in Stieffamilien und Kernfamilien im Vergleich: Children in step families versus biological families: a comparison of their daily lives</a></p><div class="authors">Una M. Röhr-Sendlmeier, Stefanie Greubel <span class="pages">p. 56-71</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Alltagssituation%20von%20Kindern%20in%20Stieffamilien%20und%20Kernfamilien%20im%20Vergleich%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Was%20verursachte%20die%20Zunahme%20der%20Mehrlingsgeburten%3F%20Familiensurvey%202000%20und%20Perinatalstatistik%3A%20M%C3%BCtter%20von%20Mehrlingen%20unterscheiden%20sich%20von%20anderen%20Frauen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Was verursachte die Zunahme der Mehrlingsgeburten? Familiensurvey 2000 und Perinatalstatistik: Mütter von Mehrlingen unterscheiden sich von anderen Frauen: What has caused the inrease in multiple births? Family survey 2000 and perinatal statistics: mothers of multiple births differ from other women</a></p><div class="authors">Gert Hullen <span class="pages">p. 72-88</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Was%20verursachte%20die%20Zunahme%20der%20Mehrlingsgeburten%3F%20Familiensurvey%202000%20und%20Perinatalstatistik%3A%20M%C3%BCtter%20von%20Mehrlingen%20unterscheiden%20sich%20von%20anderen%20Frauen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

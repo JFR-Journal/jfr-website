@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 34 No. 4 (2022): Work-family conflict from the perspective of the family</nav>
 <h1>Vol. 34 No. 4 (2022): Work-family conflict from the perspective of the family</h1>
 <div class="jfr-issue-meta">
@@ -35,5 +25,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-712/">Employed parents' reactions to work-family conflicts: Adaptive strategies of scaling back in Germany</a></p><div class="authors">Ayhan Adams, Katrin Golsch <span class="pages">1101-1125</span></div><div><a class="jfr-galley" href="/articles/jfr-712/files/6_Adams_Golsch_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-726/">Good mental health despite work-family conflict? The within-domain and cross-domain buffering potentials of family and work resources</a></p><div class="authors">Mareike Reimann, Martin Diewald <span class="pages">1126-1150</span></div><div><a class="jfr-galley" href="/articles/jfr-726/files/7_Reimann_Diewald_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a><a class="jfr-galley" href="/articles/jfr-726/files/schulz_Reimann_Diewald_jfr_2022_appendix.pdf"><i class="bi bi-file-earmark-pdf"></i>Online Appendix</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-689/">Work-family conflict and partners' agreement on fertility preferences among dual-earner couples: Does women's employment status matter?</a></p><div class="authors">Beth A. Latshaw, Deniz Yucel <span class="pages">1151-1174</span></div><div><a class="jfr-galley" href="/articles/jfr-689/files/8_Latshaw_Yucel_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a><a class="jfr-galley" href="/articles/jfr-689/files/schulz_Latshaw_Yucel_jfr_2022_online_appendix.pdf"><i class="bi bi-file-earmark-pdf"></i>Online Appendix</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

@@ -110,9 +110,8 @@ rewrite_links <- function(node) {
 inner_html <- function(node) paste(vapply(xml_contents(node), as.character, ""), collapse = "")
 
 # ---- page writer --------------------------------------------------------------
-quicklinks <- '<div class="column-margin"><div class="jfr-quicklinks">
+quicklinks <- '<aside class="jfr-sidebar"><div class="jfr-quicklinks">
 <p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
 <ul>
 <li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
 <li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
@@ -139,7 +138,7 @@ write_page <- function(path, title, html, head = "", show_title = TRUE, extra_ya
   if (nzchar(extra_yaml)) yml <- c(yml, extra_yaml)
   yml <- c(yml, "---", "")
   # guard against pandoc treating raw html fences inside content
-  body <- c("```{=html}", quicklinks, html, "```", "")
+  body <- c("```{=html}", '<div class="jfr-layout"><div class="jfr-main">', html, "</div>", quicklinks, "</div>", "```", "")
   writeLines(enc2utf8(c(yml, body)), path, useBytes = TRUE)
 }
 
@@ -177,12 +176,17 @@ article_summary <- function(aid) {
       h <- galley_href(aid, g); if (is.na(h)) return("")
       sprintf('<a class="jfr-galley" href="%s"><i class="bi %s"></i>%s</a>', h, galley_icon(g$label), esc(g$label))
     }, ""), collapse = "")
+  } else if (grepl("^\\s*Editorial\\b", a$title %||% "", ignore.case = TRUE)) {
+    # editorials before 2020 are not deposited at SSOAR
+    link <- NA
+    btns <- '<span class="jfr-galley jfr-galley-disabled"><i class="bi bi-clock"></i>Temporarily not available for download</span>'
   } else {
     btns <- sprintf('<a class="jfr-galley" href="%s"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a>', link)
   }
   pages <- if (!is.null(a$pages) && !is.na(a$pages)) sprintf('<span class="pages">%s</span>', esc(a$pages)) else ""
-  sprintf('<div class="jfr-article-summary"><p class="title"><a href="%s">%s</a></p><div class="authors">%s %s</div><div>%s</div></div>',
-          link, title_html, esc(author_line(a)), pages, btns)
+  title_el <- if (is.na(link)) title_html else sprintf('<a href="%s">%s</a>', link, title_html)
+  sprintf('<div class="jfr-article-summary"><p class="title">%s</p><div class="authors">%s %s</div><div>%s</div></div>',
+          title_el, esc(author_line(a)), pages, btns)
 }
 
 # ---- issue pages ---------------------------------------------------------------
@@ -348,8 +352,27 @@ static_page("contact", "contact.qmd", "Contact",
 privacy_note <- '<div class="jfr-notice"><p class="k">This temporary website</p><p>From December 18, 2026 to January 6, 2027, the Journal of Family Research is served from this temporary website, hosted via GitHub Pages (GitHub Inc., USA). When you visit it, GitHub processes technical data such as your IP address in server logs to deliver the pages securely. This website sets no cookies and uses no tracking or analytics. There is no user registration or login on this site; the statement below refers to the regular journal system.</p></div>'
 static_page("privacy", "privacy.qmd", "Data Privacy Policy", before = privacy_note)
 
-# submit: replace the "make a new submission" hero with the shutdown notice
-submit_notice <- '<div class="jfr-notice"><p class="k">Submissions paused</p><h2>New submissions will be possible again from January 7, 2027.</h2><p>Because of the current IT security situation, the online submission system of the Journal of Family Research is offline from December 18, 2026 to January 6, 2027 (Berlin time). Please hold new submissions and resubmissions until January 7, 2027. All deadlines will, of course, be extended by the length of the shutdown.</p><p><strong>Reviewers:</strong> You may send your reports by e-mail to <a href="mailto:jfr@ifb.uni-bamberg.de">jfr@ifb.uni-bamberg.de</a>. We will enter them into the system for you.</p><p><a href="/notice.html">Read the full statement from the editor →</a></p></div>'
+# ---- statement from the editor (full text; used on home, submit and notice page) ----
+statement_body <- paste0(
+  '<p>Because of the current IT security situation, University of Bamberg IT will take the JFR\'s online system (OJS) offline from December 18, 2026, to January 6, 2027 (Berlin time). This is a precautionary measure. No JFR data has been compromised. University IT says the current threat level leaves no alternative. In addition, reduced staffing over the holidays means the system cannot be monitored as usual during this period.</p>',
+  '<h3>What this means for you</h3><ul>',
+  '<li><strong>Readers:</strong> All journal activity through the online system is paused while it is offline. This temporary website keeps our published articles accessible throughout: all articles from 2020 on, including appendices and replication files, are available here. Articles from 1989 to 2019 are linked to their full texts at the <a href="', SSOAR_JOURNAL, '">Social Science Open Access Repository (SSOAR)</a>.</li>',
+  '<li><strong>Reviewers:</strong> You may send your reports by email to <a href="mailto:jfr@ifb.uni-bamberg.de">jfr@ifb.uni-bamberg.de</a>. We will enter them into the system for you.</li>',
+  '<li><strong>Authors:</strong> Please hold new submissions and resubmissions until January 7, 2027. All deadlines will, of course, be extended by the length of the shutdown.</li></ul>',
+  '<p>We admit this is a mixed blessing. We are glad to have a university IT team that takes security this seriously, even if the timing puts a strain on our workflows. But it is also the other side of what makes JFR possible. Our non-commercial home at the University of Bamberg is exactly what allows us to be a free, diamond open access journal, independent of large publishers. We think that is worth a few quiet weeks.</p>',
+  '<p>Thank you for your patience. We wish you a restful holiday season.</p>',
+  '<p class="jfr-signature"><strong>Henriette Engelhardt-Wölfler</strong><br>Editor-in-chief of the Journal of Family Research</p>'
+)
+statement_title <- "Statement from the Editor: Temporary Shutdown of the JFR Online System"
+statement_box <- function(kicker) paste0('<div class="jfr-notice"><p class="k">', kicker, '</p><h2>', statement_title,
+  ' (December 18, 2026, to January 6, 2027, Berlin time)</h2>', statement_body, '</div>')
+
+write_page("notice.qmd", statement_title, paste0(breadcrumb(c("Statement from the Editor")),
+  '<h1 class="jfr-page-title">', statement_title, '</h1><p class="text-muted">December 18, 2026, to January 6, 2027, Berlin time</p>',
+  '<div class="jfr-statement">', statement_body, '</div>'), show_title = FALSE)
+
+# submit: replace the "make a new submission" hero with the full statement
+submit_notice <- statement_box("Submissions paused until January 7, 2027")
 static_page("submit", "submit.qmd", "Submit", before = submit_notice, node_fun = function(p) {
   hero <- xml_find_first(p, "./div[1]")
   if (!inherits(hero, "xml_missing") && grepl("submission", xml_text(hero), ignore.case = TRUE)) xml_remove(hero)
@@ -368,7 +391,7 @@ for (p in xml_find_all(home, ".//p")) {
   if (grepl("^\\s*Every article since 1989 is freely available", t))
     xml_text(p) <- "Every article since 1989 is freely available. Articles from 2020 on are hosted here; earlier volumes are available via SSOAR."
 }
-home_notice <- '<div class="jfr-notice"><p class="k">Temporary website · December 18, 2026 – January 6, 2027</p><h2>Statement from the Editor: Temporary Shutdown of the JFR Online System</h2><p>Because of the current IT security situation, University of Bamberg IT will take the JFR\'s online system (OJS) offline from December 18, 2026, to January 6, 2027 (Berlin time). This is a precautionary measure. No JFR data has been compromised. <strong>You are viewing a temporary website</strong> that keeps all our published articles accessible in the meantime.</p><p><strong>Authors:</strong> please hold new submissions and resubmissions until January 7, 2027. <strong>Reviewers:</strong> please send your reports to <a href="mailto:jfr@ifb.uni-bamberg.de">jfr@ifb.uni-bamberg.de</a>.</p><p><a href="/notice.html"><strong>Read the full statement →</strong></a></p></div>'
+home_notice <- statement_box("You are viewing a temporary website")
 write_page("index.qmd", "Journal of Family Research", paste(home_notice, inner_html(home), sep = "\n"), show_title = FALSE)
 
 # ---- archive -------------------------------------------------------------------

@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 10 No. 1 (1998)</nav>
 <h1>Vol. 10 No. 1 (1998)</h1>
 <div class="jfr-issue-meta">
@@ -28,5 +18,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Gro%C3%9Fmutterschaft%20im%20Mehrgenerationenzusammenhang%3A%20eine%20empirische%20Untersuchung%20aus%20der%20Perspektive%20von%20Gro%C3%9Fm%C3%BCttern%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Großmutterschaft im Mehrgenerationenzusammenhang: eine empirische Untersuchung aus der Perspektive von Großmüttern: Grandmotherhood in a multi-generational context: an empirical study from the perspective of grandmothers</a></p><div class="authors">Ingrid Herlyn, Bianca Lehmann <span class="pages">p. 27-45</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Gro%C3%9Fmutterschaft%20im%20Mehrgenerationenzusammenhang%3A%20eine%20empirische%20Untersuchung%20aus%20der%20Perspektive%20von%20Gro%C3%9Fm%C3%BCttern%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Welche%20Partnerschaften%20scheitern%3F%20Pr%C3%A4diktoren%20der%20Instabilit%C3%A4t%20von%20Ehen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Welche Partnerschaften scheitern? Prädiktoren der Instabilität von Ehen: What partnerships fail? Predictors of the instability of marriage</a></p><div class="authors">Doris Rosenkranz, Harald Rost <span class="pages">p. 47-69</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Welche%20Partnerschaften%20scheitern%3F%20Pr%C3%A4diktoren%20der%20Instabilit%C3%A4t%20von%20Ehen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Haushalt%20und%20Haushalten%20in%20Ostdeutschland%3A%20zwischen%20Anpassung%20und%20aktiver%20Gestaltung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Haushalt und Haushalten in Ostdeutschland: zwischen Anpassung und aktiver Gestaltung: Budgets and households in east Germany: between adaptation and active organization</a></p><div class="authors">Annett Schultz <span class="pages">p. 71-93</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Haushalt%20und%20Haushalten%20in%20Ostdeutschland%3A%20zwischen%20Anpassung%20und%20aktiver%20Gestaltung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

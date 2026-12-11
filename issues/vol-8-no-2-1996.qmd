@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 8 No. 2 (1996)</nav>
 <h1>Vol. 8 No. 2 (1996)</h1>
 <div class="jfr-issue-meta">
@@ -29,5 +19,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Anmerkungen%20zu%20%27Rational%20oder%20defizit%C3%A4r%3F%20Zur%20Bestimmung%20eines%20familienpolitischen%20Grenznutzens%20-%20eine%20Kritik%20am%205.%20Familienbericht%27%20von%20S.%20Lewandowski%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Anmerkungen zu 'Rational oder defizitär? Zur Bestimmung eines familienpolitischen Grenznutzens - eine Kritik am 5. Familienbericht' von S. Lewandowski: Comments on 'rational or deficitary? Determination of a marginal family policy utility - a criticism of the 5th Family Report' by S. Lewandowski</a></p><div class="authors">Andreas Netzler <span class="pages">p. 52-58</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Anmerkungen%20zu%20%27Rational%20oder%20defizit%C3%A4r%3F%20Zur%20Bestimmung%20eines%20familienpolitischen%20Grenznutzens%20-%20eine%20Kritik%20am%205.%20Familienbericht%27%20von%20S.%20Lewandowski%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Freizeitnetze%20von%20Singles%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Freizeitnetze von Singles: Recreational networks of singles</a></p><div class="authors">Elisabeth Schlemmer <span class="pages">p. 59-72</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Freizeitnetze%20von%20Singles%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Zur%20Bedeutung%20des%20subjektiven%20Erlebens%20der%20Familienangeh%C3%B6rigen%20schizophrener%20Patienten%20f%C3%BCr%20ihr%20Interaktionsverhalten%20dem%20Patienten%20gegen%C3%BCber%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Zur Bedeutung des subjektiven Erlebens der Familienangehörigen schizophrener Patienten für ihr Interaktionsverhalten dem Patienten gegenüber</a></p><div class="authors">A. Stricker, H. Schulze Mönking, G. Buchkremer <span class="pages">p. 73-80</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Zur%20Bedeutung%20des%20subjektiven%20Erlebens%20der%20Familienangeh%C3%B6rigen%20schizophrener%20Patienten%20f%C3%BCr%20ihr%20Interaktionsverhalten%20dem%20Patienten%20gegen%C3%BCber%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

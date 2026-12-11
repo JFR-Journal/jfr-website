@@ -40,7 +40,7 @@ body { background: #fff; }
 }
 
 /* ---- Announcement (temporary site notice) ---- */
-.quarto-announcement {
+#quarto-announcement {
   background: #fff4e0 !important;
   color: #3d2a00 !important;
   border-bottom: 3px solid $jfr-orange;
@@ -155,10 +155,114 @@ details.jfr-decade { border: 1px solid #dde3ea; border-radius: 6px; padding: 0.7
   p { margin: 0 0 0.5rem; }
 }
 
-/* ---- Footer ---- */
-.nav-footer { background: #ddd; }
+/* ---- Footer: grey band, content aligned with the main column ---- */
+footer.footer { background: #ddd; border-top: 0; }
+.nav-footer { background: #ddd; border-top: 0; max-width: none; margin: 0; padding: 2rem 1rem; justify-content: flex-start; }
+.nav-footer .nav-footer-left { flex: 1 1 auto; text-align: left; }
+.nav-footer .nav-footer-center, .nav-footer .nav-footer-right { display: none; }
 .jfr-footer { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; text-align: left;
   p { margin: 0 0 6px; font-size: 14px; }
   .jfr-footer-note { color: rgba(0, 0, 0, 0.6); font-size: 13px; }
 }
 .jfr-footer-logo { display: block; height: 56px; width: auto; }
+
+/* ---- Unavailable items, statement ---- */
+.jfr-galley-disabled { border-color: #b8c2cc; color: #5b6673; cursor: default;
+  &:hover { background: transparent; color: #5b6673; } }
+.jfr-notice h3, .jfr-statement h3 { font-size: 1.1rem; margin: 1rem 0 0.5rem; color: $jfr-blue; }
+.jfr-notice ul, .jfr-statement ul { padding-left: 1.2rem; margin-bottom: 0.8rem; }
+.jfr-notice li, .jfr-statement li { margin-bottom: 0.4rem; }
+.jfr-statement p, .jfr-statement li { line-height: 1.7; }
+.jfr-signature { margin-top: 1rem; }
+/* =====================================================================
+   Fixed, centred container shared by header, banner, content and footer
+   (mirrors the OJS default theme: 860px content + 300px sidebar)
+   ===================================================================== */
+$jfr-container: 1160px;
+
+#quarto-header .navbar-container,
+#quarto-announcement .quarto-announcement-content,
+#quarto-content,
+.nav-footer {
+  width: 100%;
+  max-width: $jfr-container;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+#quarto-header .navbar { padding-left: 15px; padding-right: 15px; }
+#quarto-header .navbar-container { padding-left: 0 !important; padding-right: 0 !important; }
+#quarto-header .navbar-brand-container { padding-left: 0; margin-left: 0; }
+#quarto-header .navbar-nav .nav-item:first-child .nav-link { padding-left: 0; }
+
+#quarto-announcement { justify-content: center; padding-left: 15px; padding-right: 15px; }
+
+/* content: no Quarto grid, our own two-column layout */
+#quarto-content { display: block !important; padding: 0 15px; }
+#quarto-content > #quarto-sidebar,
+#quarto-content > #quarto-margin-sidebar,
+#quarto-sidebar-glass { display: none !important; }
+main.content { display: block !important; width: 100%; max-width: none; margin: 0 !important; padding: 0 !important; }
+#title-block-header { display: none; }
+
+.jfr-layout { display: flex; align-items: flex-start; }
+.jfr-main {
+  flex: 0 0 860px; max-width: 860px; min-width: 0;
+  border-left: 1px solid #ddd; border-right: 1px solid #ddd;
+  padding: 2.143rem 2.143rem 3rem;
+  min-height: 60vh;
+}
+.jfr-sidebar { flex: 0 0 300px; max-width: 300px; padding: 2.143rem 0 2rem 2.143rem; }
+.jfr-sidebar .jfr-quicklinks { margin-top: 0; }
+
+@media (max-width: 1189.98px) {
+  .jfr-main { flex: 1 1 auto; max-width: none; }
+  .jfr-sidebar { flex: 0 0 260px; }
+}
+@media (max-width: 991.98px) {
+  .jfr-layout { display: block; }
+  .jfr-main { border-left: 0; border-right: 0; padding: 1.5rem 0; }
+  .jfr-sidebar { max-width: none; padding: 0 0 2rem; }
+}
+
+/* footer: grey band, content starts at the container edge */
+footer.footer { background: #ddd; }
+.nav-footer { padding: 2.143rem 15px !important; }
+
+/* Quarto adds grid classes to our wrappers; force our flex layout */
+.jfr-layout.page-columns, .jfr-layout { display: flex !important; grid-template-columns: none !important; }
+.jfr-layout > * { grid-column: auto !important; }
+@media (min-width: 1190px) {
+  #quarto-content { padding-left: 0; padding-right: 0; }
+  .nav-footer { padding-left: 0 !important; padding-right: 0 !important; }
+}
+@media (max-width: 991.98px) {
+  .jfr-layout.page-columns, .jfr-layout { display: block !important; }
+}
+
+/* banner text aligned with the container as well */
+#quarto-announcement {
+  padding-left: max(15px, calc((100% - #{$jfr-container}) / 2)) !important;
+  padding-right: max(15px, calc((100% - #{$jfr-container}) / 2)) !important;
+  justify-content: flex-start !important;
+}
+#quarto-announcement .quarto-announcement-content { max-width: none; margin: 0 !important; }
+#quarto-announcement .quarto-announcement-icon { padding-left: 0; }
+
+#quarto-announcement { display: flex; align-items: flex-start; gap: 0.5rem; margin: 0; border-radius: 0;
+  background: #fff4e0; color: #3d2a00; border: 0; border-bottom: 3px solid $jfr-orange; font-size: 1rem; }
+#quarto-announcement p { margin: 0; }
+#quarto-announcement a { color: $jfr-blue; font-weight: 700; }
+/* Header, banner and footer end on the right where the main column ends
+   (the sidebar column stays free), as in the OJS theme. */
+$jfr-sidebar-wide: 300px;   // >= 1190px
+$jfr-sidebar-mid: 260px;    // 992px - 1189px
+@media (min-width: 1190px) {
+  #quarto-header .navbar-container { padding-right: $jfr-sidebar-wide !important; }
+  .nav-footer { padding-right: $jfr-sidebar-wide !important; }
+  #quarto-announcement { padding-right: calc((100% - #{$jfr-container}) / 2 + #{$jfr-sidebar-wide}) !important; }
+}
+@media (min-width: 992px) and (max-width: 1189.98px) {
+  #quarto-header .navbar-container { padding-right: $jfr-sidebar-mid !important; }
+  .nav-footer { padding-right: calc(15px + #{$jfr-sidebar-mid}) !important; }
+  #quarto-announcement { padding-right: calc(15px + #{$jfr-sidebar-mid}) !important; }
+}

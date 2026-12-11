@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 32 No. 2 (2020): Parental work and family/child well-being</nav>
 <h1>Vol. 32 No. 2 (2020): Parental work and family/child well-being</h1>
 <div class="jfr-issue-meta">
@@ -35,5 +25,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-366/">Maternal employment dynamics and childhood overweight: Evidence from Germany</a></p><div class="authors">Michael Kühhirt <span class="pages">307-329</span></div><div><a class="jfr-galley" href="/articles/jfr-366/files/schulz_307_kuehhirt_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-371/">Parents’ nonstandard work schedules and children’s social and emotional wellbeing: A mixed-methods analysis in Germany</a></p><div class="authors">Jianghong Li, Heike Ohlbrecht, Matthias Pollmann-Schult, Filip Elias Habib <span class="pages">330-356</span></div><div><a class="jfr-galley" href="/articles/jfr-371/files/schulz_330_li_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-370/">Parental commuting and child well-being in Germany</a></p><div class="authors">Christine Borowsky, Sonja Drobnič, Michael Feldhaus <span class="pages">357-392</span></div><div><a class="jfr-galley" href="/articles/jfr-370/files/schulz_357_borowsky_2020_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

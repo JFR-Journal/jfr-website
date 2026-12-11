@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 1 No. 3 (1989)</nav>
 <h1>Vol. 1 No. 3 (1989)</h1>
 <div class="jfr-issue-meta">
@@ -28,5 +18,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22In%20welchen%20Familien%20wachsen%20unsere%20Kinder%20auf%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">In welchen Familien wachsen unsere Kinder auf?: What sort of families do our children grow up in?</a></p><div class="authors">Karl Schwarz <span class="pages">p. 27-48</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22In%20welchen%20Familien%20wachsen%20unsere%20Kinder%20auf%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Erwerbst%C3%A4tigkeit%20t%C3%BCrkischer%20und%20deutscher%20M%C3%BCtter%20in%20unterschiedlichen%20Familiensituationen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Erwerbstätigkeit türkischer und deutscher Mütter in unterschiedlichen Familiensituationen: Gainful employment of Turkish and German mothers in different family situations</a></p><div class="authors">Karin-Susanne Eichentopf <span class="pages">p. 49-71</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Erwerbst%C3%A4tigkeit%20t%C3%BCrkischer%20und%20deutscher%20M%C3%BCtter%20in%20unterschiedlichen%20Familiensituationen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Pflicht%20und%20Neigung%3A%20Intergenerationelle%20Beziehungen%20zwischen%20Erwachsenen%20und%20ihren%20alten%20Eltern%3A%20Ergebnisse%20einer%20Studie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Pflicht und Neigung: Intergenerationelle Beziehungen zwischen Erwachsenen und ihren alten Eltern: Ergebnisse einer Studie: Obligation and inclination: inter-generation relationships between adults and their old parents: results of a study</a></p><div class="authors">Yvonne Schütze <span class="pages">p. 72-102</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Pflicht%20und%20Neigung%3A%20Intergenerationelle%20Beziehungen%20zwischen%20Erwachsenen%20und%20ihren%20alten%20Eltern%3A%20Ergebnisse%20einer%20Studie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

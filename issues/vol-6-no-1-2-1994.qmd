@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 6 No. 1/2 (1994)</nav>
 <h1>Vol. 6 No. 1/2 (1994)</h1>
 <div class="jfr-issue-meta">
@@ -30,5 +20,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Familialer%20R%C3%BCckhalt%20von%20Kindern%20und%20Jugendlichen%20im%20Kontext%20der%20Folgen%20ver%C3%A4nderter%20Strukturen%20von%20Familie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Familialer Rückhalt von Kindern und Jugendlichen im Kontext der Folgen veränderter Strukturen von Familie: Family support for children and adolescents within the context of the consequences of changed family structures</a></p><div class="authors">Christian Palentien <span class="pages">p. 64-79</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Familialer%20R%C3%BCckhalt%20von%20Kindern%20und%20Jugendlichen%20im%20Kontext%20der%20Folgen%20ver%C3%A4nderter%20Strukturen%20von%20Familie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Rolleneinstellungen%2C%20Einstellungen%20zum%20Wert%20von%20Kindern%20und%20die%20eheliche%20Zufriedenheit%20beim%20%C3%9Cbergang%20zur%20Elternschaft%20in%20Korea%3A%20eine%20Fragebogenuntersuchung%20zur%20Bedeutung%20von%20Einstellungsvariablen%20f%C3%BCr%20die%20Familienentwicklung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Rolleneinstellungen, Einstellungen zum Wert von Kindern und die eheliche Zufriedenheit beim Übergang zur Elternschaft in Korea: eine Fragebogenuntersuchung zur Bedeutung von Einstellungsvariablen für die Familienentwicklung: Role attitudes, attitudes to the value of children and marital satisfaction during transition to parenthood in Korea: a questionnaire-based survey on the meaning of attitude variables for family development</a></p><div class="authors">Myong-Suk Yang, Horst Nickel, Claudia Quaiser, Jürgen Vetter <span class="pages">p. 80-94</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Rolleneinstellungen%2C%20Einstellungen%20zum%20Wert%20von%20Kindern%20und%20die%20eheliche%20Zufriedenheit%20beim%20%C3%9Cbergang%20zur%20Elternschaft%20in%20Korea%3A%20eine%20Fragebogenuntersuchung%20zur%20Bedeutung%20von%20Einstellungsvariablen%20f%C3%BCr%20die%20Familienentwicklung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Leistungen%20an%20Familien%20mit%20Kindern%20im%20internationalen%20Vergleich%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Leistungen an Familien mit Kindern im internationalen Vergleich: An international comparison of benefits paid to families with children</a></p><div class="authors">Jochen Clasen <span class="pages">p. 95-101</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Leistungen%20an%20Familien%20mit%20Kindern%20im%20internationalen%20Vergleich%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

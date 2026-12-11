@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 13 No. 3 (2001)</nav>
 <h1>Vol. 13 No. 3 (2001)</h1>
 <div class="jfr-issue-meta">
@@ -28,5 +18,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Familiale%20Erziehung%20und%20Gewalterfahrungen%3A%20Hintergr%C3%BCnde%20und%20Folgen%20der%20Viktimisierung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Familiale Erziehung und Gewalterfahrungen: Hintergründe und Folgen der Viktimisierung: Family socialisation and experience of violence: factors and consequences of victimisation</a></p><div class="authors">Jürgen Mansel <span class="pages">p. 26-51</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Familiale%20Erziehung%20und%20Gewalterfahrungen%3A%20Hintergr%C3%BCnde%20und%20Folgen%20der%20Viktimisierung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Neue%20Befunde%20zur%20Pluralit%C3%A4t%20der%20Lebensformen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Neue Befunde zur Pluralität der Lebensformen: New results on the plurality of living arrangements</a></p><div class="authors">Michael Wagner, Gabriele Franzmann, Johannes Stauder <span class="pages">p. 52-73</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Neue%20Befunde%20zur%20Pluralit%C3%A4t%20der%20Lebensformen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Ehebeziehungen%3A%20eine%20Typologie%20auf%20Basis%20von%20Paarklima-Skalen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Ehebeziehungen: eine Typologie auf Basis von Paarklima-Skalen: Marital relationships: a typology based on the 'Partnership-Climate Scale'</a></p><div class="authors">Eva Wunderer, Klaus A. Schneewind, Christina Grandegger, Gabi Schmid <span class="pages">p. 74-95</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Ehebeziehungen%3A%20eine%20Typologie%20auf%20Basis%20von%20Paarklima-Skalen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

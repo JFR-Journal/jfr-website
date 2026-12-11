@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 19 No. 2 (2007)</nav>
 <h1>Vol. 19 No. 2 (2007)</h1>
 <div class="jfr-issue-meta">
@@ -25,12 +15,24 @@ include-in-header:
 </div>
 <div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
 <h2 class="jfr-section-heading">Articles</h2>
-<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Editorial</a></p><div class="authors">Hans-Peter Blossfeld, Kurt P. Bierschock <span class="pages">p. 137-138</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title">Editorial</p><div class="authors">Hans-Peter Blossfeld, Kurt P. Bierschock <span class="pages">p. 137-138</span></div><div><span class="jfr-galley jfr-galley-disabled"><i class="bi bi-clock"></i>Temporarily not available for download</span></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22She%E2%80%99s%20single%2C%20so%20what%3F%20How%20are%20singles%20perceived%20compared%20with%20people%20who%20are%20married%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">She’s single, so what? How are singles perceived compared with people who are married?: Sie ist Single …, na und? Wie werden Singles im Vergleich zu verheirateten Personen wahrgenommen?</a></p><div class="authors">Janine Hertel, Astrid Schütz, Bella M. DePaulo, Wendy L. Morris, Tanja S. Stucke <span class="pages">p. 139-158</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22She%E2%80%99s%20single%2C%20so%20what%3F%20How%20are%20singles%20perceived%20compared%20with%20people%20who%20are%20married%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Zeitverwendung%20und%20Arbeitsteilung%20in%20Paarhaushalten%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Zeitverwendung und Arbeitsteilung in Paarhaushalten: Time use and the household division of labour</a></p><div class="authors">Klaus Haberkern <span class="pages">p. 159-185</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Zeitverwendung%20und%20Arbeitsteilung%20in%20Paarhaushalten%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Familiensoziologische%20Analysepotenziale%20des%20Mikrozensus%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Familiensoziologische Analysepotenziale des Mikrozensus: Possibilities for family research with the German Microcensus</a></p><div class="authors">Andrea Lengerer, Andrea Janßen, Jeanette Bohr <span class="pages">p. 186-209</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Familiensoziologische%20Analysepotenziale%20des%20Mikrozensus%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Der%20Kinderwunsch%20von%20Kinderlosen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Der Kinderwunsch von Kinderlosen: Fertility intentions of childless persons</a></p><div class="authors">Kerstin Ruckdeschel <span class="pages">p. 210-230</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Der%20Kinderwunsch%20von%20Kinderlosen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Wirksamkeitsforschung%20von%20systemischer%20Therapie%2FFamilientherapie%3A%20Zeitbezogene%20Trends%20und%20Unterschiede%20in%20der%20Qualit%C3%A4t%20von%20Studien%20zu%20verschiedenen%20Behandlungsmodellen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die Wirksamkeitsforschung von systemischer Therapie/Familientherapie: Zeitbezogene Trends und Unterschiede in der Qualität von Studien zu verschiedenen Behandlungsmodellen: Efficacy research of systemic therapy/family therapy: historic trends and differences in the quality of studies of different therapy models</a></p><div class="authors">Inge Seiffge-Krenke, Stefan Beher, Christian Skaletz <span class="pages">p. 231-246</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Wirksamkeitsforschung%20von%20systemischer%20Therapie%2FFamilientherapie%3A%20Zeitbezogene%20Trends%20und%20Unterschiede%20in%20der%20Qualit%C3%A4t%20von%20Studien%20zu%20verschiedenen%20Behandlungsmodellen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22ifb-Mitteilungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">ifb-Mitteilungen</a></p><div class="authors">ifb-Team <span class="pages">p. 247-249</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22ifb-Mitteilungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

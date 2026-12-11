@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 14 No. 2 (2002)</nav>
 <h1>Vol. 14 No. 2 (2002)</h1>
 <div class="jfr-issue-meta">
@@ -30,5 +20,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Ein%20bedeutsamer%20Schritt%20auf%20dem%20Wege%20zu%20einer%20eigenst%C3%A4ndigen%20Fachdisziplin%20Familienwissenschaft%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Ein bedeutsamer Schritt auf dem Wege zu einer eigenständigen Fachdisziplin Familienwissenschaft</a></p><div class="authors">Max Wingen <span class="pages">p. 167-171</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Ein%20bedeutsamer%20Schritt%20auf%20dem%20Wege%20zu%20einer%20eigenst%C3%A4ndigen%20Fachdisziplin%20Familienwissenschaft%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Anerkennung%20von%20Kindererziehung%20im%20Rentensystem%3A%20parteiideologische%20Konfliktlinien%20am%20Beispiel%20%C3%96sterreichs%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die Anerkennung von Kindererziehung im Rentensystem: parteiideologische Konfliktlinien am Beispiel Österreichs: Recognition of child rearing in the pension plan: conflict among political parties' ideologies in Austria</a></p><div class="authors">Sigrid Leitner <span class="pages">p. 172-193</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Anerkennung%20von%20Kindererziehung%20im%20Rentensystem%3A%20parteiideologische%20Konfliktlinien%20am%20Beispiel%20%C3%96sterreichs%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Alleinerziehende%20im%20Gender-Diskurs%3A%20Unterschiede%20oder%20Gemeinsamkeiten%20bei%20M%C3%BCttern%20und%20V%C3%A4tern%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Alleinerziehende im Gender-Diskurs: Unterschiede oder Gemeinsamkeiten bei Müttern und Vätern?: Single parents in the gender discourse: what do mothers and fathers have in common and where do they differ?</a></p><div class="authors">Veronika Hammer <span class="pages">p. 194-207</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Alleinerziehende%20im%20Gender-Diskurs%3A%20Unterschiede%20oder%20Gemeinsamkeiten%20bei%20M%C3%BCttern%20und%20V%C3%A4tern%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 4 No. 1 (1992)</nav>
 <h1>Vol. 4 No. 1 (1992)</h1>
 <div class="jfr-issue-meta">
@@ -28,5 +18,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Psychisch%20auff%C3%A4llige%20Eltern%3A%20Risiken%20f%C3%BCr%20die%20kindliche%20Entwicklung%20im%20S%C3%A4uglings-%20und%20Kleinkindalter%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Psychisch auffällige Eltern: Risiken für die kindliche Entwicklung im Säuglings- und Kleinkindalter?: Parents with psychical problems: risks for the development of children during babyhood and infancy?</a></p><div class="authors">Manfred Laucht, Günter Esser, Martin H. Schmidt <span class="pages">p. 22-48</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Psychisch%20auff%C3%A4llige%20Eltern%3A%20Risiken%20f%C3%BCr%20die%20kindliche%20Entwicklung%20im%20S%C3%A4uglings-%20und%20Kleinkindalter%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Familiale%20Konflikte%20und%20ihre%20Auswirkungen%20auf%20die%20psychosoziale%20Befindlichkeit%20von%20Jugendlichen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Familiale Konflikte und ihre Auswirkungen auf die psychosoziale Befindlichkeit von Jugendlichen: Family conflicts and their impacts on the psychosocial state of adolescents</a></p><div class="authors">Jürgen Mansel <span class="pages">p. 49-88</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Familiale%20Konflikte%20und%20ihre%20Auswirkungen%20auf%20die%20psychosoziale%20Befindlichkeit%20von%20Jugendlichen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Formen%20der%20Familiengr%C3%BCndung%20in%20Deutschland%20%28altes%20Bundesgebiet%29%20und%20in%20der%20Schweiz%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Formen der Familiengründung in Deutschland (altes Bundesgebiet) und in der Schweiz</a></p><div class="authors">Karl Schwarz <span class="pages">p. 89-92</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Formen%20der%20Familiengr%C3%BCndung%20in%20Deutschland%20%28altes%20Bundesgebiet%29%20und%20in%20der%20Schweiz%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

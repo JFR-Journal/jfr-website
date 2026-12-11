@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 4 No. 3 (1992)</nav>
 <h1>Vol. 4 No. 3 (1992)</h1>
 <div class="jfr-issue-meta">
@@ -29,5 +19,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Sozialmedizinische%20Aspekte%20der%20familienbegleitenden%20Betreuung%20von%20Kindern%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Sozialmedizinische Aspekte der familienbegleitenden Betreuung von Kindern: Social medicine aspects of family-accompanying care of children</a></p><div class="authors">Karin Reis <span class="pages">p. 238-247</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Sozialmedizinische%20Aspekte%20der%20familienbegleitenden%20Betreuung%20von%20Kindern%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Geburtenentwicklung%20und%20Familienpolitik%20in%20der%20%28fr%C3%BCheren%29%20DDR%3A%20Beispiel%20einer%20pronatalistischen%20Politik%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Geburtenentwicklung und Familienpolitik in der (früheren) DDR: Beispiel einer pronatalistischen Politik: Birth trends and family policy in the (former) GDR: example of a pronatalistic policy</a></p><div class="authors">Karl Schwarz <span class="pages">p. 248-262</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Geburtenentwicklung%20und%20Familienpolitik%20in%20der%20%28fr%C3%BCheren%29%20DDR%3A%20Beispiel%20einer%20pronatalistischen%20Politik%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Zur%20Situation%20von%20Scheidungsfamilien%20in%20der%20DDR%3A%20ausgew%C3%A4hlte%20Ergebnisse%20einer%20Pilotstudie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Zur Situation von Scheidungsfamilien in der DDR: ausgewählte Ergebnisse einer Pilotstudie: The situation of divorce families in the GDR: selected results of a pilot study</a></p><div class="authors">Dietmar Sturzbrecher <span class="pages">p. 263-272</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Zur%20Situation%20von%20Scheidungsfamilien%20in%20der%20DDR%3A%20ausgew%C3%A4hlte%20Ergebnisse%20einer%20Pilotstudie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

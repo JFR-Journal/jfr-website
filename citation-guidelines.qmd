@@ -3,17 +3,7 @@ pagetitle: "Citation and reference guidelines"
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span>Citation and reference guidelines</nav>
 <h1 class="jfr-page-title">Citation and reference guidelines</h1>
 <p>Authors need to provide citations and references according to the following guidelines. Please contact the Editorial Office in case of questions: <a href="mailto:jfr@ifb.uni-bamberg.de">jfr@ifb.uni-bamberg.de</a>.</p>
@@ -48,5 +38,17 @@ pagetitle: "Citation and reference guidelines"
 <p>The title of the journal prior to 2020 was <em>Zeitschrift für Familienforschung | Journal of Family Research</em>, and prior to 2003 <em>Zeitschrift für Familienforschung</em>; from 2020 onward it has been <em>Journal of Family Research</em>.</p>
 <hr>
 <p><strong>Transparency note:</strong> These citation and reference guidelines are pretty much identical to those of our esteemed fellow journal, the "Journal of Marriage and Family" (verision of July 2020; <a href="https://www.ncfr.org/jmf/submit-jmf/jmf-style-guide">https://www.ncfr.org/jmf/submit-jmf/jmf-style-guide</a>).</p>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

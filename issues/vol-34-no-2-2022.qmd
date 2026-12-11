@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 34 No. 2 (2022)</nav>
 <h1>Vol. 34 No. 2 (2022)</h1>
 <div class="jfr-issue-meta">
@@ -34,5 +24,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-776/">Parents' nonstandard work schedules and parents' perception of adolescent social and emotional wellbeing</a></p><div class="authors">Jianghong Li, Hannah Kenyon Lair, Jakob Schӓfer, Garth Kendall <span class="pages">782-801</span></div><div><a class="jfr-galley" href="/articles/jfr-776/files/edoff_8_Li_et_al_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-783/">Kinship, inter- and intraethnic social networks and refugees' division of housework</a></p><div class="authors">Yuliya Kosyakova, Nevena Kulic <span class="pages">802-822</span></div><div><a class="jfr-galley" href="/articles/jfr-783/files/edoff_9_Kosyakova_Kulic_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-767/">Parental repartnering and child well-being: What role does coresidence play?</a></p><div class="authors">Jana Kuhlemann, Sandra Krapf <span class="pages">823-846</span></div><div><a class="jfr-galley" href="/articles/jfr-767/files/edoff_10_Kuhlemann_Krapf_jfr_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

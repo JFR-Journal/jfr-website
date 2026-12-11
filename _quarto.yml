@@ -82,7 +82,7 @@ format:
       - assets/fonts.css
       - assets/fontawesome/fontawesome.css
     toc: false
-    page-layout: article
+    page-layout: full
     anchor-sections: false
     html-table-processing: none
     smooth-scroll: true

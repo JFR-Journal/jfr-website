@@ -3,17 +3,7 @@ pagetitle: "Publication policy"
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span>Publication policy</nav>
 <h1 class="jfr-page-title">Publication policy</h1>
 <div style="margin: 0 0 8px; padding: 12px 16px; border: 1px solid #dde3ea; border-radius: 6px;">
@@ -158,6 +148,18 @@ pagetitle: "Publication policy"
 <p style="margin: 0 0 0px; font-size: 15px; line-height: 1.6;">Submissions will not be rejected solely for including AI-generated content, provided it was used consistently with the guidelines provided above and properly disclosed. However, if editors or reviewers suspect that AI use was inconsistent with the rules of the Journal of Family Research, they should notify the editorial office. Such concerns, including those arising post-publication, will be investigated in line with the Journal of Family Research's <a title="Go to JFR's ethical statement..." href="/ethics-statement.html">internal procedures</a>.</p>
 <div style="margin: 40px 0 0; padding: 14px 18px; background: #f4f7fa; border-radius: 6px;">
 <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #3d4752;"><span class="fa fa-info-circle" aria-hidden="true"> </span> The AI policy was adapted from the respective guidelines of, and courtesy of, our esteemed colleagues at <a title="Go to the website of Demographic Research..." href="https://www.demographic-research.org/">Demographic Research</a>: <a href="https://www.demographic-research.org/authors/submissionguidelines#ArtificialIntelligence">https://www.demographic-research.org/authors/submissionguidelines#ArtificialIntelligence</a> (accessed January 7, 2026). It was revised on November 25, 2026, and will be reviewed as needed for accuracy, integrity, and disciplinary standards.</p>
+</div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
 </div>
 ```
 

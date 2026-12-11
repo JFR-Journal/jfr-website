@@ -3,17 +3,7 @@ pagetitle: "Special Collections"
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span>Special Collections</nav>
 <h1 class="jfr-page-title">Special Collections</h1>
 <div style="padding: 8px 0 24px; margin: 0 0 28px; border-bottom: 1px solid #dde3ea;">
@@ -59,6 +49,18 @@ pagetitle: "Special Collections"
 <div style="margin: 28px 0 8px; padding: 18px 20px; border: 1px dashed #c9d8e8; border-radius: 6px;">
 <p style="margin: 0 0 4px; font-size: 16px; font-weight: bold; color: #00457d;"><span class="fa fa-archive" aria-hidden="true"> </span> Looking for earlier special issues?</p>
 <p style="margin: 0; font-size: 14px; line-height: 1.5;">Before 2023, thematic research appeared in special issues – from <em>Online dating</em> to <em>Child poverty in Europe</em>. You find them with their titles in the <a href="/archive.html">archive</a>.</p>
+</div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
 </div>
 ```
 

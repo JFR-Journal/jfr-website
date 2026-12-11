@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 17 No. 1 (2005)</nav>
 <h1>Vol. 17 No. 1 (2005)</h1>
 <div class="jfr-issue-meta">
@@ -32,5 +22,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Neue%20V%C3%A4ter%20-%20Anspruch%20und%20Realit%C3%A4t%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Neue Väter - Anspruch und Realität: New fathers - claim and reality</a></p><div class="authors">Rotraut Oberndorfer, Harald Rost <span class="pages">p. 50-65</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Neue%20V%C3%A4ter%20-%20Anspruch%20und%20Realit%C3%A4t%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Betriebliche%20und%20politische%20Hindernisse%20engagierter%20Vaterschaft%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Betriebliche und politische Hindernisse engagierter Vaterschaft: Professional and political impediments to committed fatherhood</a></p><div class="authors">Thomas Gesterkamp <span class="pages">p. 66-75</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Betriebliche%20und%20politische%20Hindernisse%20engagierter%20Vaterschaft%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20wei%C3%9Fen%20Flecken%20in%20der%20Diskussion%20%E2%80%9Czur%20neuen%20Vaterrolle%E2%80%9D%20-%20Folgerungen%20aus%20dem%20gegenw%C3%A4rtigen%20Forschungsstand%20in%20Deutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die weißen Flecken in der Diskussion “zur neuen Vaterrolle” - Folgerungen aus dem gegenwärtigen Forschungsstand in Deutschland: The white spots in the discussion on the “new role of the father” - conclusions from the current state of research in Germany</a></p><div class="authors">Gudrun Cyprian <span class="pages">p. 76-79</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20wei%C3%9Fen%20Flecken%20in%20der%20Diskussion%20%E2%80%9Czur%20neuen%20Vaterrolle%E2%80%9D%20-%20Folgerungen%20aus%20dem%20gegenw%C3%A4rtigen%20Forschungsstand%20in%20Deutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 1 No. 1 (1989)</nav>
 <h1>Vol. 1 No. 1 (1989)</h1>
 <div class="jfr-issue-meta">
@@ -31,5 +21,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Theorien%20und%20Ergebnisse%20der%20Familienforschung%20in%20Lehre%20und%20Ausbildung%3A%20Vor%C3%BCberlegungen%20und%20Einf%C3%BChrung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Theorien und Ergebnisse der Familienforschung in Lehre und Ausbildung: Vorüberlegungen und Einführung: Theories and results of family research in apprenticeships and training: preliminary considerations and introduction</a></p><div class="authors">Wassilios E. Fthenakis, Hans-Rainer Kunze <span class="pages">p. 68-89</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Theorien%20und%20Ergebnisse%20der%20Familienforschung%20in%20Lehre%20und%20Ausbildung%3A%20Vor%C3%BCberlegungen%20und%20Einf%C3%BChrung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Zum%20Konzept%20einer%20Ausbildung%20in%20%27Familienpsychologie%27%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Zum Konzept einer Ausbildung in 'Familienpsychologie': On the concept of training in 'family psychology'</a></p><div class="authors">Ulrich Schmidt-Denter <span class="pages">p. 90-101</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Zum%20Konzept%20einer%20Ausbildung%20in%20%27Familienpsychologie%27%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22%22Lehre%20und%20Ausbildung%20im%20Themenbereich%20Familie%20an%20bayerischen%20Ausbildungsst%C3%A4ttten%22%20und%20%22Familienforschung%20in%20Bayern%201988%22%3A%20Bericht%20%C3%BCber%20zwei%20Fragebogenerhebungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">&quot;Lehre und Ausbildung im Themenbereich Familie an bayerischen Ausbildungsstättten&quot; und &quot;Familienforschung in Bayern 1988&quot;: Bericht über zwei Fragebogenerhebungen</a></p><div class="authors">Hartmut Kasten <span class="pages">p. 102-111</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22%22Lehre%20und%20Ausbildung%20im%20Themenbereich%20Familie%20an%20bayerischen%20Ausbildungsst%C3%A4ttten%22%20und%20%22Familienforschung%20in%20Bayern%201988%22%3A%20Bericht%20%C3%BCber%20zwei%20Fragebogenerhebungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

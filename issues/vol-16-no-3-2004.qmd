@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 16 No. 3 (2004)</nav>
 <h1>Vol. 16 No. 3 (2004)</h1>
 <div class="jfr-issue-meta">
@@ -28,5 +18,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Ehezufriedenheit%20und%20ihre%20Pr%C3%A4diktoren%20im%20mittleren%20Erwachsenenalter%3A%20ein%20Ost-West-Vergleich%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Ehezufriedenheit und ihre Prädiktoren im mittleren Erwachsenenalter: ein Ost-West-Vergleich: Marital satisfaction and its predictors in middle adulthood: a comparison between East and West Germany</a></p><div class="authors">Marina Schmitt, Martina Weber <span class="pages">p. 244-267</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Ehezufriedenheit%20und%20ihre%20Pr%C3%A4diktoren%20im%20mittleren%20Erwachsenenalter%3A%20ein%20Ost-West-Vergleich%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Bedeutung%20der%20Einkommensverteilung%20f%C3%BCr%20die%20Ehezufriedenheit%20langj%C3%A4hrig%20verheirateter%20Ehepaare%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die Bedeutung der Einkommensverteilung für die Ehezufriedenheit langjährig verheirateter Ehepaare: The impact of income distribution on marital satisfaction in long-term marriages</a></p><div class="authors">Stephan Baas, Marina Schmitt <span class="pages">p. 268-288</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Bedeutung%20der%20Einkommensverteilung%20f%C3%BCr%20die%20Ehezufriedenheit%20langj%C3%A4hrig%20verheirateter%20Ehepaare%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22%E2%80%9CSp%C3%A4te%20Einsichten%E2%80%9D%20bei%20%E2%80%9Csp%C3%A4ten%20Trennungen%E2%80%9D%3A%20pl%C3%B6tzlicher%20Konsensbruch%2C%20tr%C3%BCgerische%20Konsens-Illusion%20oder%20langj%C3%A4hriger%20Dissens%3F%20Subjektive%20Repr%C3%A4sentationen%20biografischer%20Verlaufsmuster%20und%20seelische%20Gesundheit%20im%20zeitgeschichtlichen%20Kontext%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">“Späte Einsichten” bei “späten Trennungen”: plötzlicher Konsensbruch, trügerische Konsens-Illusion oder langjähriger Dissens? Subjektive Repräsentationen biografischer Verlaufsmuster und seelische Gesundheit im zeitgeschichtlichen Kontext: Perceived breach of consensus, illusion of consensus or long lasting dissension? Subjective conceptions of biographical trajectories and mental health in the context of contemporary historical development</a></p><div class="authors">Insa Fooken <span class="pages">p. 289-304</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22%E2%80%9CSp%C3%A4te%20Einsichten%E2%80%9D%20bei%20%E2%80%9Csp%C3%A4ten%20Trennungen%E2%80%9D%3A%20pl%C3%B6tzlicher%20Konsensbruch%2C%20tr%C3%BCgerische%20Konsens-Illusion%20oder%20langj%C3%A4hriger%20Dissens%3F%20Subjektive%20Repr%C3%A4sentationen%20biografischer%20Verlaufsmuster%20und%20seelische%20Gesundheit%20im%20zeitgeschichtlichen%20Kontext%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

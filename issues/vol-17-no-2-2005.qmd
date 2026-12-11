@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 17 No. 2 (2005)</nav>
 <h1>Vol. 17 No. 2 (2005)</h1>
 <div class="jfr-issue-meta">
@@ -33,5 +23,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Lebenslagen%20von%20Niedrigeinkommenshaushalten%3A%20eine%20Analyse%20des%20NIEP%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Lebenslagen von Niedrigeinkommenshaushalten: eine Analyse des NIEP: Living conditions of low-income households: report from an analysis of the German Low-Income Panel</a></p><div class="authors">Tanja Mühling <span class="pages">p. 167-188</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Lebenslagen%20von%20Niedrigeinkommenshaushalten%3A%20eine%20Analyse%20des%20NIEP%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Einkommen%20und%20Armut%20bei%20Haushalten%20mit%20Kindern%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Einkommen und Armut bei Haushalten mit Kindern: Income and poverty in households with children</a></p><div class="authors">Peter Krause, Tanja Zähle <span class="pages">p. 189-207</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Einkommen%20und%20Armut%20bei%20Haushalten%20mit%20Kindern%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Empirische%20Forschung%20zur%20%C3%B6konomischen%20Situation%20und%20zum%20Armutsrisiko%20von%20Familien%20-%20Folgerungen%20und%20Ausblick%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Empirische Forschung zur ökonomischen Situation und zum Armutsrisiko von Familien - Folgerungen und Ausblick: Empirical research on the economic situation and poverty risks of families - conclusions</a></p><div class="authors">Johannes Schwarze, Tanja Mühling <span class="pages">p. 207-209</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Empirische%20Forschung%20zur%20%C3%B6konomischen%20Situation%20und%20zum%20Armutsrisiko%20von%20Familien%20-%20Folgerungen%20und%20Ausblick%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 20 No. 2 (2008)</nav>
 <h1>Vol. 20 No. 2 (2008)</h1>
 <div class="jfr-issue-meta">
@@ -25,11 +15,23 @@ include-in-header:
 </div>
 <div class="jfr-ssoar-note"><strong>Full texts of issues published before 2020</strong> are available from the Social Science Open Access Repository (SSOAR). The links below open the matching record at SSOAR. You can also <a href="https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">browse all issues of the Zeitschrift für Familienforschung at SSOAR</a>.</div>
 <h2 class="jfr-section-heading">Articles</h2>
-<div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Editorial</a></p><div class="authors">Hans-Peter Blossfeld, Kurt P. Bierschock <span class="pages">p. 105-106</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Editorial%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+<div class="jfr-article-summary"><p class="title">Editorial</p><div class="authors">Hans-Peter Blossfeld, Kurt P. Bierschock <span class="pages">p. 105-106</span></div><div><span class="jfr-galley jfr-galley-disabled"><i class="bi bi-clock"></i>Temporarily not available for download</span></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Medienerziehung%20in%20der%20Familie%3A%20Regeln%20und%20Motive%2C%20Umfang%20und%20Auswirkungen%20der%20Nutzung%20von%20Computer%2C%20Fernseher%20und%20Videokonsole%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Medienerziehung in der Familie: Regeln und Motive, Umfang und Auswirkungen der Nutzung von Computer, Fernseher und Videokonsole: Parental education concerning their children’s use of modern media: family rules and motives, extent and effects of using the computer, watching television and playing video games</a></p><div class="authors">Una M. Röhr-Sendlmeier, Irina Götze, Rebecca Stichel <span class="pages">p. 107-130</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Medienerziehung%20in%20der%20Familie%3A%20Regeln%20und%20Motive%2C%20Umfang%20und%20Auswirkungen%20der%20Nutzung%20von%20Computer%2C%20Fernseher%20und%20Videokonsole%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Beziehungserfahrungen%20und%20Partnerschaftsverl%C3%A4ufe%20vor%20der%20Heirat.%20Eine%20empirische%20Analyse%20von%20Angeh%C3%B6rigen%20der%20Eheschlie%C3%9Fungskohorte%201999-2005%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Beziehungserfahrungen und Partnerschaftsverläufe vor der Heirat. Eine empirische Analyse von Angehörigen der Eheschließungskohorte 1999-2005: Experiences with relationships and the course of the premarital partnership. An empirical analysis of members of the 1999-2005 marriage cohort in Germany</a></p><div class="authors">Norbert F. Schneider, Heiko Rüger <span class="pages">p. 131-156</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Beziehungserfahrungen%20und%20Partnerschaftsverl%C3%A4ufe%20vor%20der%20Heirat.%20Eine%20empirische%20Analyse%20von%20Angeh%C3%B6rigen%20der%20Eheschlie%C3%9Fungskohorte%201999-2005%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Kontakte%20mit%20Nichten%20und%20Neffen%20%E2%80%93%20Eine%20empirische%20Analyse%20von%20vernachl%C3%A4ssigten%20Verwandtschaftsbeziehungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Kontakte mit Nichten und Neffen – Eine empirische Analyse von vernachlässigten Verwandtschaftsbeziehungen: Contacts with nieces and nephews – An empirical analysis of neglected kin relationships</a></p><div class="authors">Nina Jakoby <span class="pages">p. 157-184</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Kontakte%20mit%20Nichten%20und%20Neffen%20%E2%80%93%20Eine%20empirische%20Analyse%20von%20vernachl%C3%A4ssigten%20Verwandtschaftsbeziehungen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Dyadisches%20Coping%20Inventar%20%28DCI%29%3A%20Ein%20Fragebogen%20zur%20Erfassung%20des%20partnerschaftlichen%20Umgangs%20mit%20Stress%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Dyadisches Coping Inventar (DCI): Ein Fragebogen zur Erfassung des partnerschaftlichen Umgangs mit Stress: Dyadic Coping Inventory (DCI): A questionnaire assessing dyadic coping in couples</a></p><div class="authors">Simone Gmelch, Guy Bodenmann, Nathalie Meuwly, Thomas Ledermann, Olga Steffen-Sozinova, Katja Striegl <span class="pages">p. 185-202</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Dyadisches%20Coping%20Inventar%20%28DCI%29%3A%20Ein%20Fragebogen%20zur%20Erfassung%20des%20partnerschaftlichen%20Umgangs%20mit%20Stress%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Karl%20Mannheims%20%E2%80%9EProblem%20der%20Generationen%E2%80%9C%20%E2%80%93%2080%20Jahre%20danach%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Karl Mannheims „Problem der Generationen“ – 80 Jahre danach: Karl Mannheim’s “Problem of generations” – 80 years after</a></p><div class="authors">Henk A. Becker <span class="pages">p. 203-221</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Karl%20Mannheims%20%E2%80%9EProblem%20der%20Generationen%E2%80%9C%20%E2%80%93%2080%20Jahre%20danach%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

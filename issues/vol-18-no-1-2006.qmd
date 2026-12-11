@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 18 No. 1 (2006)</nav>
 <h1>Vol. 18 No. 1 (2006)</h1>
 <div class="jfr-issue-meta">
@@ -31,5 +21,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Triple%20P%20%28Positive%20Parenting%20Program%29%3A%20Theoretischer%20und%20empirischer%20Hintergrund%20und%20erste%20Erfahrungen%20im%20deutschsprachigen%20Raum%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Triple P (Positive Parenting Program): Theoretischer und empirischer Hintergrund und erste Erfahrungen im deutschsprachigen Raum: Triple P (Positive Parenting Program): Theoretical and empirical background and first experiences in the German speaking areas</a></p><div class="authors">Annette Cina, Guy Bodenmann, Kurt Hahlweg, Thomas Dirscherl, Matthew R. Sanders <span class="pages">p. 66-88</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Triple%20P%20%28Positive%20Parenting%20Program%29%3A%20Theoretischer%20und%20empirischer%20Hintergrund%20und%20erste%20Erfahrungen%20im%20deutschsprachigen%20Raum%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Familienvorstellungen%20im%20Kulturkontakt%3A%20ein%20Vergleich%20italienischer%2C%20t%C3%BCrkischer%2C%20koreanischer%20und%20deutscher%20junger%20Erwachsener%20in%20Deutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Familienvorstellungen im Kulturkontakt: ein Vergleich italienischer, türkischer, koreanischer und deutscher junger Erwachsener in Deutschland: Family concepts of young adults in Germany: A comparison of Italian, Turkish and Korean migrants and their German peers</a></p><div class="authors">Una M. Röhr-Sendlmeier, Jenny Yun <span class="pages">p. 89-110</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Familienvorstellungen%20im%20Kulturkontakt%3A%20ein%20Vergleich%20italienischer%2C%20t%C3%BCrkischer%2C%20koreanischer%20und%20deutscher%20junger%20Erwachsener%20in%20Deutschland%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Motility%20and%20family%20dynamics%3A%20Current%20issues%20and%20research%20agendas%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Motility and family dynamics: Current issues and research agendas: Mobilitätskapital und Familiendynamik: Gegenwärtige Forschungslage und Desiderata</a></p><div class="authors">Vincent Kaufmann, Eric D. Widmer <span class="pages">p. 111-129</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Motility%20and%20family%20dynamics%3A%20Current%20issues%20and%20research%20agendas%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

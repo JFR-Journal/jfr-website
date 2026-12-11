@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</nav>
 <h1>Vol. 34 No. 1 (2022): Family lives during the COVID-19 pandemic in European societies</h1>
 <div class="jfr-issue-meta">
@@ -48,5 +38,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-695/">The COVID-19 pandemic and changes in the level of contact between older parents and their non-coresident children: A European study</a></p><div class="authors">Jorik Vergauwen, Katrijn Delaruelle, Pearl A. Dykstra, Piet Bracke, Dimitri Mortelmans <span class="pages">512-537</span></div><div><a class="jfr-galley" href="/articles/jfr-695/files/edoff_19_Vergauwen_etal_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-702/">Intergenerational care in corona times: Practices of care in Swedish families during the pandemic</a></p><div class="authors">Sara Eldén, Terese Anving, Linn Alenius Wallin <span class="pages">538-562</span></div><div><a class="jfr-galley" href="/articles/jfr-702/files/edoff_20_elden_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-727/">Linking ages – un/doing age and family in the Covid-19 pandemic</a></p><div class="authors">Grit Höppner, Anna Wanka, Cordula Endter <span class="pages">563-581</span></div><div><a class="jfr-galley" href="/articles/jfr-727/files/edoff_21_hoeppner_et_al_2022_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

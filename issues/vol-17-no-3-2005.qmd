@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 17 No. 3 (2005)</nav>
 <h1>Vol. 17 No. 3 (2005)</h1>
 <div class="jfr-issue-meta">
@@ -29,5 +19,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Gemeinsame%20Zeit%20in%20Partnerschaften%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Gemeinsame Zeit in Partnerschaften: Time couples spend together</a></p><div class="authors">Thomas Weißbrodt <span class="pages">p. 279-307</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Gemeinsame%20Zeit%20in%20Partnerschaften%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Partnerschaft%20zwischen%20Anspruch%20und%20Wirklichkeit%3A%20Anforderungen%20von%20Ehepartnern%20und%20ihre%20Wirkung%20in%20der%20Ehebeziehung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Partnerschaft zwischen Anspruch und Wirklichkeit: Anforderungen von Ehepartnern und ihre Wirkung in der Ehebeziehung: Couple relationships - demand and reality: standards of spouses and their effects within marriage</a></p><div class="authors">Eva Wunderer <span class="pages">p. 308-332</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Partnerschaft%20zwischen%20Anspruch%20und%20Wirklichkeit%3A%20Anforderungen%20von%20Ehepartnern%20und%20ihre%20Wirkung%20in%20der%20Ehebeziehung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Im%20Wettbewerb%20um%20%E2%80%9CFamilienfreundlichkeit%E2%80%9D%3A%20Konstruktionen%20familienfreundlicher%20Wirklichkeiten%20zwischen%20gleichstellerischen%20Idealen%20und%20pragmatischer%20Machbarkeit%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Im Wettbewerb um “Familienfreundlichkeit”: Konstruktionen familienfreundlicher Wirklichkeiten zwischen gleichstellerischen Idealen und pragmatischer Machbarkeit: Competing for “family friendliness”: the construction of family friendly realities between the utopia of gender equality and pragmatic feasiblity</a></p><div class="authors">Anja Ostendorp, Julia C. Nentwich <span class="pages">p. 333-356</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Im%20Wettbewerb%20um%20%E2%80%9CFamilienfreundlichkeit%E2%80%9D%3A%20Konstruktionen%20familienfreundlicher%20Wirklichkeiten%20zwischen%20gleichstellerischen%20Idealen%20und%20pragmatischer%20Machbarkeit%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

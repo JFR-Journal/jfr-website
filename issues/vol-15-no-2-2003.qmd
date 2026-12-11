@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 15 No. 2 (2003)</nav>
 <h1>Vol. 15 No. 2 (2003)</h1>
 <div class="jfr-issue-meta">
@@ -30,5 +20,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Bedeutung%20der%20Familie%20f%C3%BCr%20die%20Entwicklung%20der%20Medienkompetenz%20von%20Kindern%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die Bedeutung der Familie für die Entwicklung der Medienkompetenz von Kindern: The meaning of the family for the development of children's media skills</a></p><div class="authors">Stefan Aufenanger <span class="pages">p. 146-153</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Bedeutung%20der%20Familie%20f%C3%BCr%20die%20Entwicklung%20der%20Medienkompetenz%20von%20Kindern%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Medien%20und%20ihr%20Einfluss%20auf%20die%20Familie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Medien und ihr Einfluss auf die Familie: Media and their influence on the family</a></p><div class="authors">Bernd Schorb <span class="pages">p. 154-164</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Medien%20und%20ihr%20Einfluss%20auf%20die%20Familie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Wirkungen%20von%20Gewaltdarstellungen%20in%20Massenmedien%20auf%20die%20Aggressivit%C3%A4t%20von%20Kindern%20und%20Jugendlichen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Wirkungen von Gewaltdarstellungen in Massenmedien auf die Aggressivität von Kindern und Jugendlichen: Effects of portrayals of violence in mass media on the aggressiveness of children and adolescents</a></p><div class="authors">Herbert Selg <span class="pages">p. 165-176</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Wirkungen%20von%20Gewaltdarstellungen%20in%20Massenmedien%20auf%20die%20Aggressivit%C3%A4t%20von%20Kindern%20und%20Jugendlichen%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

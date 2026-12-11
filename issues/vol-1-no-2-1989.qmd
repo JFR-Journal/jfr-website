@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 1 No. 2 (1989)</nav>
 <h1>Vol. 1 No. 2 (1989)</h1>
 <div class="jfr-issue-meta">
@@ -29,5 +19,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Familien-%20und%20sozialpolitische%20Aspekte%20der%20Nachfrage%20vorschulischer%20Betreuung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Familien- und sozialpolitische Aspekte der Nachfrage vorschulischer Betreuung: Family and social policy aspects of the demand for pre-school care</a></p><div class="authors">Bernhard Nauck <span class="pages">p. 36-60</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Familien-%20und%20sozialpolitische%20Aspekte%20der%20Nachfrage%20vorschulischer%20Betreuung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Begriff%20und%20Rhetorik%20von%20Familie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Begriff und Rhetorik von Familie</a></p><div class="authors">Kurt Lüscher, Michael Wehrspaun, Andreas Lange <span class="pages">p. 61-76</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Begriff%20und%20Rhetorik%20von%20Familie%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Interaktionsprozesse%20in%20Liebesbeziehungen%3A%20von%20der%20k%C3%BChlen%20Gesch%C3%A4ftslogik%20zur%20spontanen%20Gef%C3%A4lligkeit%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Interaktionsprozesse in Liebesbeziehungen: von der kühlen Geschäftslogik zur spontanen Gefälligkeit: Interaction processes in love affairs: from cool business logic to spontaneous kindness</a></p><div class="authors">Erich Kirchler <span class="pages">p. 77-102</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Interaktionsprozesse%20in%20Liebesbeziehungen%3A%20von%20der%20k%C3%BChlen%20Gesch%C3%A4ftslogik%20zur%20spontanen%20Gef%C3%A4lligkeit%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

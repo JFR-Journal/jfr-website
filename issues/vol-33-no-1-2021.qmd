@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 33 No. 1 (2021)</nav>
 <h1>Vol. 33 No. 1 (2021)</h1>
 <div class="jfr-issue-meta">
@@ -32,5 +22,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-419/">Attitudes towards sharing housework in couple context: An empirical, factorial survey approach</a></p><div class="authors">Florian Schulz <span class="pages">148-183</span></div><div><a class="jfr-galley" href="/articles/jfr-419/files/edoff_schulz_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a><a class="jfr-galley" href="https://osf.io/msx35/"><i class="bi bi-box-arrow-up-right"></i>OSF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-426/">Uncertainty in fertility intentions from a life course perspective: Which life course markers matter?</a></p><div class="authors">Anne-Kristin Kuhnt, Lara Minkus, Petra Buhr <span class="pages">184-208</span></div><div><a class="jfr-galley" href="/articles/jfr-426/files/schulz_kuhnt_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-578/">A meta-analytic investigation of the relationships between different dimensions of family strengths and personal and family well-being</a></p><div class="authors">Carl Dunst <span class="pages">209-229</span></div><div><a class="jfr-galley" href="/articles/jfr-578/files/schulz_dunst_2021_final_A3a.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

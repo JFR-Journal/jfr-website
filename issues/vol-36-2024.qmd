@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 36 (2024)</nav>
 <h1>Vol. 36 (2024)</h1>
 <div class="jfr-issue-meta">
@@ -53,5 +43,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-1020/">Research note: Gender and educational differences in childcare time: Evidence from the Czech Republic</a></p><div class="authors">Jana Klímová Chaloupková, Kristýna Pospíšilová <span class="pages">126-137</span></div><div><a class="jfr-galley" href="/articles/jfr-1020/files/jfr-1020_Chaloupkova_Pospisilova_final_A3.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-972/">Research note: Family structure and attitudes toward filial obligations among younger and middle-aged adults</a></p><div class="authors">Hans Hämäläinen, Antti O. Tanskanen, Juha Kääriäinen, Mirkka Danielsbacka <span class="pages">178-191</span></div><div><a class="jfr-galley" href="/articles/jfr-972/files/jfr-972_Haemaelaeinen_etal_A3.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="/articles/jfr-1036/">Research note: Continuity or change: Intergenerational patrilocal residence patterns among Indians in India and abroad (USA, UK, and Canada)</a></p><div class="authors">Parminder Kaur, Iñaki Permanyer Ugartemendia, Albert Esteve Palós <span class="pages">250-261</span></div><div><a class="jfr-galley" href="/articles/jfr-1036/files/jfr-1036_Kaur_etal_A3.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

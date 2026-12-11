@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 12 No. 3 (2000)</nav>
 <h1>Vol. 12 No. 3 (2000)</h1>
 <div class="jfr-issue-meta">
@@ -29,5 +19,17 @@ include-in-header:
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Telearbeit%2C%20Freizeit%20und%20Familie%3A%20Analyse%20des%20Zeitbudgets%20und%20der%20erlebten%20Beanspruchung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Telearbeit, Freizeit und Familie: Analyse des Zeitbudgets und der erlebten Beanspruchung: Telework, leisure time and family: analysis of the time budget and the experienced stress</a></p><div class="authors">Renate Schmook, Udo Konradt <span class="pages">p. 39-57</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Telearbeit%2C%20Freizeit%20und%20Familie%3A%20Analyse%20des%20Zeitbudgets%20und%20der%20erlebten%20Beanspruchung%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Familie%20-%20biologische%20Grundlagen%2C%20fr%C3%BChe%20kulturelle%20Entwicklungen%3A%20Pl%C3%A4doyer%20f%C3%BCr%20eine%20integrierte%20evolutionstheoretische%20Betrachtungsweise%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Die Familie - biologische Grundlagen, frühe kulturelle Entwicklungen: Plädoyer für eine integrierte evolutionstheoretische Betrachtungsweise</a></p><div class="authors">Wolfgang Lipp <span class="pages">p. 61-87</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Die%20Familie%20-%20biologische%20Grundlagen%2C%20fr%C3%BChe%20kulturelle%20Entwicklungen%3A%20Pl%C3%A4doyer%20f%C3%BCr%20eine%20integrierte%20evolutionstheoretische%20Betrachtungsweise%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Filiale%20Erwartungen%20und%20die%20Suche%20nach%20Unterst%C3%BCtzung%20durch%20die%20erwachsenen%20Kinder%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Filiale Erwartungen und die Suche nach Unterstützung durch die erwachsenen Kinder</a></p><div class="authors">Martin Pinquart <span class="pages">p. 88-100</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Filiale%20Erwartungen%20und%20die%20Suche%20nach%20Unterst%C3%BCtzung%20durch%20die%20erwachsenen%20Kinder%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 

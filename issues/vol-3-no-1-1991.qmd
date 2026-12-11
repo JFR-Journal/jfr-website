@@ -6,17 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
-<div class="column-margin"><div class="jfr-quicklinks">
-<p class="ql-title">Quick links</p>
-<a class="ql-button" href="/submit.html">Submit a manuscript</a>
-<ul>
-<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
-<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
-<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
-<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
-<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
-</ul>
-</div></div>
+<div class="jfr-layout"><div class="jfr-main">
 <nav class="jfr-breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/archive.html">Archive</a><span class="sep">/</span>Vol. 3 No. 1 (1991)</nav>
 <h1>Vol. 3 No. 1 (1991)</h1>
 <div class="jfr-issue-meta">
@@ -26,5 +16,17 @@ include-in-header:
 <h2 class="jfr-section-heading">Articles</h2>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Zur%20%C3%B6konomischen%20Situation%20von%20Familien%20in%20Abh%C3%A4ngigkeit%20von%20der%20Ehedauer%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Zur ökonomischen Situation von Familien in Abhängigkeit von der Ehedauer: The economic situation of families depending on the length of the marriage</a></p><div class="authors">Thomas Klein <span class="pages">p. 5-20</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Zur%20%C3%B6konomischen%20Situation%20von%20Familien%20in%20Abh%C3%A4ngigkeit%20von%20der%20Ehedauer%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
 <div class="jfr-article-summary"><p class="title"><a href="https://www.ssoar.info/ssoar/discover?query=%22Aufgabenteilung%20in%20der%20Familie%3A%20Was%20%C3%BCbernehmen%20Mutter%2C%20Vater%2C%20Kind%20%28und%20Gro%C3%9Fmutter%29%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung">Aufgabenteilung in der Familie: Was übernehmen Mutter, Vater, Kind (und Großmutter)?: Division of responsibilities in the family: what tasks do mothers, fathers, children (and grandmothers) perform?</a></p><div class="authors">Winfried Griebel <span class="pages">p. 21-53</span></div><div><a class="jfr-galley" href="https://www.ssoar.info/ssoar/discover?query=%22Aufgabenteilung%20in%20der%20Familie%3A%20Was%20%C3%BCbernehmen%20Mutter%2C%20Vater%2C%20Kind%20%28und%20Gro%C3%9Fmutter%29%3F%22&filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"><i class="bi bi-box-arrow-up-right"></i>Full text at SSOAR</a></div></div>
+</div>
+<aside class="jfr-sidebar"><div class="jfr-quicklinks">
+<p class="ql-title">Quick links</p>
+<ul>
+<li><i class="bi bi-file-earmark-text"></i> <a href="/author-guidelines.html">Author guidelines</a></li>
+<li><i class="bi bi-grid-fill"></i> <a href="/special-collections.html">Special Collections</a></li>
+<li><i class="bi bi-archive-fill"></i> <a href="/archive.html">Archive since 1989</a></li>
+<li><i class="bi bi-megaphone-fill"></i> <a href="https://bsky.app/profile/familyresearch.bsky.social">JFR on Bluesky</a></li>
+<li><i class="bi bi-info-circle-fill"></i> <a href="/notice.html">About this temporary site</a></li>
+</ul>
+</div></div>
+</div>
 ```
 
