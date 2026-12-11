@@ -13,7 +13,7 @@ include-in-header:
       <meta name="citation_lastpage" content="518">
       <meta name="citation_publication_date" content="2026/10/23">
       <meta name="citation_doi" content="10.20377/jfr-1470">
-      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-1470/files/jfr_1470_Avni_Koren_A3.pdf">
+      <meta name="citation_pdf_url" content="https://journal-of-family-research.eu/articles/jfr-1470/files/jfr_1470_Avni_Koren_A3.pdf">
 ---
 
 ```{=html}

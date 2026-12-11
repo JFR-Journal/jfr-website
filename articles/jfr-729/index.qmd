@@ -15,7 +15,7 @@ include-in-header:
       <meta name="citation_lastpage" content="756">
       <meta name="citation_publication_date" content="2022/09/14">
       <meta name="citation_doi" content="10.20377/jfr-729">
-      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-729/files/edoff_6_canto_et_al_2022_final_A3a.pdf">
+      <meta name="citation_pdf_url" content="https://journal-of-family-research.eu/articles/jfr-729/files/edoff_6_canto_et_al_2022_final_A3a.pdf">
 ---
 
 ```{=html}

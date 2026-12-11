@@ -14,7 +14,7 @@ include-in-header:
       <meta name="citation_lastpage" content="470">
       <meta name="citation_publication_date" content="2023/08/07">
       <meta name="citation_doi" content="10.20377/jfr-911">
-      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-911/files/jfr-911_kiesswetter_etal_A3.pdf">
+      <meta name="citation_pdf_url" content="https://journal-of-family-research.eu/articles/jfr-911/files/jfr-911_kiesswetter_etal_A3.pdf">
 ---
 
 ```{=html}

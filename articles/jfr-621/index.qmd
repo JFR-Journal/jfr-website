@@ -13,7 +13,7 @@ include-in-header:
       <meta name="citation_lastpage" content="636">
       <meta name="citation_publication_date" content="2021/12/01">
       <meta name="citation_doi" content="10.20377/jfr-621">
-      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-621/files/edoff_3_augustijn_2021_final_A3a.pdf">
+      <meta name="citation_pdf_url" content="https://journal-of-family-research.eu/articles/jfr-621/files/edoff_3_augustijn_2021_final_A3a.pdf">
 ---
 
 ```{=html}

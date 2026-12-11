@@ -12,7 +12,7 @@ include-in-header:
       <meta name="citation_lastpage" content="497">
       <meta name="citation_publication_date" content="2026/10/20">
       <meta name="citation_doi" content="10.20377/jfr-1452">
-      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-1452/files/jfr-1452_Merayo_A3.pdf">
+      <meta name="citation_pdf_url" content="https://journal-of-family-research.eu/articles/jfr-1452/files/jfr-1452_Merayo_A3.pdf">
 ---
 
 ```{=html}

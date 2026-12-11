@@ -16,7 +16,7 @@ include-in-header:
       <meta name="citation_lastpage" content="519–531">
       <meta name="citation_publication_date" content="2026/10/26">
       <meta name="citation_doi" content="10.20377/jfr-1464">
-      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-1464/files/jfr-1464_Salin_etal_A3.pdf">
+      <meta name="citation_pdf_url" content="https://journal-of-family-research.eu/articles/jfr-1464/files/jfr-1464_Salin_etal_A3.pdf">
 ---
 
 ```{=html}

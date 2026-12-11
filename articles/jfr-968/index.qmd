@@ -16,7 +16,7 @@ include-in-header:
       <meta name="citation_lastpage" content="125">
       <meta name="citation_publication_date" content="2024/04/22">
       <meta name="citation_doi" content="10.20377/jfr-968">
-      <meta name="citation_pdf_url" content="https://jfr-journal.github.io/jfr-website/articles/jfr-968/files/jfr-968_Moilanen_etal_A3.pdf">
+      <meta name="citation_pdf_url" content="https://journal-of-family-research.eu/articles/jfr-968/files/jfr-968_Moilanen_etal_A3.pdf">
 ---
 
 ```{=html}

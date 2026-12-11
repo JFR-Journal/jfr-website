@@ -10,7 +10,7 @@ suppressPackageStartupMessages({
 })
 
 # public address of this site (change when the custom domain is live)
-SITE_URL <- "https://jfr-journal.github.io/jfr-website"
+SITE_URL <- "https://journal-of-family-research.eu"
 OJS      <- "https://ubp.uni-bamberg.de/jfr/index.php/jfr/"
 MIN_YEAR <- 2020
 SSOAR_JOURNAL <- "https://www.ssoar.info/ssoar/discover?filtertype=journal&filter_relational_operator=equals&filter=Zeitschrift+f%C3%BCr+Familienforschung"

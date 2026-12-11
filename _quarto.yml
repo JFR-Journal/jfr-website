@@ -13,7 +13,7 @@ project:
 
 website:
   title: "Journal of Family Research"
-  site-url: "https://jfr-journal.github.io/jfr-website"  # later: https://journal-of-family-research.eu
+  site-url: "https://journal-of-family-research.eu"
   favicon: assets/img/favicon.svg
   page-navigation: false
   bread-crumbs: false
